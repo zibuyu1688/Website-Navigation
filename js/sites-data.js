@@ -51,6 +51,15 @@ const sitesData = {
             tagsEn: ['Bilibili', 'Command line'],
             url: 'https://github.com/nilaoda/BBDown'
         },
+        {
+            title: 'X / Twitter 视频下载器',
+            titleEn: 'X / Twitter Video Downloader',
+            description: '粘贴公开的 X 或 Twitter 帖子链接，查看可下载的视频版本。',
+            descriptionEn: 'Paste a public X or Twitter post link to view the available video download options.',
+            tags: ['X', 'Twitter', '在线工具'],
+            tagsEn: ['X', 'Twitter', 'Online tool'],
+            url: 'https://x-twitter-downloader.com/zh-CN'
+        }
     ],
 
     github_repos: [

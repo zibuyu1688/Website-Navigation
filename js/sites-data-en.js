@@ -38,6 +38,12 @@ const sitesData = {
             tags: ['Bilibili', 'Command line'],
             url: 'https://github.com/nilaoda/BBDown'
         },
+        {
+            title: 'X / Twitter Video Downloader',
+            description: 'Paste a public X or Twitter post link to view the available video download options.',
+            tags: ['X', 'Twitter', 'Online tool'],
+            url: 'https://x-twitter-downloader.com/'
+        }
     ],
 
     github_repos: [
