@@ -118,8 +118,8 @@ const languageData = {
         'menu_craft_third': '第三方社区',
 
         // 搜索相关
-        'search_title': 'AI365导航',
-        'search_subtitle': '你的AI电商军师，全年无休',
+        'search_title': 'AI365 导航',
+        'search_subtitle': '查找 AI 工具、跨境电商资源和开源项目。',
         'search_placeholder': '搜索AI工具名称、描述...',
         'search_button': '搜索',
         'site_search': '站内搜索',
@@ -265,7 +265,7 @@ const languageData = {
 
         // Search related
         'search_title': 'AI365 Navigation',
-        'search_subtitle': 'Your AI E-commerce Advisor, 24/7',
+        'search_subtitle': 'AI tools, cross-border commerce resources, and open-source projects.',
         'search_placeholder': 'Search AI tools, descriptions...',
         'search_button': 'Search',
         'site_search': 'Site Search',

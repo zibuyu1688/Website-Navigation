@@ -216,8 +216,9 @@
             transform: scale(1.05);
         }
     </style>
+    <link rel="stylesheet" href="css/directory-theme.css?v=20261205">
 </head>
-<body>
+<body class="directory-theme">
     <!-- Language toggle button -->
     <div class="language-toggle-container">
         <button id="chinese-toggle" class="language-toggle" onclick="switchLanguage('zh')">中文</button>
@@ -227,6 +228,7 @@
     <!-- 新增导航栏 -->
     <div class="top-nav-bar">
         <div class="top-nav-links">
+            <button type="button" class="directory-menu-toggle" id="directory-menu-toggle" aria-label="Browse categories" aria-controls="directory-sidebar" aria-expanded="false"><i class="bi bi-list" aria-hidden="true"></i></button>
             <div class="sidebar-logo">
                 <img src="logo.svg" alt="AI365 Nav">
                 <span>AI365 Nav</span>
@@ -260,7 +262,7 @@
     </div>
 
     <!-- Sidebar -->
-    <div class="sidebar">
+    <div class="sidebar" id="directory-sidebar">
         <ul class="nav-menu">
             <li class="nav-item">
                 <a class="nav-link active" onclick="showCategory('home')">
@@ -378,7 +380,7 @@
         <!-- Search container -->
         <div class="search-container">
             <h1 class="search-title">AI365 Navigation</h1>
-            <p class="search-subtitle">Your Best AI E-commerce Advisor, </p>
+            <p class="search-subtitle">AI tools, cross-border commerce resources, and open-source projects.</p>
             <div class="search-box">
                 <div class="search-border-effect"></div>
                 <div class="search-engine-selector">
@@ -405,7 +407,7 @@
                         </div>
                     </div>
                 </div>
-                <input type="text" id="search-input" class="search-input" placeholder="Search AI tools, descriptions..." aria-label="Site search" autofocus>
+                <input type="text" id="search-input" class="search-input" placeholder="Search AI tools, descriptions..." aria-label="Site search">
                 <button id="clear-search-btn" class="clear-search-btn" title="Clear search" aria-label="Clear search" onclick="clearSearch()">
                     <i class="bi bi-x-lg"></i>
                 </button>
@@ -416,6 +418,24 @@
         </div>
         
         <!-- Content area -->
+        <nav class="directory-shortcuts" aria-label="Explore the directory">
+            <a class="directory-shortcut directory-shortcut--market" href="#ecommerce-section" onclick="showCategory('ecommerce'); return false;">
+                <span class="directory-shortcut-icon"><i class="bi bi-shop" aria-hidden="true"></i></span>
+                <span><strong>E-commerce</strong><small>Find marketplaces, seller portals, and product tools</small></span>
+                <i class="bi bi-arrow-up-right directory-shortcut-arrow" aria-hidden="true"></i>
+            </a>
+            <a class="directory-shortcut directory-shortcut--skills" href="#github_repos" onclick="showCategory('github_repos'); return false;">
+                <span class="directory-shortcut-icon"><i class="bi bi-github" aria-hidden="true"></i></span>
+                <span><strong>GitHub Open Source Picks</strong><small>Browse agent skills and examples by use</small></span>
+                <i class="bi bi-arrow-up-right directory-shortcut-arrow" aria-hidden="true"></i>
+            </a>
+            <a class="directory-shortcut directory-shortcut--media" href="#video_downloads" onclick="showCategory('video_downloads'); return false;">
+                <span class="directory-shortcut-icon"><i class="bi bi-download" aria-hidden="true"></i></span>
+                <span><strong>Video Downloads</strong><small>Find tools for WeChat Channels, Douyin, and YouTube</small></span>
+                <i class="bi bi-arrow-up-right directory-shortcut-arrow" aria-hidden="true"></i>
+            </a>
+        </nav>
+
         <div id="content-area">
             <!-- Resource Guides -->
             <section id="resources-section" class="category-section" aria-labelledby="resources-heading">
@@ -808,8 +828,8 @@
 
     <!-- JavaScript dependencies -->
     <script src="js/sites-data-en.js?v=3-20261123"></script>
-    <script src="js/language.js"></script>
-    <script src="js/scripts.js?v=video-downloads-20261123"></script>
+    <script src="js/language.js?v=directory-20261205"></script>
+    <script src="js/scripts.js?v=directory-20261205"></script>
 
     <!-- Initialize language -->
     <script>

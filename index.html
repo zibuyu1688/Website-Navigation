@@ -218,8 +218,9 @@
             transform: scale(1.05);
         }
     </style>
+    <link rel="stylesheet" href="css/directory-theme.css?v=20261205">
 </head>
-<body>
+<body class="directory-theme">
     <!-- 语言切换按钮 -->
     <div class="language-toggle-container">
         <button id="chinese-toggle" class="language-toggle active" onclick="switchLanguage('zh')">中文</button>
@@ -229,6 +230,7 @@
     <!-- 新增导航栏 -->
     <div class="top-nav-bar">
         <div class="top-nav-links">
+            <button type="button" class="directory-menu-toggle" id="directory-menu-toggle" aria-label="浏览分类" aria-controls="directory-sidebar" aria-expanded="false"><i class="bi bi-list" aria-hidden="true"></i></button>
             <div class="sidebar-logo">
                 <img src="logo.svg" alt="AI365导航">
                 <span>AI365导航</span>
@@ -262,7 +264,7 @@
     </div>
 
     <!-- 侧边栏 -->
-    <div class="sidebar">
+    <div class="sidebar" id="directory-sidebar">
         <ul class="nav-menu">
 
             <!-- ══ 特色专区 ══ -->
@@ -397,8 +399,8 @@
     <div class="main-content">
         <!-- 搜索容器 -->
         <div class="search-container">
-            <h1 class="search-title">AI365导航</h1>
-            <p class="search-subtitle">你的AI电商军师，全年无休</p>
+            <h1 class="search-title">AI365 导航</h1>
+            <p class="search-subtitle">查找 AI 工具、跨境电商资源和开源项目。</p>
             <div class="search-box">
                 <div class="search-border-effect"></div>
                 <div class="search-engine-selector">
@@ -425,7 +427,7 @@
                         </div>
                     </div>
                 </div>
-                <input type="text" id="search-input" class="search-input" placeholder="搜索AI工具名称、描述..." aria-label="站内搜索" autofocus>
+                <input type="text" id="search-input" class="search-input" placeholder="搜索AI工具名称、描述..." aria-label="站内搜索">
                 <button id="clear-search-btn" class="clear-search-btn" title="清空搜索" aria-label="清空搜索" onclick="clearSearch()">
                     <i class="bi bi-x-lg"></i>
                 </button>
@@ -436,6 +438,24 @@
         </div>
         
         <!-- 内容区域 -->
+        <nav class="directory-shortcuts" aria-label="常用分类">
+            <a class="directory-shortcut directory-shortcut--market" href="#ecommerce-section" onclick="showCategory('ecommerce'); return false;">
+                <span class="directory-shortcut-icon"><i class="bi bi-shop" aria-hidden="true"></i></span>
+                <span><strong>跨境电商</strong><small>查找平台、卖家后台和选品工具</small></span>
+                <i class="bi bi-arrow-up-right directory-shortcut-arrow" aria-hidden="true"></i>
+            </a>
+            <a class="directory-shortcut directory-shortcut--skills" href="#github_repos" onclick="showCategory('github_repos'); return false;">
+                <span class="directory-shortcut-icon"><i class="bi bi-github" aria-hidden="true"></i></span>
+                <span><strong>GitHub 开源精选</strong><small>按用途浏览 Skills 与案例</small></span>
+                <i class="bi bi-arrow-up-right directory-shortcut-arrow" aria-hidden="true"></i>
+            </a>
+            <a class="directory-shortcut directory-shortcut--media" href="#video_downloads" onclick="showCategory('video_downloads'); return false;">
+                <span class="directory-shortcut-icon"><i class="bi bi-download" aria-hidden="true"></i></span>
+                <span><strong>视频下载</strong><small>查找视频号、抖音和 YouTube 工具</small></span>
+                <i class="bi bi-arrow-up-right directory-shortcut-arrow" aria-hidden="true"></i>
+            </a>
+        </nav>
+
         <div id="content-area">
             <!-- 资源导引 -->
             <section id="resources-section" class="category-section" aria-labelledby="resources-heading">
@@ -865,8 +885,8 @@
 
     <!-- JavaScript依赖 -->
     <script src="js/sites-data.js?v=3-20261123"></script>
-    <script src="js/language.js"></script>
-    <script src="js/scripts.js?v=video-downloads-20261123"></script>
+    <script src="js/language.js?v=directory-20261205"></script>
+    <script src="js/scripts.js?v=directory-20261205"></script>
 
     <!-- 初始化语言 -->
     <script>

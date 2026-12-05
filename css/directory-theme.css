@@ -1,0 +1,255 @@
+.directory-theme {
+    --paper: #f6f4ee;
+    --rail: #efede5;
+    --surface: #fffefa;
+    --ink: #25243a;
+    --muted: #565469;
+    --line: #dcd8e2;
+    --accent: #5441a2;
+    --lavender: #eee9fa;
+    --bg-color: var(--paper);
+    --card-bg: var(--surface);
+    --text-color: var(--ink);
+    --primary-color: var(--accent);
+    --secondary-color: var(--muted);
+    --border-color: var(--line);
+    --hover-color: var(--lavender);
+    margin: 0;
+    color: var(--ink);
+    background: var(--paper);
+    font-family: 'Avenir Next', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+}
+.directory-theme .top-nav-bar {
+    background: var(--surface);
+    border-bottom: 1px solid var(--line);
+    box-shadow: none;
+}
+.directory-theme .top-nav-bar .sidebar-logo { background: transparent; }
+.directory-theme .top-nav-bar .sidebar-logo span { color: var(--ink); }
+.directory-theme .right-nav-links { gap: 4px; }
+.directory-theme .top-nav-link,
+.directory-theme .top-nav-link.top-nav-special {
+    color: var(--ink);
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+    border-radius: 6px;
+    margin: 0;
+    padding: 8px 10px;
+    font-size: .83rem;
+    white-space: nowrap;
+}
+.directory-theme .top-nav-link:hover,
+.directory-theme .top-nav-link.active {
+    background: var(--lavender);
+    color: var(--accent);
+    transform: none;
+}
+.directory-theme .language-nav-toggle,
+.directory-theme .header-bookmark-btn { border-radius: 6px; box-shadow: none; }
+.directory-theme .language-nav-toggle.active { background: var(--accent); color: white; }
+.directory-theme .sidebar { background: var(--rail); box-shadow: none; border-right: 1px solid var(--line); }
+.directory-theme .sidebar .nav-link {
+    min-height: 38px;
+    padding: 8px 12px;
+    margin: 3px 0;
+    border-radius: 7px;
+    color: var(--ink);
+    font-size: .87rem;
+    font-weight: 600;
+    box-shadow: none;
+}
+.directory-theme .sidebar .nav-link:hover,
+.directory-theme .sidebar .nav-link.active {
+    background: #ded7f3;
+    color: #36256f;
+    transform: none;
+}
+.directory-theme .sidebar .nav-link i { min-width: 20px; }
+.directory-theme .sidebar .sidebar-group-label { color: var(--muted); font-size: .73rem; }
+.directory-theme .search-container {
+    padding: clamp(22px, 3vw, 42px);
+    margin: 1.4rem 0 1rem;
+    background: var(--lavender);
+    border: 1px solid #d7cdee;
+    border-radius: 16px;
+    box-shadow: none;
+    text-align: left;
+}
+.directory-theme .search-title {
+    font-size: clamp(2.15rem, 4.3vw, 4.3rem);
+    line-height: 1.1;
+    font-weight: 800;
+    letter-spacing: -.055em;
+    color: var(--ink);
+}
+.directory-theme .search-subtitle { color: var(--muted); margin: .65rem 0 1.35rem; }
+.directory-theme .search-box,
+.directory-theme .search-box:focus-within {
+    max-width: 760px;
+    width: 100%;
+    margin: 0;
+    padding: 4px;
+    background: var(--surface);
+    border: 1px solid #c9bddf;
+    border-radius: 8px;
+    box-shadow: none;
+    transform: none;
+}
+.directory-theme .search-border-effect { display: none; }
+.directory-theme .search-input,
+.directory-theme .search-input:focus,
+.directory-theme .search-engine-btn { background: transparent; box-shadow: none; color: var(--ink); }
+.directory-theme .search-button,
+.directory-theme .search-button:hover { background: var(--accent); color: white; box-shadow: none; border-radius: 6px; }
+.directory-shortcuts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 0 0 1.8rem; }
+.directory-shortcut {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+    padding: 14px;
+    text-decoration: none;
+    color: var(--ink);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+}
+.directory-shortcut:hover { border-color: #9e8fc6; color: var(--accent); }
+.directory-shortcut strong, .directory-shortcut small { display: block; }
+.directory-shortcut strong { font-size: .93rem; }
+.directory-shortcut small { color: var(--muted); font-size: .78rem; margin-top: 3px; }
+.directory-shortcut-icon {
+    display: grid;
+    place-items: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 9px;
+    background: #e4ddf7;
+    color: #523c92;
+}
+.directory-shortcut--market .directory-shortcut-icon { background: #f4dfb8; color: #674718; }
+.directory-shortcut--media .directory-shortcut-icon { background: #d8ebdf; color: #255d47; }
+.directory-shortcut-arrow { color: var(--muted); font-size: .78rem; }
+.directory-theme .category-title {
+    padding: 0 0 10px;
+    margin: 0 0 14px;
+    background: transparent;
+    border-radius: 0;
+    border-bottom: 1px solid var(--line);
+    box-shadow: none;
+    transform: none;
+}
+.directory-theme .category-title::before { display: none; }
+.directory-theme .category-title h2 { color: var(--ink); font-size: clamp(1.25rem, 2vw, 1.65rem); font-weight: 800; }
+.directory-theme .category-title h2 i { color: var(--accent); }
+.directory-theme .channel-intro { color: var(--muted); font-size: .9rem; }
+.directory-theme .subcategory-nav {
+    padding: 0 0 5px;
+    background: transparent;
+    box-shadow: none;
+    border: 0;
+    gap: 7px;
+}
+.directory-theme .subcategory-btn,
+.directory-theme .subcategory-btn:hover {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    color: var(--ink);
+    box-shadow: none;
+    transform: none;
+}
+.directory-theme .subcategory-btn.active { background: var(--lavender); color: #36256f; border-color: #c6b8e5; }
+.directory-theme .site-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 245px), 1fr)); gap: 14px; }
+.directory-theme .site-card,
+.directory-theme .site-card:hover {
+    height: auto;
+    min-height: 190px;
+    border: 1px solid var(--line);
+    border-radius: 11px;
+    background: var(--surface);
+    box-shadow: none;
+    transform: none;
+}
+.directory-theme .site-card:hover { border-color: #a99acb; }
+.directory-theme .site-card::before,
+.directory-theme .site-card::after,
+.directory-theme .site-title::before,
+.directory-theme .site-title::after { display: none; }
+.directory-theme .site-card .card-content { background: transparent; overflow: visible; text-align: left; padding: 16px 15px 9px; }
+.directory-theme .site-card:has(.recommend-tag) .card-content,
+.directory-theme .site-card:has(.magic-tag) .card-content { padding-top: 32px; }
+.directory-theme .site-card .card-header { background: transparent; border: 0; padding: 0; margin: 0; align-items: stretch; }
+.directory-theme .site-card .site-title,
+.directory-theme .site-card:hover .site-title {
+    color: var(--ink);
+    font-size: 1.02rem;
+    font-weight: 750;
+    line-height: 1.42;
+    justify-content: start;
+    text-align: left;
+    text-shadow: none;
+    transform: none;
+    width: 100%;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    overflow-wrap: anywhere;
+    background: transparent;
+    box-shadow: none;
+}
+.directory-theme .site-card .site-desc { color: var(--muted); text-align: left; padding: 0; margin: .4rem 0; -webkit-line-clamp: unset; }
+.directory-theme .site-card .site-tags { justify-content: start; margin: auto 0 0; padding: 5px 0 0; max-width: 100%; }
+.directory-theme .site-card .site-tag { color: #46386a; background: #f2edf8; border: 0; border-radius: 4px; padding: 2px 6px; font-size: .72rem; white-space: normal; text-shadow: none; }
+.directory-theme .recommend-tag { top: 0; left: 0; background: #e9e0f8; color: #493479; box-shadow: none; border-radius: 9px 0 6px 0; font-size: .68rem; }
+.directory-theme .site-card .card-footer { padding: 5px 15px 10px; background: transparent; border: 0; text-align: right; }
+.directory-theme .site-card .visit-btn,
+.directory-theme .site-card .visit-btn:hover { color: var(--accent); background: transparent; box-shadow: none; font-size: .8rem; padding: 4px 0; transform: none; }
+.directory-theme .site-card .visit-btn:hover { text-decoration: underline; }
+.directory-theme .footer-categories,
+.directory-theme .footer-about { background: var(--surface); box-shadow: none; border: 1px solid var(--line); }
+.directory-theme :is(a, button, input):focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (max-width: 1050px) { .directory-shortcut { grid-template-columns: auto minmax(0, 1fr); } .directory-shortcut-arrow { display: none; } }
+@media (max-width: 768px) {
+    .directory-theme .search-container { margin-top: .65rem; }
+    .directory-shortcuts { grid-template-columns: 1fr; gap: 7px; margin-bottom: 1.4rem; }
+    .directory-shortcut { grid-template-columns: auto minmax(0, 1fr) auto; padding: 9px 12px; }
+    .directory-shortcut-icon { height: 32px; width: 32px; }
+    .directory-shortcut-arrow { display: block; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .directory-theme { scroll-behavior: auto; }
+    .directory-theme *, .directory-theme *::before, .directory-theme *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+.directory-menu-toggle { display: none; }
+@media (max-width: 768px) {
+    body.directory-theme { padding-top: 64px; }
+    .directory-theme .main-content { padding: 10px 14px 1rem; }
+    .directory-theme .top-nav-links { gap: 8px; }
+    .directory-theme .top-nav-bar .sidebar-logo img { width: 30px; height: 30px; margin-right: 6px; }
+    .directory-theme .top-nav-bar .sidebar-logo span { font-size: .98rem; }
+    .directory-theme .header-bookmark-btn span { display: none; }
+    .directory-theme .header-bookmark-btn { padding: 6px 7px; }
+    .directory-menu-toggle {
+        display: inline-grid;
+        place-items: center;
+        width: 34px;
+        height: 34px;
+        flex: 0 0 auto;
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        background: var(--surface);
+        color: var(--ink);
+        font-size: 1.15rem;
+    }
+    .directory-theme .sidebar.directory-menu-open { display: block; max-width: 86vw; z-index: 1049; box-shadow: 12px 0 26px rgba(37, 36, 58, .14); }
+    .directory-theme .search-box { display: flex; flex-flow: row nowrap; gap: 4px; }
+    .directory-theme .search-engine-selector { flex: 0 0 auto; width: auto; }
+    .directory-theme .search-engine-btn { padding: 7px; font-size: .76rem; white-space: nowrap; }
+    .directory-theme .search-input { flex: 1 1 0; width: 0; min-width: 0; padding: 8px 4px; }
+    .directory-theme .search-button { flex: 0 0 auto; width: auto; margin: 0; padding: 8px; font-size: .76rem; }
+    .directory-theme .clear-search-btn { flex: 0 0 auto; padding: 4px; margin: 0; }
+    .directory-theme .subcategory-btn { font-size: .77rem; padding: 6px 9px; }
+}

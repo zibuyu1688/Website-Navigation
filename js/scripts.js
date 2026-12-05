@@ -3626,4 +3626,30 @@ document.addEventListener('DOMContentLoaded', function() {
     }
     
     console.log('页面初始化完成');
-}); 
+});
+
+document.addEventListener('DOMContentLoaded', () => {
+    const toggle = document.getElementById('directory-menu-toggle');
+    const sidebar = document.getElementById('directory-sidebar');
+    if (!toggle || !sidebar) return;
+
+    const setExpanded = (expanded) => {
+        toggle.setAttribute('aria-expanded', String(expanded));
+        sidebar.classList.toggle('directory-menu-open', expanded);
+    };
+
+    toggle.addEventListener('click', () => {
+        setExpanded(toggle.getAttribute('aria-expanded') !== 'true');
+    });
+    sidebar.addEventListener('click', (event) => {
+        if (event.target.closest('.nav-link[onclick*="showCategory"]')) {
+            setExpanded(false);
+        }
+    });
+    document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+            setExpanded(false);
+            toggle.focus();
+        }
+    });
+});
