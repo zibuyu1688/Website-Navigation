@@ -1854,14 +1854,6 @@ const sitesData = {
             subcategory: 'vertical_specialized',
             needsMagic: false
         },
-        {
-            title: 'Canva文本生成器',
-            description: 'Canva设计平台内置的AI文本生成工具，可创建标题、说明和短文',
-            tags: ['设计文本', '标题生成', '图文结合'],
-            url: 'https://www.canva.com/features/ai-text-generator/',
-            subcategory: 'vertical_specialized',
-            needsMagic: true
-        }
     ],
     
     // AI对话
@@ -2316,14 +2308,6 @@ const sitesData = {
             needsMagic: true
         },
         {
-            title: 'Voilà AI',
-            description: '将照片转换为迪士尼风格卡通头像的有趣工具',
-            tags: ['卡通头像', '风格转换', '有趣效果'],
-            url: 'https://voila-ai.com/',
-            subcategory: 'portrait_custom',
-            needsMagic: true
-        },
-        {
             title: 'ToonMe',
             description: '将自拍照转换为卡通化或艺术化效果的应用',
             tags: ['卡通化', '自拍美化', '艺术风格'],
@@ -2369,14 +2353,6 @@ const sitesData = {
         },
         
         // 专业场景生成
-        {
-            title: 'Diagram.codes',
-            description: 'AI驱动的图表和流程图生成工具，适用于专业展示',
-            tags: ['图表生成', '流程图', '专业展示'],
-            url: 'https://diagram.codes/',
-            subcategory: 'commercial_design',
-            needsMagic: true
-        },
         {
             title: 'Architechtures',
             description: '专业建筑渲染AI工具，生成逼真的建筑和景观效果图',
@@ -2602,14 +2578,6 @@ const sitesData = {
             needsMagic: true
         },
         {
-            title: 'LeiaPix',
-            description: '将2D图像转换为沉浸式3D动画，适用于社交媒体和创意展示',
-            tags: ['2D转3D', '深度效果', '动态效果'],
-            url: 'https://www.leiapix.com/',
-            subcategory: 'image_to_video',
-            needsMagic: true
-        },
-        {
             title: 'Moonvalley',
             description: '将静态图片转换为沉浸式动态场景，适合艺术创作',
             tags: ['场景动画', '艺术创作', '沉浸体验'],
@@ -2830,14 +2798,6 @@ const sitesData = {
             description: '专业视频平台提供的AI编辑和增强工具，提升创作效率',
             tags: ['专业平台', 'AI编辑', '创作辅助'],
             url: 'https://help.vimeo.com/hc/en-us/articles/22089057744657-About-Vimeo-AI',
-            subcategory: 'short_video',
-            needsMagic: true
-        },
-        {
-            title: 'Supercreator',
-            description: '一站式短视频创作平台，自动生成脚本并辅助剪辑',
-            tags: ['脚本生成', '辅助剪辑', '短视频'],
-            url: 'https://www.supercreator.com/',
             subcategory: 'short_video',
             needsMagic: true
         },
@@ -5592,13 +5552,6 @@ const aiSearchData = [
         tags: ["旅行规划", "行程助手"],
         subcategory: "life_search"
     },
-    {
-        name: "MovieGPT",
-        description: "AI电影推荐搜索，根据观影偏好推荐电影",
-        url: "https://www.moviegpt.com/",
-        tags: ["电影推荐", "娱乐"],
-        subcategory: "life_search"
-    },
     
     // 产品/公司类
     {
@@ -5606,13 +5559,6 @@ const aiSearchData = [
         description: "AI驱动的公司和网站流量分析工具",
         url: "https://www.similarweb.com/",
         tags: ["网站分析", "竞争情报"],
-        subcategory: "product_search"
-    },
-    {
-        name: "Crunchbase",
-        description: "公司信息和投资数据搜索平台，集成AI搜索功能",
-        url: "https://www.crunchbase.com/",
-        tags: ["公司信息", "投资数据"],
         subcategory: "product_search"
     },
 ]

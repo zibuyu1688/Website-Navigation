@@ -1573,14 +1573,6 @@ const sitesData = {
             subcategory: 'vertical_specialized',
             needsMagic: false
         },
-        {
-            title: 'Canva Text Generator',
-            description: 'An AI text generation tool built into Canva for titles, descriptions, and short-form supporting copy.',
-            tags: ['design text', 'title generation', 'visual copy'],
-            url: 'https://www.canva.com/features/ai-text-generator/',
-            subcategory: 'vertical_specialized',
-            needsMagic: true
-        },
         
        
     
@@ -1848,14 +1840,6 @@ const sitesData = {
             needsMagic: true
         },
         {
-            title: 'Voilà AI',
-            description: 'An AI - driven logo design tool that helps create professional brand identities',
-            tags: ['brand suite', 'logo design', 'color scheme'],
-            url: 'https://voila-ai.com/',
-            subcategory: 'fun_tools',
-            needsMagic: true
-        },
-        {
             title: 'ToonMe',
             description: 'An AI - driven logo design tool that helps create professional brand identities',
             tags: ['brand suite', 'logo design', 'color scheme'],
@@ -1901,14 +1885,6 @@ const sitesData = {
         },
         
         // 专业场景生成
-        {
-            title: 'Diagram.codes',
-            description: 'An AI - driven logo design tool that helps create professional brand identities',
-            tags: ['brand suite', 'logo design', 'color scheme'],
-            url: 'https://diagram.codes/',
-            subcategory: 'professional_scene',
-            needsMagic: true
-        },
         {
             title: 'Architechtures',
             description: 'An AI - driven logo design tool that helps create professional brand identities',
@@ -2036,14 +2012,6 @@ const sitesData = {
         },
 
         // Multimodal and Multi-model Platforms
-        {
-            title: 'Muse',
-            description: 'Meta assistant with multimodal interactions across text and images',
-            tags: ['Meta AI', 'multimodal', 'ecosystem'],
-            url: 'https://www.meta.ai/',
-            subcategory: 'multimodal_ai',
-            needsMagic: true
-        },
         {
             title: 'Monica',
             description: 'Browser AI assistant for reading, writing, translation, and multi-model chat',
@@ -2189,14 +2157,6 @@ const sitesData = {
             "description": "An AI platform focusing on converting static images into smooth animations, supporting multiple animation styles",
             "tags": ["image animation", "diverse styles", "creative tool"],
             "url": "https://www.morphstudio.io/",
-            "subcategory": "image_to_video",
-            "needsMagic": true
-        },
-        {
-            "title": "LeiaPix",
-            "description": "Converts 2D images into immersive 3D animations, suitable for social media and creative display",
-            "tags": ["2D to 3D conversion", "depth effect", "dynamic effect"],
-            "url": "https://www.leiapix.com/",
             "subcategory": "image_to_video",
             "needsMagic": true
         },
@@ -2418,14 +2378,6 @@ const sitesData = {
             description: 'Professional video platform provides AI editing and enhancement tools to improve creation efficiency',
             tags: ['professional platform', 'AI editing', 'creation assistance'],
             url: 'https://help.vimeo.com/hc/en-us/articles/22089057744657-About-Vimeo-AI',
-            subcategory: 'short_video',
-            needsMagic: true
-        },
-        {
-            title: 'Supercreator',
-            description: 'All-in-one short-video creation platform that helps generate scripts and streamline editing',
-            tags: ['script generation', 'editing assistance', 'short video'],
-            url: 'https://www.supercreator.com/',
             subcategory: 'short_video',
             needsMagic: true
         },
@@ -4989,13 +4941,6 @@ const aiSearchData = [
         tags: ["Travel Planning", "Itinerary Assistant"],
         subcategory: "life_search"
     },
-    {
-        name: "MovieGPT",
-        description: "AI movie recommendation search, recommending movies based on viewing preferences",
-        url: "https://www.moviegpt.com/",
-        tags: ["Movie Recommendations", "Entertainment"],
-        subcategory: "life_search"
-    },
     
     // 产品/公司类
     {
@@ -5003,13 +4948,6 @@ const aiSearchData = [
         description: "AI-driven company and website traffic analysis tool",
         url: "https://www.similarweb.com/",
         tags: ["Website Analysis", "Competitive Intelligence"],
-        subcategory: "product_search"
-    },
-    {
-        name: "Crunchbase",
-        description: "Company information and investment data search platform, integrated AI search functionality",
-        url: "https://www.crunchbase.com/",
-        tags: ["Company Information", "Investment Data"],
         subcategory: "product_search"
     },
 ]
