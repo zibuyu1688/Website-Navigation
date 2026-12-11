@@ -3614,26 +3614,6 @@ const sitesData = {
 ],
 
     // AI搜索
-    ai_search: [
-        {
-            title: 'Perplexity AI',
-            description: 'Provides AI search results with cited sources, offering detailed explanations for complex questions',
-            descriptionEn: 'Provides AI search results with cited sources, offering detailed explanations for complex questions',
-            tags: ['AI Search', 'Smart Q&A', 'Source Citation'],
-            url: 'https://www.perplexity.ai/',
-            subcategory: 'general_search',
-            isRecommended: true
-        },
-        {
-            title: 'NotebookLM',
-            description: 'Google source-grounded research assistant for summaries, cited answers and audio overviews from uploaded materials',
-            descriptionEn: 'Google source-grounded research assistant for summaries, cited answers and audio overviews from uploaded materials',
-            tags: ['Research Assistant', 'Cited Answers', 'Audio Overview'],
-            url: 'https://notebooklm.google/',
-            subcategory: 'academic_search',
-            isRecommended: true
-        }
-    ],
     resources: [
         {
             title: 'Hugging Face',
@@ -4852,146 +4832,6 @@ const aiPromptsData = [
 // AI搜索工具数据
 // AI搜索工具数据
 // AI搜索工具数据
-const aiSearchData = [
-    // 综合类AI搜索引擎
-    {
-        name: "夸克AI",
-        description: "An integrated application by Alibaba featuring AI search, cloud storage, document editing and content creation",
-        url: "https://quark.cn",
-        tags: ["Alibaba", "Integrated App"],
-        subcategory: "general_search"
-    },
-    {
-        name: "Perplexity AI", 
-        description: "Highly interactive conversational AI search engine with source tracing and real-time web search",
-        url: "https://www.perplexity.ai/",
-        tags: ["Conversational Search", "Source Tracing"],
-        subcategory: "general_search"
-    },
-    
-    
-    // 学术科研类
-    {
-        name: "Consensus",
-        description: "AI search engine focused on academic research, searching and summarizing scientific papers",
-        url: "https://consensus.app/",
-        tags: ["Academic Research", "Paper Search"],
-        subcategory: "academic_search"
-    },
-    {
-        name: "Elicit",
-        description: "AI research assistant that helps find relevant papers and summarize research findings",
-        url: "https://elicit.com/",
-        tags: ["Research Tool", "Paper Analysis"],
-        subcategory: "academic_search"
-    },
-    {
-        name: "NotebookLM",
-        description: "Google's source-grounded research assistant for uploaded materials, cited answers and audio overviews",
-        url: "https://notebooklm.google/",
-        tags: ["Research Assistant", "Cited Answers"],
-        subcategory: "academic_search"
-    },
-    {
-            name: "ResearchRabbit",
-            description: "Academic literature discovery tool, visualizing citation relationships and related research",
-            url: "https://www.researchrabbit.ai/",
-            tags: ["Literature Discovery", "Citation Analysis"],
-            subcategory: "academic_search"
-        },
-        
-    {
-        "name": "AMiner",
-        "logo": "https://www.aminer.cn/favicon.ico",
-        "description": "Zhipu AI academic platform, providing scholar portraits, paper recommendations and trend analysis based on large models",
-        "url": "https://www.aminer.cn",
-        "tags": ["Academic Graph", "Research Analysis"],
-        "subcategory": "academic_search"
-    },
-    
-    {
-        "name": "Devv",
-        "logo": "https://devv.ai/favicon.ico",
-        "description": "New-generation search engine designed specifically for programmers, supporting code snippet search and API document direct access",
-        "url": "https://devv.ai",
-        "tags": ["Code Search", "Developer Tools"],
-        "subcategory": "programming_search"
-    },
-    
-    {
-        "name": "AlphaSense",
-        "logo": "https://www.alpha-sense.com/favicon.ico",
-        "description": "AI platform exclusively for financial professionals, integrating financial statements, news and industry analysis data",
-        "url": "https://www.alpha-sense.com/",
-        "tags": ["Financial Data", "Industry Analysis"],
-        "subcategory": "finance_search"
-    },
-    
-    {
-        "name": "点点（小红书）",
-        "logo": "https://www.xiaohongshu.com/favicon.ico",
-        "description": "Xiaohongshu life scene AI search, covering practical recommendations for food, travel and shopping",
-        "url": "https://www.xiaohongshu.com",
-        "tags": ["Life Recommendations", "Scene Search"],
-        "subcategory": "life_search"
-    },
-    
-    {
-        "name": "Flowith",
-        "logo": "https://flowith.com/favicon.ico",
-        "description": "Node-based interactive AI tool, connecting search and dialogue content through visual graph",
-        "url": "https://flowith.com",
-        "tags": ["Visual Search", "Knowledge Graph"],
-        "subcategory": "innovative_search"
-    },
-    
-    {
-        "name": "Exa AI",
-        "logo": "https://exa.ai/favicon.ico",
-        "description": "Search engine designed specifically for AI models, optimizing RAG (retrieval-augmented generation) effects",
-        "url": "https://exa.ai",
-        "tags": ["AI Development", "Model Training"],
-        "subcategory": "tech_search"
-    },
-    
-    {
-        "name": "纳米搜索（360）",
-        "logo": "https://ai.360.cn/favicon.ico",
-        "description": "360 launched AI search, automatically generating video summary from text results",
-        "url": "https://ai.360.cn",
-        "tags": ["Video Generation", "Multimedia Search"],
-        "subcategory": "special_search"
-    },
-    
-    // 编程开发类
-    {
-        name: "AskCodi",
-        description: "Programming question-and-answer assistant, providing timely code suggestions and solutions",
-        url: "https://www.askcodi.com/",
-        tags: ["Programming Q&A", "Code Suggestions"],
-        subcategory: "programming_search"
-    },
-    
-    // 金融/商业类
-    
-    // 生活娱乐类
-    {
-        name: "Copilot.travel",
-        description: "AI travel planning assistant, helping plan trips, find attractions and create itineraries",
-        url: "https://www.copilot.travel/",
-        tags: ["Travel Planning", "Itinerary Assistant"],
-        subcategory: "life_search"
-    },
-    
-    // 产品/公司类
-    {
-        name: "SimilarWeb AI",
-        description: "AI-driven company and website traffic analysis tool",
-        url: "https://www.similarweb.com/",
-        tags: ["Website Analysis", "Competitive Intelligence"],
-        subcategory: "product_search"
-    },
-]
 // 加载所有站点数据
 function loadAllSitesData() {
     const legacyLoaderNames = [
@@ -5005,8 +4845,7 @@ function loadAllSitesData() {
         'loadAiAudioTools',
         'loadAiDesignTools',
         'loadAiCodingTools',
-        'loadAiPromptsTools',
-        'loadAiSearchTools'
+        'loadAiPromptsTools'
     ];
 
     legacyLoaderNames.forEach(loaderName => {
@@ -5023,10 +4862,6 @@ function loadAiPromptsTools() {
     loadSitesByCategory(aiPromptsData, 'ai-prompts-grid');
 }
 
-// 加载AI搜索工具
-function loadAiSearchTools() {
-    loadSitesByCategory(aiSearchData, 'ai-search-grid');
-}
 
 // ... existing code ...
 

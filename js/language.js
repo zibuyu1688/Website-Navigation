@@ -100,7 +100,6 @@ const languageData = {
         'menu_chinese_resources': '中文AI提示词资源',
         'menu_other_tools': 'AI提示词辅助工具',
         'menu_ai_search': 'AI搜索',
-        'menu_general_search': 'AI搜索引擎',
         'menu_academic_search': 'AI学术搜索',
         'menu_programming_search': 'AI编程搜索',
         'menu_finance_search': 'AI金融与商业搜索',
@@ -258,7 +257,6 @@ const languageData = {
         'menu_craft_office': 'Office',
         'menu_craft_dev': 'Developer Tools',
         'menu_craft_third': 'Community Apps',
-        'menu_general_search': 'AI Search Engines',
         'menu_academic_search': 'AI Academic Search',
         'menu_programming_search': 'AI Code Search',
         'menu_finance_search': 'AI Finance Search',
@@ -668,7 +666,6 @@ function updateNavMenuTexts() {
         
         // AI搜索子菜单
         const aiSearchItems = {
-            'general_search': 'menu_general_search',
             'academic_search': 'menu_academic_search',
             'programming_search': 'menu_programming_search',
             'finance_search': 'menu_finance_search',

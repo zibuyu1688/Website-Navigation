@@ -3929,26 +3929,6 @@ const sitesData = {
     ],
     
     // AI搜索
-    ai_search: [
-        {
-            title: 'Perplexity AI',
-            description: '提供具有引用来源的AI搜索结果，能针对复杂问题给出详细解释',
-            descriptionEn: 'Provides AI search results with cited sources, offering detailed explanations for complex questions',
-            tags: ['AI搜索', '智能问答', '引用溯源'],
-            url: 'https://www.perplexity.ai/',
-            subcategory: 'general_search',
-            isRecommended: true
-        },
-        {
-            title: 'NotebookLM',
-            description: 'Google推出的来源驱动研究助手，可基于上传资料生成摘要、引用回答和音频概览',
-            descriptionEn: 'Google source-grounded research assistant for summaries, cited answers and audio overviews from uploaded materials',
-            tags: ['研究助手', '引用回答', '音频概览'],
-            url: 'https://notebooklm.google/',
-            subcategory: 'academic_search',
-            isRecommended: true
-        }
-    ],
     resources: [
         {
             title: 'Hugging Face',
@@ -5458,151 +5438,6 @@ const aiPromptsData = [
 // AI搜索工具数据
 // AI搜索工具数据
 // AI搜索工具数据
-const aiSearchData = [
-    // 综合类AI搜索引擎
-    {
-        name: "夸克AI",
-        description: "阿里旗下，集成AI搜索、网盘、文档编辑、内容创作的一体化应用",
-        url: "https://quark.cn",
-        tags: ["阿里", "一体化应用"],
-        subcategory: "general_search"
-    },
-    {
-        name: "Perplexity AI",
-        description: "强交互的对话式AI搜索引擎，支持溯源和实时网络检索",
-        url: "https://www.perplexity.ai/",
-        tags: ["对话式搜索", "溯源"],
-        subcategory: "general_search"
-    },
-    {
-        name: "百度文心一言",
-        description: "百度推出的AI搜索服务，提供中文内容理解和生成能力",
-        url: "https://yiyan.baidu.com/",
-        tags: ["百度", "中文搜索"],
-        subcategory: "general_search"
-    },
-    
-    // 学术科研类
-    {
-        name: "Consensus",
-        description: "专注学术研究的AI搜索引擎，搜索和总结科学论文",
-        url: "https://consensus.app/",
-        tags: ["学术研究", "论文搜索"],
-        subcategory: "academic_search"
-    },
-    {
-        name: "Elicit",
-        description: "AI研究助手，帮助查找相关论文并总结研究发现",
-        url: "https://elicit.com/",
-        tags: ["研究工具", "论文分析"],
-        subcategory: "academic_search"
-    },
-    {
-        name: "NotebookLM",
-        description: "Google推出的来源驱动研究助手，可基于上传资料生成摘要、引用回答和音频概览",
-        url: "https://notebooklm.google/",
-        tags: ["研究助手", "引用回答"],
-        subcategory: "academic_search"
-    },
-    {
-        name: "ResearchRabbit",
-        description: "学术文献发现工具，可视化引用关系和相关研究",
-        url: "https://www.researchrabbit.ai/",
-        tags: ["文献发现", "引用分析"],
-        subcategory: "academic_search"
-    },
-    {
-        "name": "AMiner",
-        "logo": "https://www.aminer.cn/favicon.ico",
-        "description": "智谱AI推出的学术平台，基于大模型提供学者画像、论文推荐和趋势分析",
-        "url": "https://www.aminer.cn",
-        "tags": ["学术图谱", "科研分析"],
-        "subcategory": "academic_search"
-    },
-    
-    {
-        "name": "Devv",
-        "logo": "https://devv.ai/favicon.ico",
-        "description": "专为程序员设计的新一代搜索引擎，支持代码片段搜索和API文档直达",
-        "url": "https://devv.ai",
-        "tags": ["代码搜索", "开发者工具"],
-        "subcategory": "programming_search"
-    },
-    
-    {
-        "name": "AlphaSense",
-        "logo": "https://www.alpha-sense.com/favicon.ico",
-        "description": "金融专业人士专用的AI平台，整合财报、新闻和行业分析数据",
-        "url": "https://www.alpha-sense.com/",
-        "tags": ["金融数据", "行业分析"],
-        "subcategory": "finance_search"
-    },
-    
-    {
-        "name": "点点（小红书）",
-        "logo": "https://www.xiaohongshu.com/favicon.ico",
-        "description": "小红书推出的生活场景AI搜索，涵盖美食、旅行、购物等实用推荐",
-        "url": "https://www.xiaohongshu.com",
-        "tags": ["生活推荐", "场景搜索"],
-        "subcategory": "life_search"
-    },
-    
-    {
-        "name": "Flowith",
-        "logo": "https://flowith.com/favicon.ico",
-        "description": "节点式交互AI工具，通过可视化图谱连接搜索与对话内容",
-        "url": "https://flowith.com",
-        "tags": ["可视化搜索", "知识图谱"],
-        "subcategory": "innovative_search"
-    },
-    
-    {
-        "name": "Exa AI",
-        "logo": "https://exa.ai/favicon.ico",
-        "description": "专为AI模型设计的搜索引擎，优化了RAG（检索增强生成）效果",
-        "url": "https://exa.ai",
-        "tags": ["AI开发", "模型训练"],
-        "subcategory": "tech_search"
-    },
-    
-    {
-        "name": "纳米搜索（360）",
-        "logo": "https://ai.360.cn/favicon.ico",
-        "description": "360推出的AI搜索，可将文本结果自动生成短视频摘要",
-        "url": "https://ai.360.cn",
-        "tags": ["视频生成", "多媒体搜索"],
-        "subcategory": "special_search"
-    },
-    
-    // 编程开发类
-    {
-        name: "AskCodi",
-        description: "编程问答助手，提供即时代码建议和解决方案",
-        url: "https://www.askcodi.com/",
-        tags: ["编程问答", "代码建议"],
-        subcategory: "programming_search"
-    },
-    
-    // 金融/商业类
-    
-    // 生活娱乐类
-    {
-        name: "Copilot.travel",
-        description: "AI旅行规划助手，帮助规划旅程、寻找景点和制定行程",
-        url: "https://www.copilot.travel/",
-        tags: ["旅行规划", "行程助手"],
-        subcategory: "life_search"
-    },
-    
-    // 产品/公司类
-    {
-        name: "SimilarWeb AI",
-        description: "AI驱动的公司和网站流量分析工具",
-        url: "https://www.similarweb.com/",
-        tags: ["网站分析", "竞争情报"],
-        subcategory: "product_search"
-    },
-]
 // 加载所有站点数据
 function loadAllSitesData() {
     const legacyLoaderNames = [
@@ -5616,8 +5451,7 @@ function loadAllSitesData() {
         'loadAiAudioTools',
         'loadAiDesignTools',
         'loadAiCodingTools',
-        'loadAiPromptsTools',
-        'loadAiSearchTools'
+        'loadAiPromptsTools'
     ];
 
     legacyLoaderNames.forEach(loaderName => {
@@ -5634,10 +5468,6 @@ function loadAiPromptsTools() {
     loadSitesByCategory(aiPromptsData, 'ai-prompts-grid');
 }
 
-// 加载AI搜索工具
-function loadAiSearchTools() {
-    loadSitesByCategory(aiSearchData, 'ai-search-grid');
-}
 
 // ... existing code ...
 

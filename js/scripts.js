@@ -1707,7 +1707,7 @@ function showCategory(category) {
         console.log('显示AI搜索主分类');
         document.getElementById('ai-search-section').style.display = 'block';
         filterAiSearchSubcategory('all');
-    } else if (category === 'general_search' || category === 'academic_search' || 
+    } else if (category === 'academic_search' || 
                category === 'programming_search' || category === 'finance_search' || 
                category === 'life_search' || category === 'product_search') {
         // AI搜索子分类
@@ -2499,7 +2499,7 @@ const SEO_CATEGORY_GROUPS = {
     ai_design: ['commerce_design', 'ui_ux', 'illustration', 'model_design', 'assistant_tools', 'special_tools'],
     ai_coding: ['code_generation', 'fullstack_dev', 'automation_workflow', 'design_to_code', 'code_review', 'natural_language_dev', 'low_code', 'cloud_ide'],
     ai_prompts: ['prompt_platforms', 'sd_tools', 'chatgpt_prompts', 'visual_tools', 'chinese_resources', 'other_tools'],
-    ai_search: ['general_search', 'academic_search', 'programming_search', 'finance_search', 'life_search', 'product_search'],
+    ai_search: ['academic_search', 'programming_search', 'finance_search', 'life_search', 'product_search'],
     craft_apps: ['craft_ai', 'craft_design', 'craft_video', 'craft_audio', 'craft_cad', 'craft_office', 'craft_dev', 'craft_third']
 };
 
