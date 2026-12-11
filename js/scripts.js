@@ -1589,7 +1589,7 @@ function showCategory(category) {
                category === 'domain' || category === 'server' || category === 'payment' || 
                category === 'erp' || category === 'network' || category === 'account' || 
                category === 'temp-mail' || category === 'ip-proxy' || category === 'browser' || 
-               category === 'backlink' || category === 'content' || category === 'learning') {
+               category === 'backlink' || category === 'backlink_submit' || category === 'content' || category === 'learning') {
         // 建站工具子分类
         console.log('显示建站工具子分类:', category);
         document.getElementById('website-section').style.display = 'block';
@@ -2490,7 +2490,7 @@ const SEO_CATEGORY_GROUPS = {
     ecommerce: ['amazon', 'aliexpress', 'ebay', 'lazada', 'shopee', 'tiktok-shop', 'temu', 'mercado-libre', 'shopify', 'other-ecommerce'],
     ecommerce_zone: ['ai_selection', 'ai_model', 'product_photo', 'listing_writing', 'ad_assistant'],
     social: ['social-global', 'social-china'],
-    website: ['seo', 'keyword', 'analytics', 'domain', 'server', 'payment', 'erp', 'network', 'account', 'temp-mail', 'ip-proxy', 'browser', 'backlink', 'content', 'learning'],
+    website: ['seo', 'keyword', 'analytics', 'domain', 'server', 'payment', 'erp', 'network', 'account', 'temp-mail', 'ip-proxy', 'browser', 'backlink', 'backlink_submit', 'content', 'learning'],
     ai_chat: ['general_assistant', 'entertainment_ai', 'role_play', 'multimodal_ai', 'professional_ai', 'international_ai'],
     ai_writing: ['model_reasoning', 'productivity_longform', 'content_safety', 'vertical_specialized'],
     ai_image: ['general_image', 'portrait', 'background', 'brand_design', 'photo_enhancement', 'anime', 'fun_tools', 'fashion', 'image_editing', 'professional_scene'],
@@ -2507,6 +2507,7 @@ function getSeoLabel(key, isEnglish) {
     const map = {
         home: isEnglish ? 'Home' : '首页',
         search: isEnglish ? 'Search Results' : '搜索结果',
+        backlink_submit: isEnglish ? 'URL Submission' : '外链提交',
         video_downloads: isEnglish ? 'Video Downloads' : '视频下载',
         github_repos: isEnglish ? 'GitHub Open Source Picks' : 'GitHub 开源精选',
         craft_apps: isEnglish ? 'Craft Open-Source Creative Apps' : 'Craft 开源创作软件',

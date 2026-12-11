@@ -1706,6 +1706,47 @@ const sitesData = {
             url: 'https://majestic.com/',
             subcategory: 'backlink',
             needsMagic: true
+        },
+        // 外链提交：搜索引擎站长平台，提交网址 / Sitemap 加速收录
+        {
+            title: '头条搜索站长平台',
+            titleEn: 'Toutiao Search Webmaster Platform',
+            description: '提交网站到头条搜索，加快网址收录。',
+            descriptionEn: 'Submit your site to Toutiao Search to speed up indexing.',
+            tags: ['头条', '外链提交', '收录加速'],
+            tagsEn: ['Toutiao', 'URL Submission', 'Indexing'],
+            url: 'https://zhanzhang.toutiao.com/',
+            subcategory: 'backlink_submit'
+        },
+        {
+            title: 'Google Search Console',
+            description: '谷歌站长平台：验证站点、提交 Sitemap、查收录。',
+            descriptionEn: 'Google webmaster platform: verify site ownership, submit sitemaps and check indexing.',
+            tags: ['谷歌', '外链提交', 'Sitemap'],
+            tagsEn: ['Google', 'URL Submission', 'Sitemap'],
+            url: 'https://search.google.com/search-console',
+            subcategory: 'backlink_submit',
+            needsMagic: true
+        },
+        {
+            title: '百度搜索资源平台',
+            titleEn: 'Baidu Search Resource Platform',
+            description: '百度站长平台：手动提交/API 推送网址、查收录。',
+            descriptionEn: 'Baidu webmaster platform: manual and API URL submission, plus index checks.',
+            tags: ['百度', '外链提交', 'API推送'],
+            tagsEn: ['Baidu', 'URL Submission', 'API Push'],
+            url: 'https://ziyuan.baidu.com/',
+            subcategory: 'backlink_submit'
+        },
+        {
+            title: 'Bing Webmaster Tools',
+            description: '必应站长平台：提交网址和 Sitemap，覆盖 Yahoo 等。',
+            descriptionEn: 'Bing webmaster tools: submit URLs and sitemaps, also covering Yahoo and other engines.',
+            tags: ['Bing', '外链提交', 'Sitemap'],
+            tagsEn: ['Bing', 'URL Submission', 'Sitemap'],
+            url: 'https://www.bing.com/webmasters/',
+            subcategory: 'backlink_submit',
+            needsMagic: true
         }
     ],
     

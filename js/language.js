@@ -34,6 +34,7 @@ const languageData = {
         'menu_ip_proxy': 'IP代理',
         'menu_browser': '指纹浏览器',
         'menu_backlink': '反向外链',
+        'menu_backlink_submit': '外链提交',
         'menu_content': '内容优化',
         'menu_learning': '学习资料',
         'menu_ai_chat': 'AI对话',
@@ -182,6 +183,7 @@ const languageData = {
         'menu_ip_proxy': 'IP Proxy',
         'menu_browser': 'Fingerprint Browsers',
         'menu_backlink': 'Backlinks',
+        'menu_backlink_submit': 'URL Submission',
         'menu_content': 'Content Optimization',
         'menu_learning': 'Learning Resources',
         'menu_ai_chat': 'AI Chat',
@@ -564,6 +566,7 @@ function updateNavMenuTexts() {
             'ip-proxy': 'menu_ip_proxy',
             'browser': 'menu_browser',
             'backlink': 'menu_backlink',
+            'backlink_submit': 'menu_backlink_submit',
             'content': 'menu_content',
             'learning': 'menu_learning'
         };
@@ -767,6 +770,7 @@ function updateSubcategoryButtons() {
             'filterSubcategory(\'ip-proxy\')': 'menu_ip_proxy',
             'filterSubcategory(\'browser\')': 'menu_browser',
             'filterSubcategory(\'backlink\')': 'menu_backlink',
+            'filterSubcategory(\'backlink_submit\')': 'menu_backlink_submit',
             'filterSubcategory(\'content\')': 'menu_content',
             'filterSubcategory(\'learning\')': 'menu_learning',
 

@@ -1425,6 +1425,47 @@ const sitesData = {
             url: 'https://majestic.com/',
             subcategory: 'backlink',
             needsMagic: true
+        },
+        // URL submission: search engine webmaster platforms for sitemap and indexing
+        {
+            title: 'Toutiao Search Webmaster Platform',
+            titleEn: 'Toutiao Search Webmaster Platform',
+            description: 'Submit your site to Toutiao Search to speed up indexing.',
+            descriptionEn: 'Submit your site to Toutiao Search to speed up indexing.',
+            tags: ['Toutiao', 'URL Submission', 'Indexing'],
+            tagsEn: ['Toutiao', 'URL Submission', 'Indexing'],
+            url: 'https://zhanzhang.toutiao.com/',
+            subcategory: 'backlink_submit'
+        },
+        {
+            title: 'Google Search Console',
+            description: 'Google webmaster platform: verify site ownership, submit sitemaps and check indexing.',
+            descriptionEn: 'Google webmaster platform: verify site ownership, submit sitemaps and check indexing.',
+            tags: ['Google', 'URL Submission', 'Sitemap'],
+            tagsEn: ['Google', 'URL Submission', 'Sitemap'],
+            url: 'https://search.google.com/search-console',
+            subcategory: 'backlink_submit',
+            needsMagic: true
+        },
+        {
+            title: 'Baidu Search Resource Platform',
+            titleEn: 'Baidu Search Resource Platform',
+            description: 'Baidu webmaster platform: manual and API URL submission, plus index checks.',
+            descriptionEn: 'Baidu webmaster platform: manual and API URL submission, plus index checks.',
+            tags: ['Baidu', 'URL Submission', 'API Push'],
+            tagsEn: ['Baidu', 'URL Submission', 'API Push'],
+            url: 'https://ziyuan.baidu.com/',
+            subcategory: 'backlink_submit'
+        },
+        {
+            title: 'Bing Webmaster Tools',
+            description: 'Bing webmaster tools: submit URLs and sitemaps, also covering Yahoo and other engines.',
+            descriptionEn: 'Bing webmaster tools: submit URLs and sitemaps, also covering Yahoo and other engines.',
+            tags: ['Bing', 'URL Submission', 'Sitemap'],
+            tagsEn: ['Bing', 'URL Submission', 'Sitemap'],
+            url: 'https://www.bing.com/webmasters/',
+            subcategory: 'backlink_submit',
+            needsMagic: true
         }
     ],
     
