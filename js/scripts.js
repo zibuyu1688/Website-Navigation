@@ -543,10 +543,13 @@ function loadSites() {
         if (Array.isArray(aiSearchData)) {
             aiSearchData.forEach(site => {
                 aiSearchGrid.innerHTML += createSiteCard({
-                    title: site.name,
+                    title: site.name || site.title,
+                    titleEn: site.nameEn || site.titleEn,
                     description: site.description,
+                    descriptionEn: site.descriptionEn,
                     url: site.url,
                     tags: site.tags || [],
+                    tagsEn: site.tagsEn,
                     subcategory: site.subcategory,
                     needsMagic: site.needsMagic || false,
                     isRecommended: site.isRecommended || false
