@@ -194,117 +194,115 @@
 4. 英国站前台 — https://www.amazon.co.uk/
 5. 德国站前台 — https://www.amazon.de/
 6. 日本站前台 — https://www.amazon.co.jp/
-7. 英国站后台 — https://sellercentral.amazon.co.uk/
-8. 德国站后台 — https://sellercentral.amazon.de/
-9. 日本站后台 — https://sellercentral-japan.amazon.com/
+7. 西班牙站前台 — https://www.amazon.es/
+8. 加拿大站前台 — https://www.amazon.ca/
+9. 墨西哥站前台 — https://www.amazon.com.mx/
+10. 英国站后台 — https://sellercentral.amazon.co.uk/
+11. 德国站后台 — https://sellercentral.amazon.de/
+12. 日本站后台 — https://sellercentral-japan.amazon.com/
 
 ### shopify
-10. Shopify — https://www.shopify.com/
+13. Shopify — https://www.shopify.com/
 
 ### other
-11. WooCommerce — https://woocommerce.com/
-12. WordPress — https://wordpress.org/
-13. Webflow — https://webflow.com/
-14. Wix — https://www.wix.com/
-15. BigCommerce — https://www.bigcommerce.com/
+14. WooCommerce — https://woocommerce.com/
+15. WordPress — https://wordpress.org/
+16. Webflow — https://webflow.com/
+17. Wix — https://www.wix.com/
+18. BigCommerce — https://www.bigcommerce.com/
 
 ### aliexpress
-16. 速卖通 — https://www.aliexpress.com/
-17. 速卖通卖家平台 — https://seller.aliexpress.com/
+19. 速卖通 — https://www.aliexpress.com/
+20. 速卖通卖家平台 — https://seller.aliexpress.com/
 
 ### other
-18. 1688 — https://www.1688.com/
-19. Alibaba.com — https://www.alibaba.com/
+21. 1688 — https://www.1688.com/
+22. Alibaba.com — https://www.alibaba.com/
 
 ### shopee
-20. Shopee 跨境卖家中心 — https://seller.shopee.cn/
-21. Shopee 新加坡 — https://shopee.sg/
-22. Shopee 马来西亚 — https://shopee.com.my/
-23. Shopee 印尼 — https://shopee.co.id/
-24. Shopee 泰国 — https://shopee.co.th/
-25. Shopee 菲律宾 — https://shopee.ph/
-26. Shopee 越南 — https://shopee.vn/
-27. Shopee 巴西 — https://shopee.com.br/
+23. Shopee 跨境卖家中心 — https://seller.shopee.cn/
+24. Shopee 新加坡 — https://shopee.sg/
+25. Shopee 马来西亚 — https://shopee.com.my/
+26. Shopee 印尼 — https://shopee.co.id/
+27. Shopee 泰国 — https://shopee.co.th/
+28. Shopee 菲律宾 — https://shopee.ph/
+29. Shopee 越南 — https://shopee.vn/
+30. Shopee 巴西 — https://shopee.com.br/
 
 ### lazada
-28. 新加坡站 — https://www.lazada.sg
-29. 马来西亚站 — https://www.lazada.com.my
-30. 印尼站 — https://www.lazada.co.id
-31. 泰国站 — https://www.lazada.co.th
-32. 菲律宾站 — https://www.lazada.com.ph
-33. Lazada 越南站 — https://www.lazada.vn/
+31. 新加坡站 — https://www.lazada.sg
+32. 马来西亚站 — https://www.lazada.com.my
+33. 印尼站 — https://www.lazada.co.id
+34. 泰国站 — https://www.lazada.co.th
+35. 菲律宾站 — https://www.lazada.com.ph
+36. Lazada 越南站 — https://www.lazada.vn/
 
 ### ebay
-34. eBay 卖家中心 — https://www.ebay.com/sellercenter
-35. eBay — https://www.ebay.com/
-36. eBay 英国站 — https://www.ebay.co.uk/
+37. eBay 卖家中心 — https://www.ebay.com/sellercenter
+38. eBay — https://www.ebay.com/
+39. eBay 英国站 — https://www.ebay.co.uk/
 
 ### tiktok-shop
-37. TikTok Shop — https://seller-us.tiktok.com/
+40. TikTok Shop — https://seller-us.tiktok.com/
 
 ### temu
-38. Temu — https://www.temu.com/
-39. Temu 卖家中心 — https://seller.temu.com/
+41. Temu — https://www.temu.com/
+42. Temu 卖家中心 — https://seller.temu.com/
 
 ### other
-40. Walmart Marketplace — https://marketplace.walmart.com/
-41. Walmart — https://www.walmart.com/
-42. Etsy — https://www.etsy.com/
-43. Etsy 卖家入驻 — https://www.etsy.com/sell
+43. Walmart Marketplace — https://marketplace.walmart.com/
+44. Walmart — https://www.walmart.com/
+45. Etsy — https://www.etsy.com/
+46. Etsy 卖家入驻 — https://www.etsy.com/sell
 
 ### mercado-libre
-44. Mercado Libre — https://www.mercadolibre.com/
-45. Mercado Libre 跨境卖家 — https://global-selling.mercadolibre.com/
+47. Mercado Libre — https://www.mercadolibre.com/
+48. Mercado Libre 跨境卖家 — https://global-selling.mercadolibre.com/
 
 ### other
-46. SHEIN — https://www.shein.com/
-47. 淘宝 — https://www.taobao.com/
-48. 天猫 — https://www.tmall.com/
-49. 京东 — https://www.jd.com/
+49. SHEIN — https://www.shein.com/
+50. 淘宝 — https://www.taobao.com/
+51. 天猫 — https://www.tmall.com/
+52. 京东 — https://www.jd.com/
 
 ### amazon
-50. Amazon Brand Analytics — https://sellercentral.amazon.com/analytics/dashboard/
-51. 亚马逊卖家论坛 — https://sellercentral.amazon.com/seller-forums
-52. 法国站前台 — https://www.amazon.fr/
-53. 法国站后台 — https://sellercentral.amazon.fr/
-54. 意大利站前台 — https://www.amazon.it/
-55. 意大利站后台 — https://sellercentral.amazon.it/
-56. 加拿大站后台 — https://sellercentral.amazon.ca/
-57. 澳洲前台 — https://www.amazon.com.au/
-58. 澳洲站后台 — https://sellercentral.amazon.com.au/
-59. 西班牙站后台 — https://sellercentral.amazon.es/
-60. 墨西哥站后台 — https://sellercentral.amazon.com.mx/
-61. 美亚新品榜 — https://www.amazon.com/gp/new-releases
-62. 美亚飙升榜 — https://www.amazon.com/gp/movers-and-shakers
-63. 英国排行榜 — https://www.amazon.co.uk/gp/bestsellers
-64. 法国排行榜 — https://www.amazon.fr/gp/bestsellers
-65. 日本排行榜 — https://www.amazon.co.jp/gp/bestsellers
-66. 德国排行榜 — https://www.amazon.de/gp/bestsellers
-67. 意大利排行榜 — https://www.amazon.it/gp/bestsellers
-68. 澳洲排行榜 — https://www.amazon.com.au/gp/bestsellers
-69. 加拿大排行榜 — https://www.amazon.ca/gp/bestsellers
+53. Amazon Brand Analytics — https://sellercentral.amazon.com/analytics/dashboard/
+54. 亚马逊卖家论坛 — https://sellercentral.amazon.com/seller-forums
+55. 法国站前台 — https://www.amazon.fr/
+56. 法国站后台 — https://sellercentral.amazon.fr/
+57. 意大利站前台 — https://www.amazon.it/
+58. 意大利站后台 — https://sellercentral.amazon.it/
+59. 加拿大站后台 — https://sellercentral.amazon.ca/
+60. 澳洲前台 — https://www.amazon.com.au/
+61. 澳洲站后台 — https://sellercentral.amazon.com.au/
+62. 西班牙站后台 — https://sellercentral.amazon.es/
+63. 墨西哥站后台 — https://sellercentral.amazon.com.mx/
+64. 美亚新品榜 — https://www.amazon.com/gp/new-releases
+65. 美亚飙升榜 — https://www.amazon.com/gp/movers-and-shakers
+66. 英国排行榜 — https://www.amazon.co.uk/gp/bestsellers
+67. 法国排行榜 — https://www.amazon.fr/gp/bestsellers
+68. 日本排行榜 — https://www.amazon.co.jp/gp/bestsellers
+69. 德国排行榜 — https://www.amazon.de/gp/bestsellers
+70. 意大利排行榜 — https://www.amazon.it/gp/bestsellers
+71. 澳洲排行榜 — https://www.amazon.com.au/gp/bestsellers
+72. 加拿大排行榜 — https://www.amazon.ca/gp/bestsellers
 
 ### aliexpress
-70. 速卖通卖家登录后台 — https://login.aliexpress.com/user/seller/login
+73. 速卖通卖家登录后台 — https://login.aliexpress.com/user/seller/login
 
 ### lazada
-71. 马来西亚站卖家中心 — https://sellercenter.lazada.com.my
-72. 新加坡站卖家中心 — https://sellercenter.lazada.sg
-73. 越南站卖家中心 — https://sellercenter.lazada.vn
-74. 印尼站卖家中心 — https://sellercenter.lazada.co.id
-75. 泰国站卖家中心 — https://sellercenter.lazada.co.th
-76. 菲律宾站卖家中心 — https://sellercenter.lazada.com.ph
+74. 马来西亚站卖家中心 — https://sellercenter.lazada.com.my
+75. 新加坡站卖家中心 — https://sellercenter.lazada.sg
+76. 越南站卖家中心 — https://sellercenter.lazada.vn
+77. 印尼站卖家中心 — https://sellercenter.lazada.co.id
+78. 泰国站卖家中心 — https://sellercenter.lazada.co.th
+79. 菲律宾站卖家中心 — https://sellercenter.lazada.com.ph
 
 ### other
-77. Wish商户平台 — https://merchant.wish.com/
-78. Wayfair Partner Home — https://partners.wayfair.com/
-79. 唯品会 — https://www.vip.com/
-80. Made-in-China — https://www.made-in-china.com/
-
-### amazon
-81. 西班牙站前台 — https://www.amazon.es/
-82. 加拿大站前台 — https://www.amazon.ca/
-83. 墨西哥站前台 — https://www.amazon.com.mx/
+80. Wish商户平台 — https://merchant.wish.com/
+81. Wayfair Partner Home — https://partners.wayfair.com/
+82. 唯品会 — https://www.vip.com/
+83. Made-in-China — https://www.made-in-china.com/
 
 ## 社交平台
 
@@ -1126,9 +1124,6 @@
 - **LogoliveryAI** https://logolivery.ai/
   - 停放域名。页面标记为 parked domain，没有产品内容。
 
-- **Illustroke** https://illustroke.com/
-  - 两次请求都是 HTTP 200，但没有标题、没有正文，产品页是空的。
-
 ### 删除：不流行或已不是原产品
 
 - **Appicons AI** https://appicons.ai/
@@ -1190,36 +1185,37 @@
 ### illustration
 22. Ilus AI — https://ilus.ai/
 23. Pictographic — https://pictographic.ai/
-24. illostrationAI — https://illostration.com/
-25. Vectorizer.AI — https://vectorizer.ai/
+24. Illustroke — https://illustroke.com/
+25. illostrationAI — https://illostration.com/
+26. Vectorizer.AI — https://vectorizer.ai/
 
 ### model_design
-26. Realibox AI — https://www.realibox.com/
-27. Luma AI — https://lumalabs.ai/
-28. 酷家乐AI — https://www.kujiale.com/festatic/IntelligentDesign?from=webnav
-29. 模袋云AI — https://www.modaiyun.com/
-30. Collov AI — https://collov.com/
-31. Vizcom — https://vizcom.com/
+27. Realibox AI — https://www.realibox.com/
+28. Luma AI — https://lumalabs.ai/
+29. 酷家乐AI — https://www.kujiale.com/festatic/IntelligentDesign?from=webnav
+30. 模袋云AI — https://www.modaiyun.com/
+31. Collov AI — https://collov.com/
+32. Vizcom — https://vizcom.com/
 
 ### assistant_tools
-32. 笔魂AI — https://bishen.ink/
-33. 笔格设计 — https://bigesj.com/
-34. Eva Design System — https://colors.eva.design/
-35. Khroma — https://www.khroma.co/
-36. ColorMagic — https://colormagic.app/
-37. 135 AI排版 — https://www.135editor.com/ai_editor
-38. 千图网 — https://www.58pic.com/
-39. 包图网AI素材库 — https://ibaotu.com/
+33. 笔魂AI — https://bishen.ink/
+34. 笔格设计 — https://bigesj.com/
+35. Eva Design System — https://colors.eva.design/
+36. Khroma — https://www.khroma.co/
+37. ColorMagic — https://colormagic.app/
+38. 135 AI排版 — https://www.135editor.com/ai_editor
+39. 千图网 — https://www.58pic.com/
+40. 包图网AI素材库 — https://ibaotu.com/
 
 ### special_tools
-40. Wegic — https://wegic.ai/
+41. Wegic — https://wegic.ai/
 
 ## AI编程与自动化
 
 ### 删除：打不开
 
 - **豆包MarsCode** https://www.doubao.com/marscode
-  - 不再打开豆包 MarsCode。返回标题只有 “豆包”。
+  - 复查后仍删除。该地址返回 HTTP 200，但页面标题、og:url 和说明都是豆包聊天应用本身（og:url 为 https://www.doubao.com），不是 MarsCode IDE。HTML 里 “marscode” 只出现在豆包前端模块名 `marscode-comp` 中，没有 MarsCode 产品界面。原编程产品已由 Trae 承接，目录里保留 Trae。
 
 - **Plandex** https://www.plandex.dev/
   - 原编程代理不在了。现站标题是 “Plandex — Your AI marketing manager, by industry”。
@@ -1700,6 +1696,9 @@
 
 ## 检查过但保留
 
+- **Illustroke** https://illustroke.com/ 已恢复。首页 HTML 没有标题、根节点是空的，这是客户端渲染，不是下线。`/assets/index-BitnMcDF.js` 约 1.2 MB 且包含 Illustroke，`/preview.jpg` 返回 200。放回 AI 设计的插画子类，排在 Recraft 之后、与 Ilus / Pictographic / illostration 一组。
+- **豆包 MarsCode** 复查后不恢复。见 AI 编程删除说明。
+- 其余按“空白页或已换成别的产品”删掉的条目复查后仍不是原产品，因此不恢复：DreamStudio 跳到 brandstudio.com；Rephrase.ai 跳到写作工具 rephraseai.com；Simulai 现在是波兰语建站服务；悦音配音跳到百度语音识别 API 文档；Plandex 现站是 “AI marketing manager”；PromptVine 返回验证页且先前跳到 moxby.com；Vellum 排行榜跳到 llmleaderboard.com，页面只在作者链接里提到 Vellum，榜单本身不是 Vellum 产品。
 - **W3School 中文网** https://www.w3school.com.cn/ 两次都是 HTTP 503。没有停放页或关闭声明，不能当成永久下线。另补了仍可打开的菜鸟教程和 W3Schools。
 - **爱名网** https://www.22.cn/ 从这个主机访问出现 HTTP/2 协议错误，不是域名不存在。
 - **Lazada 各站卖家中心** 返回登录跳转循环（tbpass），是卖家后台的反爬，不是站点关闭。

@@ -411,6 +411,39 @@ const sitesData = {
             needsMagic: true
         },
         {
+            title: "西班牙站前台",
+            titleEn: "Amazon Spain",
+            description: "亚马逊西班牙消费者站点。",
+            descriptionEn: "Amazon storefront for shoppers in Spain.",
+            tags: ["亚马逊", "西班牙站", "消费者"],
+            tagsEn: ["Amazon", "Spain", "Consumer"],
+            url: "https://www.amazon.es/",
+            subcategory: "amazon",
+            needsMagic: true
+        },
+        {
+            title: "加拿大站前台",
+            titleEn: "Amazon Canada",
+            description: "亚马逊加拿大消费者站点。",
+            descriptionEn: "Amazon storefront for shoppers in Canada.",
+            tags: ["亚马逊", "加拿大站", "消费者"],
+            tagsEn: ["Amazon", "Canada", "Consumer"],
+            url: "https://www.amazon.ca/",
+            subcategory: "amazon",
+            needsMagic: true
+        },
+        {
+            title: "墨西哥站前台",
+            titleEn: "Amazon Mexico",
+            description: "亚马逊墨西哥消费者站点。",
+            descriptionEn: "Amazon storefront for shoppers in Mexico.",
+            tags: ["亚马逊", "墨西哥站", "消费者"],
+            tagsEn: ["Amazon", "Mexico", "Consumer"],
+            url: "https://www.amazon.com.mx/",
+            subcategory: "amazon",
+            needsMagic: true
+        },
+        {
             title: "英国站后台",
             description: "亚马逊英国站卖家平台，管理英国站产品、订单和销售数据",
             titleEn: "Amazon UK Seller Central",
@@ -1057,39 +1090,6 @@ const sitesData = {
             tags: ["B2B", "工业品", "跨境贸易"],
             url: "https://www.made-in-china.com/",
             subcategory: "other"
-        },
-        {
-            title: "西班牙站前台",
-            titleEn: "Amazon Spain",
-            description: "亚马逊西班牙消费者站点。",
-            descriptionEn: "Amazon storefront for shoppers in Spain.",
-            tags: ["亚马逊", "西班牙站", "消费者"],
-            tagsEn: ["Amazon", "Spain", "Consumer"],
-            url: "https://www.amazon.es/",
-            subcategory: "amazon",
-            needsMagic: true
-        },
-        {
-            title: "加拿大站前台",
-            titleEn: "Amazon Canada",
-            description: "亚马逊加拿大消费者站点。",
-            descriptionEn: "Amazon storefront for shoppers in Canada.",
-            tags: ["亚马逊", "加拿大站", "消费者"],
-            tagsEn: ["Amazon", "Canada", "Consumer"],
-            url: "https://www.amazon.ca/",
-            subcategory: "amazon",
-            needsMagic: true
-        },
-        {
-            title: "墨西哥站前台",
-            titleEn: "Amazon Mexico",
-            description: "亚马逊墨西哥消费者站点。",
-            descriptionEn: "Amazon storefront for shoppers in Mexico.",
-            tags: ["亚马逊", "墨西哥站", "消费者"],
-            tagsEn: ["Amazon", "Mexico", "Consumer"],
-            url: "https://www.amazon.com.mx/",
-            subcategory: "amazon",
-            needsMagic: true
         }
     ],
     social: [
@@ -4154,6 +4154,14 @@ const sitesData = {
             description: "AI插图资源库，提供多样化的插画和图形素材",
             tags: ["资源库", "插画素材", "多样化"],
             url: "https://pictographic.ai/",
+            subcategory: "illustration",
+            needsMagic: true
+        },
+        {
+            title: "Illustroke",
+            description: "SVG矢量插画生成工具，创建可缩放的矢量图形",
+            tags: ["SVG", "矢量插画", "可缩放"],
+            url: "https://illustroke.com/",
             subcategory: "illustration",
             needsMagic: true
         },

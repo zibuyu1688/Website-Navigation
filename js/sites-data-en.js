@@ -318,6 +318,30 @@ const sitesData = {
             needsMagic: true
         },
         {
+            title: "Amazon Spain",
+            description: "Amazon storefront for shoppers in Spain.",
+            tags: ["Amazon", "Spain", "Consumer"],
+            url: "https://www.amazon.es/",
+            subcategory: "amazon",
+            needsMagic: true
+        },
+        {
+            title: "Amazon Canada",
+            description: "Amazon storefront for shoppers in Canada.",
+            tags: ["Amazon", "Canada", "Consumer"],
+            url: "https://www.amazon.ca/",
+            subcategory: "amazon",
+            needsMagic: true
+        },
+        {
+            title: "Amazon Mexico",
+            description: "Amazon storefront for shoppers in Mexico.",
+            tags: ["Amazon", "Mexico", "Consumer"],
+            url: "https://www.amazon.com.mx/",
+            subcategory: "amazon",
+            needsMagic: true
+        },
+        {
             title: "Amazon UK Seller Central",
             description: "Amazon UK seller platform for managing products, orders and sales data",
             tags: ["Amazon", "UK Store", "Seller Backend"],
@@ -855,30 +879,6 @@ const sitesData = {
             tags: ["B2B", "manufacturing", "industrial sourcing"],
             url: "https://www.made-in-china.com/",
             subcategory: "other"
-        },
-        {
-            title: "Amazon Spain",
-            description: "Amazon storefront for shoppers in Spain.",
-            tags: ["Amazon", "Spain", "Consumer"],
-            url: "https://www.amazon.es/",
-            subcategory: "amazon",
-            needsMagic: true
-        },
-        {
-            title: "Amazon Canada",
-            description: "Amazon storefront for shoppers in Canada.",
-            tags: ["Amazon", "Canada", "Consumer"],
-            url: "https://www.amazon.ca/",
-            subcategory: "amazon",
-            needsMagic: true
-        },
-        {
-            title: "Amazon Mexico",
-            description: "Amazon storefront for shoppers in Mexico.",
-            tags: ["Amazon", "Mexico", "Consumer"],
-            url: "https://www.amazon.com.mx/",
-            subcategory: "amazon",
-            needsMagic: true
         }
     ],
     social: [
@@ -3735,6 +3735,14 @@ const sitesData = {
             description: "AI illustration resource library providing diverse illustration and graphic materials",
             tags: ["resource library", "illustration materials", "diversity"],
             url: "https://pictographic.ai/",
+            subcategory: "illustration",
+            needsMagic: true
+        },
+        {
+            title: "Illustroke",
+            description: "SVG vector illustration generator for creating scalable vector graphics",
+            tags: ["SVG", "vector illustration", "scalability"],
+            url: "https://illustroke.com/",
             subcategory: "illustration",
             needsMagic: true
         },
