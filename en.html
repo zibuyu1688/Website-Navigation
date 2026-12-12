@@ -319,6 +319,12 @@
                 </a>
             </li>
             <li class="nav-item">
+                <a class="nav-link nav-hot-item" onclick="showCategory('ecommerce_zone')">
+                    <i class="bi bi-shop"></i>
+                    Seller Toolkit
+                </a>
+            </li>
+            <li class="nav-item">
                 <a class="nav-link" onclick="showCategory('ai_video')">
                     <i class="bi bi-film"></i>
                     AI Video
@@ -610,6 +616,21 @@
                 </div>
             </div>
             
+            <div id="ecommerce-zone-section" class="category-section">
+                <div class="category-title">
+                    <h2><i class="bi bi-shop"></i> Seller Toolkit</h2>
+                </div>
+                <div class="subcategory-nav">
+                    <button class="subcategory-btn active" onclick="filterEcommerceZoneSubcategory('all')">All</button>
+                    <button class="subcategory-btn" onclick="filterEcommerceZoneSubcategory('ai_selection')">Product Research</button>
+                    <button class="subcategory-btn" onclick="filterEcommerceZoneSubcategory('ai_model')">AI Models</button>
+                    <button class="subcategory-btn" onclick="filterEcommerceZoneSubcategory('product_photo')">Product Photos</button>
+                    <button class="subcategory-btn" onclick="filterEcommerceZoneSubcategory('listing_writing')">Listing Writing</button>
+                    <button class="subcategory-btn" onclick="filterEcommerceZoneSubcategory('ad_assistant')">Ad Tools</button>
+                </div>
+                <div class="site-grid" id="ecommerce-zone-grid"></div>
+            </div>
+
             <!-- AI Video -->
             <div id="ai-video-section" class="category-section">
                 <div class="category-title">
