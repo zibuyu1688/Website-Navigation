@@ -372,6 +372,16 @@
 
 无。
 
+### 应所有者要求删除
+
+- **CNNIC** http://www.cnnic.cn/
+- **EURid** https://eurid.eu/
+- **Verisign** https://www.verisign.com/
+
+这三条原先作为域名注册局加进「建站工具 / 域名注册」。2026-12-12 所有者要求在合并前去掉，只删这三条。INRegistry、JPRS、Public Interest Registry、Identity Digital（Afilias）、Identity Digital（Donuts）以及其他域名工具都保留，其余卡片顺序不变。
+
+建站工具这一栏的新增条目因此从 25 条减为 22 条。全站数据文件里的新增条目从 98 条减为 95 条（AI搜索的 25 条另计，没有改动）。
+
 ### 新增
 
 - PayPal — https://www.paypal.com/
@@ -410,13 +420,7 @@
 
 - INRegistry — https://www.registry.in/
 
-- CNNIC — http://www.cnnic.cn/
-
 - JPRS — https://jprs.jp/en/
-
-- EURid — https://eurid.eu/
-
-- Verisign — https://www.verisign.com/
 
 - Public Interest Registry — https://pir.org/
 
@@ -616,13 +620,10 @@
 117. DomCop — https://www.domcop.com/
 118. Park.io — https://park.io/
 119. INRegistry — https://www.registry.in/
-120. CNNIC — http://www.cnnic.cn/
-121. JPRS — https://jprs.jp/en/
-122. EURid — https://eurid.eu/
-123. Verisign — https://www.verisign.com/
-124. Public Interest Registry — https://pir.org/
-125. Identity Digital（Afilias） — https://afilias.info/
-126. Identity Digital（Donuts） — https://donuts.domains/
+120. JPRS — https://jprs.jp/en/
+121. Public Interest Registry — https://pir.org/
+122. Identity Digital（Afilias） — https://afilias.info/
+123. Identity Digital（Donuts） — https://donuts.domains/
 
 ## AI写作工具
 

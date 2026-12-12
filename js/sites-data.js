@@ -2291,17 +2291,6 @@ const sitesData = {
             needsMagic: true
         },
         {
-            title: "CNNIC",
-            titleEn: "CNNIC",
-            description: "中国互联网络信息中心，负责 .cn 等中国域名的注册管理。",
-            descriptionEn: "China Internet Network Information Center, official registry for .CN domains",
-            tags: [".cn", "注册局", "中国"],
-            tagsEn: ["Chinese Domains", "Official Registry", ".CN Extension"],
-            url: "http://www.cnnic.cn/",
-            subcategory: "domain",
-            needsMagic: true
-        },
-        {
             title: "JPRS",
             titleEn: "JPRS",
             description: ".jp 域名的官方注册局。",
@@ -2309,28 +2298,6 @@ const sitesData = {
             tags: [".jp", "注册局", "日本"],
             tagsEn: ["Japanese Domains", "Official Registry", ".JP Extension"],
             url: "https://jprs.jp/en/",
-            subcategory: "domain",
-            needsMagic: true
-        },
-        {
-            title: "EURid",
-            titleEn: "EURid",
-            description: ".eu 域名的官方注册局。",
-            descriptionEn: "Official registry for .EU domains serving European businesses and residents",
-            tags: [".eu", "注册局", "欧洲"],
-            tagsEn: ["European Domains", "Official Registry", ".EU Extension"],
-            url: "https://eurid.eu/",
-            subcategory: "domain",
-            needsMagic: true
-        },
-        {
-            title: "Verisign",
-            titleEn: "Verisign",
-            description: ".com 和 .net 的注册局运营商。",
-            descriptionEn: "Registry operator for .COM and .NET domains, providing DNS infrastructure services",
-            tags: [".com", ".net", "注册局"],
-            tagsEn: [".COM Registry", ".NET Registry", "DNS Infrastructure"],
-            url: "https://www.verisign.com/",
             subcategory: "domain",
             needsMagic: true
         },

@@ -1998,33 +1998,10 @@ const sitesData = {
             needsMagic: true
         },
         {
-            title: "CNNIC",
-            description: "China Internet Network Information Center, official registry for .CN domains",
-            tags: ["Chinese Domains", "Official Registry", ".CN Extension"],
-            url: "http://www.cnnic.cn/",
-            subcategory: "domain"
-        },
-        {
             title: "JPRS",
             description: "Japan Registry Services, the official registry for .JP domains",
             tags: ["Japanese Domains", "Official Registry", ".JP Extension"],
             url: "https://jprs.jp/en/",
-            subcategory: "domain",
-            needsMagic: true
-        },
-        {
-            title: "EURid",
-            description: "Official registry for .EU domains serving European businesses and residents",
-            tags: ["European Domains", "Official Registry", ".EU Extension"],
-            url: "https://eurid.eu/",
-            subcategory: "domain",
-            needsMagic: true
-        },
-        {
-            title: "Verisign",
-            description: "Registry operator for .COM and .NET domains, providing DNS infrastructure services",
-            tags: [".COM Registry", ".NET Registry", "DNS Infrastructure"],
-            url: "https://www.verisign.com/",
             subcategory: "domain",
             needsMagic: true
         },
