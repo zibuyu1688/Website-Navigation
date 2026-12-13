@@ -1414,3 +1414,73 @@ html[lang='en'] .hot {
     padding-inline: 5px;
   }
 }
+
+.task-icon {
+  color: #2760dd;
+  background: #e9f1ff;
+}
+.task-icon .i {
+  width: 58%;
+  height: 58%;
+  stroke-width: 1.85;
+}
+.task-icon.patent_apply,
+.task-icon.tracking,
+.task-icon.crossborder {
+  background: #dcf8f1;
+  color: #077e74;
+}
+.task-icon.mark_search,
+.task-icon.customs,
+.task-icon.domestic {
+  background: #efe9ff;
+  color: #7553dd;
+}
+.task-icon.mark_apply,
+.task-icon.profit,
+.task-icon.safety {
+  background: #fff0df;
+  color: #cc6008;
+}
+.dark .task-icon {
+  background: var(--soft);
+  color: var(--primary);
+}
+@media (max-width: 1180px) {
+  .heading:has(.tabs) {
+    flex-wrap: wrap;
+  }
+  .heading .tabs {
+    order: 3;
+    width: 100%;
+  }
+}
+@media (max-width: 600px) {
+  .tabs.full {
+    flex-wrap: wrap;
+  }
+  .tabs.full button {
+    padding: 5px 8px;
+  }
+  .hot {
+    gap: 12px;
+  }
+  .hot button {
+    flex: none;
+  }
+}
+@media (max-width: 370px) {
+  .hot {
+    gap: 8px;
+  }
+}
+
+@media (min-width: 601px) {
+ .cover.compact::before {
+  background-size:auto 100%;
+  background-position:right center;
+ }
+}
+@media (min-width:801px) and (max-width:1110px) {
+ .section:has(.tabs) .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}

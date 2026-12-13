@@ -4,6 +4,8 @@
   const en = document.documentElement.lang === 'en';
   const tr = (zh, english) => (en ? english : zh);
   const logos = {
+    google: 'favicon/google.svg',
+    amazon: 'favicon/亚马逊卖家中心.svg',
     1688: 'favicon/1688.svg',
     adspy: 'favicon/ADSPY.svg',
     ahrefs: 'favicon/Ahrefs.svg',
@@ -167,6 +169,17 @@
   const $ = (s) => document.querySelector(s),
     $$ = (s) => [...document.querySelectorAll(s)];
   const paths = {
+    shield: 'M12 2 21 6v6q0 6-9 10-9-4-9-10V6Zm-4 10 3 3 5-6',
+    trend: 'M3 18 10 11 14 15 21 6M14 6h7v7',
+    truck:
+      'M2 18V5h13v12M15 9h4l3 4v5h-2M8 18h8M2 18h2m4 0a2 2 0 1 1-4 0 2 2 0 1 1 4 0m12 0a2 2 0 1 1-4 0 2 2 0 1 1 4 0',
+    wallet: 'M20 9V6H5a2 2 0 0 1 0-4h13M3 4v15a2 2 0 0 0 2 2h15v-5m1-6h-5a3 3 0 0 0 0 6h5zm-5 3h.2',
+    megaphone: 'M3 9h5l12-5v16L8 15H3ZM8 9v6l2 6H6l-2-6',
+    file: 'M4 3h11l5 5v13H4zM14 3v6h6M8 12h8M8 16h6',
+    seal: 'M16 9a5 5 0 1 1-10 0 5 5 0 1 1 10 0M8 14l-2 8 5-3 5 3-2-8',
+    stamp: 'M3 21h18M4 17v-3q0-2 3-2h2V9a4 4 0 1 1 6 0v3h2q3 0 3 2v3Z',
+    calc: 'M4 3h16v18H4zM8 7h8M8 12h.1m4 0h.1m4 0h.1M8 16h.1m4 0h.1m4 0h.1',
+
     menu: 'M4 5h16v14H4zM10 5v14',
     star: 'M12 2.5l3 6 6.7 1-4.9 4.7 1.2 6.7-6-3.1-6 3.1 1.2-6.7-4.9-4.7 6.7-1Z',
     moon: 'M21 13a9 9 0 0 1-10-10 9 9 0 1 0 10 10Z',
@@ -211,25 +224,32 @@
     home: ['首页推荐', 'home'],
     all: ['全部工具', 'grid'],
     recent: ['最近使用', 'history'],
+    seller_hubs: [tr('商家后台', 'Seller centers'), 'store'],
+    sourcing: [tr('选品与货源', 'Sourcing'), 'trend'],
+    ip: [tr('专利与商标', 'Patents & marks'), 'shield'],
+    ecommerce_zone: [tr('商品图与文案', 'Product content'), 'picture'],
+    marketing: [tr('广告与推广', 'Advertising'), 'megaphone'],
+    fulfillment: [tr('订单与物流', 'Orders & shipping'), 'truck'],
+    finance: [tr('收款与利润', 'Payments & profit'), 'wallet'],
+    compliance: [tr('关税与合规', 'Trade compliance'), 'file'],
+    ecommerce: [tr('电商平台', 'Marketplaces'), 'bag'],
+    website: [tr('独立站与 SEO', 'Stores & SEO'), 'globe'],
+    media: [tr('社媒数据', 'Social data'), 'social'],
     ai_chat: ['AI 语言与对话', 'chat'],
     ai_writing: ['AI 写作工具', 'pen'],
     ai_image: ['AI 视觉创作', 'picture'],
-    ecommerce_zone: ['电商专供', 'bag'],
     ai_video: ['AI 视频生成', 'video'],
     ai_audio: ['AI 音频与配音', 'audio'],
     ai_design: ['AI 设计工具', 'design'],
     ai_coding: ['AI 编程与自动化', 'code'],
     ai_prompts: ['AI 提示词', 'idea'],
     ai_search: ['AI 搜索', 'search'],
-    ecommerce: ['电商平台', 'store'],
     social: ['社交平台', 'social'],
-    website: ['建站工具', 'globe'],
     resources: ['资源导引', 'book'],
     tech_blog: ['技术实战', 'code'],
     craft_apps: ['开源创作软件', 'box'],
     github_repos: ['GitHub 开源精选', 'code'],
     video_downloads: ['视频下载', 'download'],
-    media: ['社媒数据', 'social'],
     saved: ['我的收藏', 'star'],
     results: ['搜索结果', 'search'],
   };
@@ -241,22 +261,18 @@
       ai_chat: 'AI chat',
       ai_writing: 'AI writing',
       ai_image: 'AI images',
-      ecommerce_zone: 'Seller toolkit',
       ai_video: 'AI video',
       ai_audio: 'AI audio',
       ai_design: 'AI design',
       ai_coding: 'AI coding',
       ai_prompts: 'AI prompts',
       ai_search: 'AI search',
-      ecommerce: 'Marketplaces',
       social: 'Social media',
-      website: 'Website tools',
       resources: 'Resources',
       tech_blog: 'Technical guides',
       craft_apps: 'Open-source apps',
       github_repos: 'GitHub Picks',
       video_downloads: 'Video downloads',
-      media: 'Social data',
       saved: 'Favorites',
       results: 'Search results',
     }))
@@ -495,6 +511,32 @@
         craft_dev: '开发',
         craft_third: '社区',
       };
+  Object.assign(sub, {
+    patent_search: tr('专利查询', 'Patent search'),
+    patent_apply: tr('专利申请', 'Patent filing'),
+    mark_search: tr('商标查询', 'Trademark search'),
+    mark_apply: tr('商标注册', 'Trademark filing'),
+    design_search: tr('外观查询', 'Design search'),
+    design_apply: tr('外观注册', 'Design filing'),
+    protection: tr('品牌维权', 'Brand protection'),
+    domestic: tr('国内平台', 'China'),
+    livestream: tr('内容电商', 'Social commerce'),
+    amazon_hubs: tr('亚马逊后台', 'Amazon'),
+    global_hubs: tr('跨境平台', 'Global'),
+    wholesale: tr('批发货源', 'Wholesale'),
+    trends: tr('趋势与竞品', 'Trends'),
+    bestsellers: tr('亚马逊榜单与数据', 'Amazon charts'),
+    translation: tr('多语种翻译', 'Translation'),
+    creative: tr('广告素材库', 'Ad libraries'),
+    ad_platform: tr('投放平台', 'Ad platforms'),
+    tracking: tr('快递查询', 'Tracking'),
+    crossborder: tr('跨境物流', 'International'),
+    profit: tr('利润计算', 'Profit calculators'),
+    exchange: tr('汇率换算', 'Exchange rates'),
+    customs: tr('报关服务', 'Customs'),
+    duty: tr('关税与税号', 'Tariffs & VAT'),
+    safety: tr('产品召回', 'Safety alerts'),
+  });
   const briefs = en
     ? {
         ChatGPT: ['AI chat', 'Write, analyze data and draw'],
@@ -555,15 +597,34 @@
   ];
   const names = en ? {} : { 'Kling AI': '可灵 AI', '卖家精灵 SellerSprite': '卖家精灵' };
 
-  const catalog = { ...sitesData, ai_search: aiSearchData };
+  const catalog = buildSellerCatalog({ ...sitesData, ai_search: aiSearchData }, en);
   const allowedURL = (value) => /^https?:\/\//i.test(value || '');
+  const sellerLogos = {
+    gps: 'google',
+    gads: 'google',
+    googlemerchant: 'google',
+    amzcalc: 'amazon',
+    ama: 'amazon',
+    amazonbrand: 'amazon',
+    tb: '淘宝',
+    alibaba: '1688',
+    jd: '京东',
+    dou: '抖音',
+    wx: '微信视频号',
+    ks: '快手',
+    xhs: '小红书',
+    shopcalc: 'si-shopify',
+  };
   const data = Object.entries(catalog)
     .flatMap(([c, items]) =>
       items
         .filter((item) => allowedURL(item.url))
         .map((item) => {
           const n = item.title || item.name;
-          const key = brandIcons[n] || n.toLowerCase();
+          const key =
+            sellerLogos[item.id] ||
+            (item.url === 'https://sellercentral.amazon.com/' ? 'amazon' : brandIcons[n]) ||
+            n.toLowerCase();
           const l = Object.hasOwn(logos, key)
             ? key
             : item.url.startsWith('https://github.com/')
@@ -594,7 +655,19 @@
   }
   const inCat = (c) =>
     unique(data.filter((a) => c === 'all' || (c === 'media' ? a.s === 'resource_social_data' : a.c === c)));
+  const byKey = (key) => data.find((a) => a.item.id === key || a.u === key);
+  const sellerPicks = [
+    'https://www.1688.com/',
+    'https://sellercentral.amazon.com/',
+    'https://www.sellersprite.com/cn/',
+    'gps',
+    'tb',
+    'https://www.photoroom.com/',
+    'amzcalc',
+    'log',
+  ];
   const picks = unique([
+    ...sellerPicks.map(byKey),
     ...first.map((pair) => find(...pair)),
     ...[
       tr('即梦AI', 'Jimeng AI'),
@@ -647,21 +720,13 @@
     clearTimeout(toastTimer);
     toastTimer = setTimeout(() => ($('#toast').hidden = true), 1700);
   }
-  const topKeys = en
-    ? {
-        home: 'Directory',
-        github_repos: 'GitHub Picks',
-        video_downloads: 'Video downloads',
-        media: 'Social data',
-        resources: 'Resources',
-      }
-    : {
-        home: '工具导航',
-        github_repos: 'GitHub 开源精选',
-        video_downloads: '视频下载',
-        media: '社媒数据',
-        resources: '资源导引',
-      };
+  const topKeys = {
+    home: tr('卖家导航', 'Seller tools'),
+    ip: tr('专利与商标', 'Patents & marks'),
+    github_repos: tr('GitHub 开源精选', 'GitHub Picks'),
+    video_downloads: tr('视频下载', 'Downloads'),
+    media: tr('社媒数据', 'Social data'),
+  };
   $('#top').innerHTML = Object.entries(topKeys)
     .map(
       ([k, n]) =>
@@ -674,19 +739,20 @@
     )
     .join('');
   $('aside').innerHTML = Object.keys(cats)
-    .filter((k) => !['results', 'saved', 'media'].includes(k))
+    .filter((k) => !['results', 'saved'].includes(k))
     .map(
       (k) =>
         (({
-          ai_chat: '<h3>' + tr('核心工具分类', 'AI tools') + '</h3>',
-          ecommerce: '<h3>' + tr('电商与资源', 'Commerce & resources') + '</h3>',
+          ai_chat: '<h3>' + tr('AI 创作与效率', 'AI tools') + '</h3>',
+          social: '<h3>' + tr('更多资源', 'Resources') + '</h3>',
+          seller_hubs: '<h3>' + tr('卖家工作台', 'Seller tools') + '</h3>',
         })[k] || '') +
         '<a href="#' +
         k +
         '">' +
         ic(cats[k][1]) +
         cats[k][0] +
-        (k === 'ecommerce_zone' ? '<small>Hot</small>' : '') +
+        (k === 'ip' ? '<small>New</small>' : '') +
         '</a>',
     )
     .join('');
@@ -751,21 +817,43 @@
       .join('');
     return linksHtml ? '<div class="links">' + linksHtml + '</div>' : '';
   }
+  const sellerText = {
+    'https://www.1688.com/': tr('找源头工厂，比较批发报价', 'Compare wholesale suppliers'),
+    'https://sellercentral.amazon.com/': tr('管理美国站订单与库存', 'Manage US orders and stock'),
+    'https://keepa.com/': tr('跟踪亚马逊商品价格变化', 'Track Amazon price history'),
+    'https://www.alibaba.com/': tr('搜索外贸供应商和产品', 'Find export suppliers'),
+    'https://www.dianxiaomi.com/': tr('集中处理多平台订单', 'Process orders across stores'),
+    'https://www.lingxing.com/': tr('管理库存与跨境订单', 'Manage stock and orders'),
+    'https://www.deepl.com/': tr('翻译商品标题和详情', 'Translate product listings'),
+  };
   function card(a) {
     const { c, n, u, d, s, l, id } = a,
       saved = fav.includes(u),
-      name = names[n] || n,
-      kind = briefs[n]?.[0] || sub[s] || cats[c][0],
-      blurb = briefs[n]?.[1] || d;
+      name =
+        u === 'https://sellercentral.amazon.com/' ? tr('亚马逊美国站', 'Amazon US Seller') : names[n] || n,
+      kind = c === 'ecommerce_zone' ? sub[s] || cats[c][0] : briefs[n]?.[0] || sub[s] || cats[c][0],
+      blurb = sellerText[u] || briefs[n]?.[1] || d;
+    const glyph =
+      {
+        patent_search: 'search',
+        patent_apply: 'file',
+        mark_search: 'seal',
+        mark_apply: 'stamp',
+        design_search: 'design',
+        design_apply: 'pen',
+        profit: 'calc',
+      }[s] || cats[c][1];
     const logo = l
       ? '<span class="logo ' + esc(l) + '"><img loading="lazy" alt="" src="' + logos[l] + '"></span>'
-      : '<span class="logo" style="background:hsl(' +
-        ((n.charCodeAt(0) * 43 + n.length * 21) % 340) +
-        ' 86% 93%);color:hsl(' +
-        ((n.charCodeAt(0) * 43 + n.length * 21) % 340) +
-        ' 65% 36%)">' +
-        esc(n[0].toUpperCase()) +
-        '</span>';
+      : a.item.id
+        ? '<span class="logo task-icon ' + s + '">' + ic(glyph) + '</span>'
+        : '<span class="logo" style="background:hsl(' +
+          ((n.charCodeAt(0) * 43 + n.length * 21) % 340) +
+          ' 86% 93%);color:hsl(' +
+          ((n.charCodeAt(0) * 43 + n.length * 21) % 340) +
+          ' 65% 36%)">' +
+          esc(n[0].toUpperCase()) +
+          '</span>';
     return (
       '<article class="card"><a class="entry" href="' +
       esc(u) +
@@ -833,7 +921,7 @@
           '" class="' +
           (k === filter ? 'on' : '') +
           '">' +
-          esc(k ? sub[k] || cats[k]?.[0] || k : full ? tr('全部', 'All') : tr('精选', 'Picks')) +
+          esc(k ? cats[k]?.[0] || sub[k] || k : full ? tr('全部', 'All') : tr('精选', 'Picks')) +
           '</button>',
       )
       .join('') +
@@ -861,14 +949,12 @@
       { length: Math.min(count, picks.length) },
       (_, i) => picks[(offset + i) % picks.length],
     );
-    const seller = filter
-      ? inCat('ecommerce_zone').filter((a) => a.s === filter)
-      : ['Helium 10', tr('卖家精灵 SellerSprite', 'SellerSprite'), 'Photoroom', 'WeShop']
-          .map((n) => find('ecommerce_zone', n))
-          .filter(Boolean);
+    const ipCards = filter ? inCat('ip').filter((a) => a.s === filter) : inCat('ip').slice(0, 4);
+    const showcase = (keys) => keys.map(byKey).filter(Boolean).slice(0, width);
+
     return (
       '<section class="section"><div class="heading">' +
-      title('spark', tr('精选推荐', 'Featured')) +
+      title('spark', tr('卖家常用', 'Seller essentials')) +
       '<div class="tools"><button class="secondary" data-next="' +
       count +
       '">' +
@@ -879,10 +965,23 @@
       '</div></div>' +
       grid(featured) +
       '</section>' +
+      block('ip', ipCards.slice(0, 4), tabs(['patent_search', 'patent_apply', 'mark_search', 'mark_apply'])) +
+      block(
+        'sourcing',
+        showcase(['https://keepa.com/', 'https://www.helium10.com/', 'ywg', 'https://www.alibaba.com/']),
+      ) +
       block(
         'ecommerce_zone',
-        seller.slice(0, width),
-        tabs(['ai_selection', 'product_photo', 'ad_assistant']),
+        showcase([
+          'https://www.weshop.ai/',
+          'https://jimeng.jianying.com/ai-tool/home/',
+          'https://www.doubao.com/',
+          'https://www.deepl.com/',
+        ]),
+      ) +
+      block(
+        'fulfillment',
+        showcase(['kd', 'fourpx', 'https://www.dianxiaomi.com/', 'https://www.lingxing.com/']),
       ) +
       block(
         'github_repos',
@@ -904,6 +1003,26 @@
     const key = normalize(q);
     if (!key) return [];
     const alias = {
+      查专利: 'patent_search',
+      查询专利: 'patent_search',
+      专利检索: 'patent_search',
+      注册专利: 'patent_apply',
+      专利注册: 'patent_apply',
+      申请专利: 'patent_apply',
+      查商标: 'mark_search',
+      注册商标: 'mark_apply',
+      货源: 'wholesale',
+      找货源: 'wholesale',
+      采购: 'wholesale',
+      利润计算: 'profit',
+      快递查询: 'tracking',
+      订单: 'fulfillment',
+      知识产权: 'ip',
+      patentsearch: 'patent_search',
+      patentfiling: 'patent_apply',
+      trademarks: 'mark_search',
+      sourcing: 'wholesale',
+      profit: 'profit',
       aiart: 'ai_image',
       aivideo: 'ai_video',
       removebackground: 'product_photo',
@@ -954,9 +1073,10 @@
           ? search(field.value)
           : inCat(route);
     const grouped = route === 'all' || results || favs || recent;
-    const groups = [...new Set((route === 'all' ? data : arr).map((a) => (grouped ? a.c : a.s)))].filter(
-      Boolean,
-    );
+    const groups =
+      route === 'all'
+        ? Object.keys(cats).filter((k) => catalog[k])
+        : [...new Set(arr.map((a) => (grouped ? a.c : a.s)))].filter(Boolean);
     if (filter) arr = route === 'all' ? inCat(filter) : arr.filter((a) => filter === (grouped ? a.c : a.s));
     const empty = favs
       ? tr('点击工具卡片右上角的星标，就能收藏常用工具。', 'Select the star on a tool to save it here.')
@@ -964,17 +1084,24 @@
         ? tr('打开过的工具会显示在这里。', 'Tools you open will appear here.')
         : tr('没有找到匹配的工具，请试试其他关键词。', 'No matching tools. Try another search.');
     const note =
-      route === 'craft_apps'
-        ? '<p class="note"><a target="_blank" rel="noopener noreferrer" href="https://www.scys.ai/insights/craft-apps-chinese-directory/">' +
-          tr('Craft 软件中文导航', 'Craft directory (Chinese)') +
-          ' ↗</a></p>'
-        : route === 'github_repos'
-          ? '<p class="note">' +
-            tr('部分技能参考', 'Selected skills based on') +
-            ' <a target="_blank" rel="noopener noreferrer" href="https://www.skills.sh/">Skills.sh</a> ' +
-            tr('累计安装量（2026-11-21）', 'installs as of Nov 21, 2026.') +
-            '</p>'
-          : '';
+      route === 'ip'
+        ? '<p class="note">' +
+          tr(
+            '先按销售地检索，再到对应机构办理。部分入口需登录，检索结果不能单独判定是否侵权。',
+            'Search the market where you sell. Some services require sign-in. Search results alone do not establish freedom to operate.',
+          ) +
+          '</p>'
+        : route === 'craft_apps'
+          ? '<p class="note"><a target="_blank" rel="noopener noreferrer" href="https://www.scys.ai/insights/craft-apps-chinese-directory/">' +
+            tr('Craft 软件中文导航', 'Craft directory (Chinese)') +
+            ' ↗</a></p>'
+          : route === 'github_repos'
+            ? '<p class="note">' +
+              tr('部分技能参考', 'Selected skills based on') +
+              ' <a target="_blank" rel="noopener noreferrer" href="https://www.skills.sh/">Skills.sh</a> ' +
+              tr('累计安装量（2026-11-21）', 'installs as of Nov 21, 2026.') +
+              '</p>'
+            : '';
     const clear =
       recent && arr.length
         ? '<button class="secondary" id="wipe">' + tr('清空记录', 'Clear history') + '</button>'
@@ -1091,7 +1218,7 @@
     $('#ename').textContent = select.value;
     field.placeholder = select.selectedIndex
       ? tr('在 ' + select.value + ' 中搜索', 'Search ' + select.value)
-      : tr('搜索工具、网站或关键词', 'Find tools, sites or keywords');
+      : tr('搜索平台、工具或业务需求', 'Find tools, sites or keywords');
     if (!select.selectedIndex && field.value.trim()) localSearch();
   }
   select.onchange = engine;
