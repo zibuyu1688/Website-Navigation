@@ -3704,6 +3704,28 @@ const sitesData = {
             url: "https://modelscope.cn/models/damo/text-to-video-synthesis/summary",
             subcategory: "opensource_tools",
             needsMagic: false
+        },
+        {
+            title: "Sonder",
+            description: "把书稿 PDF 和封面生成图书营销短视频、轮播图和 Amazon 广告视频，面向独立作者与出版方。",
+            tags: ["图书营销", "短视频", "内容生成"],
+            titleEn: "Sonder",
+            descriptionEn: "Turns a book PDF and cover into marketing short videos, slideshows and Amazon ad videos for indie authors and publishers.",
+            tagsEn: ["Book Marketing", "Short Video", "Content Generation"],
+            url: "https://www.yousonder.com/",
+            subcategory: "short_video",
+            needsMagic: true
+        },
+        {
+            title: "Sonder 官方 FAQ",
+            description: "Sonder 官方 FAQ，说明目标用户、四类视频、$49/$99/$209 月付、年付优惠、额度包和 7 天试用。",
+            tags: ["官方FAQ", "定价", "免费试用"],
+            titleEn: "Sonder Official FAQ",
+            descriptionEn: "Official Sonder FAQ covering target users, four video formats, $49/$99/$209 monthly plans, annual discount, credit packs and the 7-day trial.",
+            tagsEn: ["Official FAQ", "Pricing", "Free Trial"],
+            url: "https://www.yousonder.com/faq",
+            subcategory: "short_video",
+            needsMagic: true
         }
     ],
     ai_audio: [
@@ -4994,6 +5016,96 @@ const sitesData = {
             tagsEn: ["Data API"],
             url: "https://ensembledata.com/",
             subcategory: "resource_social_data"
+        },
+        {
+            title: "TrustMRR",
+            description: "通过支付服务商 API 读取收入数据的创业项目榜，可看收入、MRR、订阅数与项目收购入口；定价等描述字段仍属创始人自填。",
+            tags: ["榜单", "竞品", "市场情报"],
+            titleEn: "TrustMRR",
+            descriptionEn: "Startup revenue leaderboard that reads payment-provider data through APIs, covering revenue, MRR, subscriptions and acquisitions; pricing and descriptions remain founder-provided.",
+            tagsEn: ["Leaderboard", "Competitive Research", "Market Intelligence"],
+            url: "https://trustmrr.com/",
+            subcategory: "resource_product_research"
+        },
+        {
+            title: "MRRSignal",
+            description: "用只读支付密钥读取活跃订阅并折算美元的 MRR 榜，创始人可公开精确值或区间；预测和 AI 文字与核验数字分开标注。",
+            tags: ["趋势", "竞品", "市场情报"],
+            titleEn: "MRRSignal",
+            descriptionEn: "MRR leaderboard built from active subscriptions read with restricted payment-provider keys and normalized to USD; founders can publish exact figures or bands, while projections and AI notes are labeled separately.",
+            tagsEn: ["Trends", "Competitive Research", "Market Intelligence"],
+            url: "https://mrrsignal.com/",
+            subcategory: "resource_product_research"
+        },
+        {
+            title: "Indie Hackers Products",
+            description: "独立开发者的产品目录与社区，包含产品页、创始人复盘、发布记录和部分 Stripe 核验收入。",
+            tags: ["竞品", "社区", "实战讨论"],
+            titleEn: "Indie Hackers Products",
+            descriptionEn: "Indie-founder product directory and community with product pages, founder retrospectives, launch logs and selected Stripe-verified revenue figures.",
+            tagsEn: ["Competitive Research", "Community", "Practical Discussions"],
+            url: "https://www.indiehackers.com/products",
+            subcategory: "resource_product_research"
+        },
+        {
+            title: "Baremetrics Open Startups",
+            description: "创始人自愿公开的 Baremetrics 仪表盘集合，可看 MRR、净收入、活跃客户、用户与收入流失等指标。",
+            tags: ["趋势", "竞品", "市场情报"],
+            titleEn: "Baremetrics Open Startups",
+            descriptionEn: "Collection of voluntarily public Baremetrics dashboards showing MRR, net revenue, active customers, user churn and revenue churn.",
+            tagsEn: ["Trends", "Competitive Research", "Market Intelligence"],
+            url: "https://baremetrics.com/open-startups",
+            subcategory: "resource_product_research"
+        },
+        {
+            title: "Indie Page",
+            description: "把同一独立开发者的多个产品、社交链接和订阅入口聚合到一页，部分产品可连接 Stripe 或 Lemon Squeezy 展示收入徽章。",
+            tags: ["工具导航", "竞品", "社区"],
+            titleEn: "Indie Page",
+            descriptionEn: "Single-page portfolio for an indie founder’s products, social links and newsletter signup; some products can display Stripe or Lemon Squeezy revenue badges.",
+            tagsEn: ["Tool Discovery", "Competitive Research", "Community"],
+            url: "https://indiepa.ge/",
+            subcategory: "resource_product_research"
+        },
+        {
+            title: "Microns.io",
+            description: "微型 SaaS 与线上项目买卖市场，展示 ARR/TTM 收入、挂牌价或退出价，交易前仍需自行尽调。",
+            tags: ["竞品", "市场情报", "成本"],
+            titleEn: "Microns.io",
+            descriptionEn: "Marketplace for micro-SaaS and online projects, showing ARR or TTM revenue, asking prices and exit prices; buyers still need their own due diligence.",
+            tagsEn: ["Competitive Research", "Market Intelligence", "Cost"],
+            url: "https://www.microns.io/",
+            subcategory: "resource_product_research"
+        },
+        {
+            title: "TrustMRR · Sonder 数据页",
+            description: "Sonder 在 TrustMRR 的公开数据页：Stripe API 读取月收入、MRR、活跃订阅与同步时间；定价、描述为自填。",
+            tags: ["榜单", "竞品", "成本"],
+            titleEn: "TrustMRR · Sonder Data Page",
+            descriptionEn: "Public TrustMRR page for Sonder: Stripe API supplies monthly revenue, MRR, active subscriptions and sync time, while pricing and descriptions are founder-provided.",
+            tagsEn: ["Leaderboard", "Competitive Research", "Cost"],
+            url: "https://trustmrr.com/startup/sonder",
+            subcategory: "resource_product_research"
+        },
+        {
+            title: "MRRSignal 核验说明",
+            description: "MRRSignal 官方核验规则，说明只读密钥、订阅按月折算、币种换算、人工审核标记与公开范围。",
+            tags: ["市场情报", "成本", "综合"],
+            titleEn: "MRRSignal Verification Guide",
+            descriptionEn: "Official MRRSignal verification rules covering restricted keys, monthly subscription normalization, currency conversion, manual-review labels and disclosure scope.",
+            tagsEn: ["Market Intelligence", "Cost", "General"],
+            url: "https://mrrsignal.com/verification",
+            subcategory: "resource_product_research"
+        },
+        {
+            title: "用收入榜找小工具机会的 4 步法",
+            description: "用 TrustMRR、MRRSignal 等六个平台做小工具机会调研的四步法，附 Sonder 数据案例与来源边界。",
+            tags: ["报告", "趋势", "综合"],
+            titleEn: "Four-Step Workflow for Finding Micro-Tool Opportunities",
+            descriptionEn: "A four-step research workflow using six platforms including TrustMRR and MRRSignal, with a Sonder data case and clear source boundaries.",
+            tagsEn: ["Reports", "Trends", "General"],
+            url: "https://www.scys.ai/insights/micro-tool-revenue-research-workflow/",
+            subcategory: "resource_learning_news"
         }
     ],
     tech_blog: [
@@ -6717,6 +6829,72 @@ const aiSearchData = [
         url: "https://alternativeto.net/",
         tags: ["软件", "替代", "目录"],
         tagsEn: ["Software", "Alternatives", "Directory"],
+        subcategory: "product_search",
+        needsMagic: true
+    },
+    {
+        name: "TrustMRR",
+        nameEn: "TrustMRR",
+        description: "支付 API 核验的创业收入榜和收购市场。",
+        descriptionEn: "Payment-API-verified startup revenue board and acquisition market.",
+        url: "https://trustmrr.com/",
+        tags: ["收入", "核验", "榜单"],
+        tagsEn: ["Revenue", "Verified", "Leaderboard"],
+        subcategory: "product_search",
+        needsMagic: true
+    },
+    {
+        name: "MRRSignal",
+        nameEn: "MRRSignal",
+        description: "只读支付密钥核验的 MRR 榜单。",
+        descriptionEn: "MRR board verified through restricted payment-provider keys.",
+        url: "https://mrrsignal.com/",
+        tags: ["MRR", "核验", "订阅"],
+        tagsEn: ["MRR", "Verified", "Subscriptions"],
+        subcategory: "product_search",
+        needsMagic: true
+    },
+    {
+        name: "Indie Hackers Products",
+        nameEn: "Indie Hackers Products",
+        description: "独立开发者产品目录与冷启动复盘。",
+        descriptionEn: "Indie product directory and cold-start retrospectives.",
+        url: "https://www.indiehackers.com/products",
+        tags: ["产品", "社区", "复盘"],
+        tagsEn: ["Products", "Community", "Retrospectives"],
+        subcategory: "product_search",
+        needsMagic: true
+    },
+    {
+        name: "Baremetrics Open Startups",
+        nameEn: "Baremetrics Open Startups",
+        description: "公开 SaaS 指标仪表盘与流失数据。",
+        descriptionEn: "Public SaaS metrics dashboards and churn data.",
+        url: "https://baremetrics.com/open-startups",
+        tags: ["MRR", "留存", "仪表盘"],
+        tagsEn: ["MRR", "Retention", "Dashboards"],
+        subcategory: "product_search",
+        needsMagic: true
+    },
+    {
+        name: "Indie Page",
+        nameEn: "Indie Page",
+        description: "同一开发者的产品矩阵与个人主页。",
+        descriptionEn: "Portfolio of products and links from one indie founder.",
+        url: "https://indiepa.ge/",
+        tags: ["产品矩阵", "开发者", "主页"],
+        tagsEn: ["Portfolio", "Founders", "Profiles"],
+        subcategory: "product_search",
+        needsMagic: true
+    },
+    {
+        name: "Microns.io",
+        nameEn: "Microns.io",
+        description: "微型 SaaS 挂牌与项目退出价格参考。",
+        descriptionEn: "Micro-SaaS listings and project exit-price references.",
+        url: "https://www.microns.io/",
+        tags: ["微型项目", "挂牌", "退出"],
+        tagsEn: ["Micro Projects", "Listings", "Exits"],
         subcategory: "product_search",
         needsMagic: true
     }

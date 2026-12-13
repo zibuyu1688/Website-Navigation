@@ -3310,6 +3310,22 @@ const sitesData = {
             url: "https://modelscope.cn/models/damo/text-to-video-synthesis/summary",
             subcategory: "opensource_tools",
             needsMagic: false
+        },
+        {
+            title: "Sonder",
+            description: "Turns a book PDF and cover into marketing short videos, slideshows and Amazon ad videos for indie authors and publishers.",
+            tags: ["Book Marketing", "Short Video", "Content Generation"],
+            url: "https://www.yousonder.com/",
+            subcategory: "short_video",
+            needsMagic: true
+        },
+        {
+            title: "Sonder Official FAQ",
+            description: "Official Sonder FAQ covering target users, four video formats, $49/$99/$209 monthly plans, annual discount, credit packs and the 7-day trial.",
+            tags: ["Official FAQ", "Pricing", "Free Trial"],
+            url: "https://www.yousonder.com/faq",
+            subcategory: "short_video",
+            needsMagic: true
         }
     ],
     ai_audio: [
@@ -4471,6 +4487,69 @@ const sitesData = {
             tags: ["Data API"],
             url: "https://ensembledata.com/",
             subcategory: "resource_social_data"
+        },
+        {
+            title: "TrustMRR",
+            description: "Startup revenue leaderboard that reads payment-provider data through APIs, covering revenue, MRR, subscriptions and acquisitions; pricing and descriptions remain founder-provided.",
+            tags: ["Leaderboard", "Competitive Research", "Market Intelligence"],
+            url: "https://trustmrr.com/",
+            subcategory: "resource_product_research"
+        },
+        {
+            title: "MRRSignal",
+            description: "MRR leaderboard built from active subscriptions read with restricted payment-provider keys and normalized to USD; founders can publish exact figures or bands, while projections and AI notes are labeled separately.",
+            tags: ["Trends", "Competitive Research", "Market Intelligence"],
+            url: "https://mrrsignal.com/",
+            subcategory: "resource_product_research"
+        },
+        {
+            title: "Indie Hackers Products",
+            description: "Indie-founder product directory and community with product pages, founder retrospectives, launch logs and selected Stripe-verified revenue figures.",
+            tags: ["Competitive Research", "Community", "Practical Discussions"],
+            url: "https://www.indiehackers.com/products",
+            subcategory: "resource_product_research"
+        },
+        {
+            title: "Baremetrics Open Startups",
+            description: "Collection of voluntarily public Baremetrics dashboards showing MRR, net revenue, active customers, user churn and revenue churn.",
+            tags: ["Trends", "Competitive Research", "Market Intelligence"],
+            url: "https://baremetrics.com/open-startups",
+            subcategory: "resource_product_research"
+        },
+        {
+            title: "Indie Page",
+            description: "Single-page portfolio for an indie founder’s products, social links and newsletter signup; some products can display Stripe or Lemon Squeezy revenue badges.",
+            tags: ["Tool Discovery", "Competitive Research", "Community"],
+            url: "https://indiepa.ge/",
+            subcategory: "resource_product_research"
+        },
+        {
+            title: "Microns.io",
+            description: "Marketplace for micro-SaaS and online projects, showing ARR or TTM revenue, asking prices and exit prices; buyers still need their own due diligence.",
+            tags: ["Competitive Research", "Market Intelligence", "Cost"],
+            url: "https://www.microns.io/",
+            subcategory: "resource_product_research"
+        },
+        {
+            title: "TrustMRR · Sonder Data Page",
+            description: "Public TrustMRR page for Sonder: Stripe API supplies monthly revenue, MRR, active subscriptions and sync time, while pricing and descriptions are founder-provided.",
+            tags: ["Leaderboard", "Competitive Research", "Cost"],
+            url: "https://trustmrr.com/startup/sonder",
+            subcategory: "resource_product_research"
+        },
+        {
+            title: "MRRSignal Verification Guide",
+            description: "Official MRRSignal verification rules covering restricted keys, monthly subscription normalization, currency conversion, manual-review labels and disclosure scope.",
+            tags: ["Market Intelligence", "Cost", "General"],
+            url: "https://mrrsignal.com/verification",
+            subcategory: "resource_product_research"
+        },
+        {
+            title: "Four-Step Workflow for Finding Micro-Tool Opportunities",
+            description: "A four-step research workflow using six platforms including TrustMRR and MRRSignal, with a Sonder data case and clear source boundaries.",
+            tags: ["Reports", "Trends", "General"],
+            url: "https://www.scys.ai/insights/micro-tool-revenue-research-workflow/",
+            subcategory: "resource_learning_news"
         }
     ],
     tech_blog: [
@@ -5924,6 +6003,54 @@ const aiSearchData = [
         description: "Find alternative software by category.",
         url: "https://alternativeto.net/",
         tags: ["Software", "Alternatives", "Directory"],
+        subcategory: "product_search",
+        needsMagic: true
+    },
+    {
+        name: "TrustMRR",
+        description: "Payment-API-verified startup revenue board and acquisition market.",
+        url: "https://trustmrr.com/",
+        tags: ["Revenue", "Verified", "Leaderboard"],
+        subcategory: "product_search",
+        needsMagic: true
+    },
+    {
+        name: "MRRSignal",
+        description: "MRR board verified through restricted payment-provider keys.",
+        url: "https://mrrsignal.com/",
+        tags: ["MRR", "Verified", "Subscriptions"],
+        subcategory: "product_search",
+        needsMagic: true
+    },
+    {
+        name: "Indie Hackers Products",
+        description: "Indie product directory and cold-start retrospectives.",
+        url: "https://www.indiehackers.com/products",
+        tags: ["Products", "Community", "Retrospectives"],
+        subcategory: "product_search",
+        needsMagic: true
+    },
+    {
+        name: "Baremetrics Open Startups",
+        description: "Public SaaS metrics dashboards and churn data.",
+        url: "https://baremetrics.com/open-startups",
+        tags: ["MRR", "Retention", "Dashboards"],
+        subcategory: "product_search",
+        needsMagic: true
+    },
+    {
+        name: "Indie Page",
+        description: "Portfolio of products and links from one indie founder.",
+        url: "https://indiepa.ge/",
+        tags: ["Portfolio", "Founders", "Profiles"],
+        subcategory: "product_search",
+        needsMagic: true
+    },
+    {
+        name: "Microns.io",
+        description: "Micro-SaaS listings and project exit-price references.",
+        url: "https://www.microns.io/",
+        tags: ["Micro Projects", "Listings", "Exits"],
         subcategory: "product_search",
         needsMagic: true
     }
