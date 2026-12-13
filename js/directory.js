@@ -1,0 +1,1144 @@
+// Render both languages from the existing site catalogs. No build step is required.
+(() => {
+  'use strict';
+  const en = document.documentElement.lang === 'en';
+  const tr = (zh, english) => (en ? english : zh);
+  const logos = {
+    1688: 'favicon/1688.svg',
+    adspy: 'favicon/ADSPY.svg',
+    ahrefs: 'favicon/Ahrefs.svg',
+    'amazon brand analytics': 'favicon/Amazon Brand Analytics.svg',
+    builtwith: 'favicon/BuiltWith.svg',
+    capcut: 'assets/directory/capcut.svg',
+    chatgpt: 'favicon/CHATGPT.svg',
+    'claude-color': 'assets/directory/claude-color.svg',
+    'copilot-color': 'assets/directory/copilot-color.svg',
+    cursor: 'assets/directory/cursor.svg',
+    'cursor-color': 'assets/directory/cursor-color.svg',
+    deepseek: 'favicon/deepseek.svg',
+    'deepseek-color': 'assets/directory/deepseek-color.svg',
+    'dify-color': 'assets/directory/dify-color.svg',
+    'doubao-color': 'assets/directory/doubao-color.svg',
+    ebay: 'favicon/ebay.svg',
+    elevenlabs: 'assets/directory/elevenlabs.svg',
+    facebook: 'favicon/Facebook.svg',
+    'figma-color': 'assets/directory/figma-color.svg',
+    firefly: 'favicon/Firefly.svg',
+    flux: 'assets/directory/flux.svg',
+    gemini: 'favicon/gemini.svg',
+    'gemini-color': 'assets/directory/gemini-color.svg',
+    github: 'assets/directory/github.svg',
+    githubcopilot: 'assets/directory/githubcopilot.svg',
+    'google analytics': 'favicon/Google Analytics.svg',
+    grammarly: 'favicon/grammarly.svg',
+    grok: 'assets/directory/grok.svg',
+    'huggingface-color': 'assets/directory/huggingface-color.svg',
+    'ico-flair.ai': 'assets/directory/ico-flair.ai.png',
+    'ico-helium10.com': 'assets/directory/ico-helium10.com.png',
+    'ico-junglescout.com': 'assets/directory/ico-junglescout.com.png',
+    'ico-pebblely.com': 'assets/directory/ico-pebblely.com.png',
+    'ico-photoroom.com': 'assets/directory/ico-photoroom.com.png',
+    'ico-sellersprite.com': 'assets/directory/ico-sellersprite.com.png',
+    'ico-sorftime.com': 'assets/directory/ico-sorftime.com.png',
+    'ico-tikhub.io': 'assets/directory/ico-tikhub.io.png',
+    'ico-we.shop': 'assets/directory/ico-we.shop.png',
+    'ico-xiazaitool.com': 'assets/directory/ico-xiazaitool.com.png',
+    instagram: 'favicon/Instagram.svg',
+    'jasper ai': 'favicon/Jasper AI.svg',
+    'jimeng-color': 'assets/directory/jimeng-color.svg',
+    'kimi-color': 'assets/directory/kimi-color.svg',
+    'kling-color': 'assets/directory/kling-color.svg',
+    linkedin: 'favicon/linkedin.svg',
+    'lovable-color': 'assets/directory/lovable-color.svg',
+    'matomo analytics': 'favicon/Matomo Analytics.svg',
+    'meta ads library': 'favicon/Meta Ads Library.svg',
+    midjourney: 'assets/directory/midjourney.svg',
+    'moz pro': 'favicon/Moz Pro.svg',
+    'n8n-color': 'assets/directory/n8n-color.svg',
+    notion: 'assets/directory/notion.svg',
+    openai: 'assets/directory/openai.svg',
+    'perplexity-color': 'assets/directory/perplexity-color.svg',
+    pinterest: 'favicon/pinterest.svg',
+    qq: 'favicon/qq.svg',
+    'qwen-color': 'assets/directory/qwen-color.svg',
+    reddit: 'favicon/reddit.svg',
+    runway: 'assets/directory/runway.svg',
+    semrush: 'favicon/semrush.svg',
+    'si-cloudflare': 'assets/directory/si-cloudflare.svg',
+    'si-shopify': 'assets/directory/si-shopify.svg',
+    'si-stripe': 'assets/directory/si-stripe.svg',
+    'si-webflow': 'assets/directory/si-webflow.svg',
+    'si-woocommerce': 'assets/directory/si-woocommerce.svg',
+    'si-wordpress': 'assets/directory/si-wordpress.svg',
+    similarweb: 'favicon/similarweb.svg',
+    snapchat: 'favicon/Snapchat.svg',
+    spyfu: 'favicon/Spyfu.svg',
+    'stable diffusion': 'favicon/Stable Diffusion.svg',
+    telegram: 'favicon/telegram.svg',
+    tiktok: 'favicon/tiktok.svg',
+    v0: 'assets/directory/v0.svg',
+    vercel: 'assets/directory/vercel.svg',
+    wappalyzer: 'favicon/wappalyzer.svg',
+    whatsapp: 'favicon/whatsapp.svg',
+    x: 'favicon/X.svg',
+    youtube: 'favicon/youtube.svg',
+    京东: 'favicon/京东.svg',
+    唯品会: 'favicon/唯品会.svg',
+    天猫: 'favicon/天猫.svg',
+    小红书: 'favicon/小红书.svg',
+    微信: 'favicon/微信.svg',
+    微信公众号: 'favicon/微信公众号.svg',
+    微信视频号: 'favicon/微信视频号.svg',
+    微博: 'favicon/微博.svg',
+    快手: 'favicon/快手.svg',
+    抖音: 'favicon/抖音.svg',
+    日本站后台: 'favicon/日本站后台.svg',
+    智谱清言: 'favicon/智谱清言.svg',
+    淘宝: 'favicon/淘宝.svg',
+    美国前台: 'favicon/美国前台.svg',
+    英国站后台: 'favicon/英国站后台.svg',
+    讯飞星火: 'favicon/讯飞星火.svg',
+    通义千问: 'favicon/通义千问.svg',
+    速卖通: 'favicon/速卖通.svg',
+  };
+  const brandIcons = {
+    ChatGPT: 'openai',
+    Codex: 'openai',
+    Claude: 'claude-color',
+    'Claude Code': 'claude-color',
+    Gemini: 'gemini-color',
+    DeepSeek: 'deepseek-color',
+    'Perplexity AI': 'perplexity-color',
+    Perplexity: 'perplexity-color',
+    Cursor: 'cursor-color',
+    'Kling AI': 'kling-color',
+    Kimi: 'kimi-color',
+    即梦AI: 'jimeng-color',
+    通义千问: 'qwen-color',
+    'Qwen Chat': 'qwen-color',
+    豆包: 'doubao-color',
+    'Microsoft Copilot': 'copilot-color',
+    'GitHub Copilot': 'githubcopilot',
+    Dify: 'dify-color',
+    'Hugging Face': 'huggingface-color',
+    Lovable: 'lovable-color',
+    n8n: 'n8n-color',
+    'Figma AI': 'figma-color',
+    'Notion AI': 'notion',
+    'Runway Gen-4.5': 'runway',
+    'Runway ML': 'runway',
+    Shopify: 'si-shopify',
+    WooCommerce: 'si-woocommerce',
+    WordPress: 'si-wordpress',
+    Cloudflare: 'si-cloudflare',
+    Stripe: 'si-stripe',
+    Webflow: 'si-webflow',
+    'Twitter/X': 'x',
+    微信视频号下载器: '微信视频号',
+    'X / Twitter 视频下载器': 'x',
+    'YouTube 下载器 · yt-dlp': 'youtube',
+    '抖音 / TikTok 下载器': '抖音',
+    下载狗: 'ico-xiazaitool.com',
+    'Helium 10': 'ico-helium10.com',
+    '卖家精灵 SellerSprite': 'ico-sellersprite.com',
+    Photoroom: 'ico-photoroom.com',
+    WeShop: 'ico-we.shop',
+    'Jungle Scout': 'ico-junglescout.com',
+    Sorftime: 'ico-sorftime.com',
+    'Flair.ai': 'ico-flair.ai',
+    Pebblely: 'ico-pebblely.com',
+    TikHub: 'ico-tikhub.io',
+    'Jimeng AI': 'jimeng-color',
+    'Tongyi Qianwen': 'qwen-color',
+    Doubao: 'doubao-color',
+    SellerSprite: 'ico-sellersprite.com',
+    'WeChat Channels Downloader': '微信视频号',
+    'X / Twitter Video Downloader': 'x',
+    'YouTube Downloader · yt-dlp': 'youtube',
+    'Douyin / TikTok Downloader': '抖音',
+    'Download Dogs': 'ico-xiazaitool.com',
+    'FLUX.1': 'flux',
+    WeChat: '微信',
+    RedNote: '小红书',
+    'WeChat Official Accounts': '微信公众号',
+    'WeChat Channels': '微信视频号',
+    Douyin: '抖音',
+  };
+  const $ = (s) => document.querySelector(s),
+    $$ = (s) => [...document.querySelectorAll(s)];
+  const paths = {
+    menu: 'M4 5h16v14H4zM10 5v14',
+    star: 'M12 2.5l3 6 6.7 1-4.9 4.7 1.2 6.7-6-3.1-6 3.1 1.2-6.7-4.9-4.7 6.7-1Z',
+    moon: 'M21 13a9 9 0 0 1-10-10 9 9 0 1 0 10 10Z',
+    sun: 'M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1',
+    home: 'M3 10 12 3l9 7v10q0 1-1 1H4q-1 0-1-1ZM9 21v-7h6v7',
+    history: 'M3 11a9 9 0 1 1 2 7M3 5v6h6m3-4v6l3 2',
+    grid: 'M4 4h6v6H4zm10 0h6v6h-6zM4 14h6v6H4zm10 0h6v6h-6z',
+    list: 'M4 5h1m4 0h11M4 12h1m4 0h11M4 19h1m4 0h11',
+    down: 'M6 9l6 6 6-6',
+    right: 'M9 6l6 6-6 6',
+    x: 'M6 6l12 12M6 18 18 6',
+    chat: 'M21 11.5a9 8.5 0 0 1-9 8.5 10 10 0 0 1-4-.8L3 21l1.4-5A9 8.5 0 1 1 21 11.5ZM8 11.5h.1m3.9 0h.1m3.9 0h.1',
+    pen: 'M4 20l1-5L17 3a2 2 0 0 1 3 3L8 19ZM14 6l4 4M12 21h9',
+    picture:
+      'M5 3h14q2 0 2 2v14q0 2-2 2H5q-2 0-2-2V5Q3 3 5 3ZM3 17l5-5 4 4 4-5 5 5M10 8a1.4 1.4 0 1 1-2.8 0 1.4 1.4 0 1 1 2.8 0',
+    bag: 'M5 7h14l2 14H3ZM9 10V6a3 3 0 0 1 6 0v4',
+    video: 'M4 5h10q2 0 2 2v10q0 2-2 2H4q-2 0-2-2V7q0-2 2-2Zm12 5 6-4v12l-6-4',
+    audio: 'M3 10v4m4-8v12m5-15v18m5-14v10m4-7v4',
+    design: 'M3 9l6-6h6l6 6-9 12Zm0 0h18M9 3l-2 6 5 12 5-12-2-6',
+    code: 'm7 6-5 6 5 6m10-12 5 6-5 6M14 3l-4 18',
+    idea: 'M9 17c0-4-4-4-4-8a7 7 0 1 1 14 0c0 4-4 4-4 8ZM10 21h4',
+    search: 'M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0ZM16 16l5 5',
+    globe: 'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M3 12h18M12 3Q4 12 12 21Q20 12 12 3',
+    social:
+      'M16 21v-2a6 5 0 0 0-6-5H8a6 5 0 0 0-6 5v2M13 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0M17 4q6 3 0 7m1 4q4 1 4 6',
+    store: 'M3 11v10h18V11M2 9l2-6h16l2 6q-2 5-5 1-2 4-5 0-2 4-5 0-3 4-5-1Zm7 12v-6h6v6',
+    download: 'M12 3v12m-5-5 5 5 5-5M3 15v5h18v-5',
+    book: 'M12 6Q8 3 2 5v15q5-2 10 0 5-2 10 0V5q-6-2-10 1Zm0 0v14',
+    box: 'M3 7l9-5 9 5v10l-9 5-9-5Zm0 0 9 5 9-5m-9 5v10',
+    shuffle: 'M20 10a8 8 0 0 0-14-4L3 9M3 4v5h5M4 14a8 8 0 0 0 14 4l3-3m0 5v-5h-5',
+    spark: 'M10 4q1 8 8 9-7 1-8 9-1-8-8-9 7-1 8-9Zm9-2v6m-3-3h6',
+  };
+  const ic = (n) =>
+    '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="' + paths[n] + '"/></svg>';
+  const esc = (t) =>
+    String(t ?? '')
+      .replaceAll('&', '&amp;')
+      .replaceAll('"', '&quot;')
+      .replaceAll('<', '&lt;')
+      .replaceAll('>', '&gt;');
+  const cats = {
+    home: ['首页推荐', 'home'],
+    all: ['全部工具', 'grid'],
+    recent: ['最近使用', 'history'],
+    ai_chat: ['AI 语言与对话', 'chat'],
+    ai_writing: ['AI 写作工具', 'pen'],
+    ai_image: ['AI 视觉创作', 'picture'],
+    ecommerce_zone: ['电商专供', 'bag'],
+    ai_video: ['AI 视频生成', 'video'],
+    ai_audio: ['AI 音频与配音', 'audio'],
+    ai_design: ['AI 设计工具', 'design'],
+    ai_coding: ['AI 编程与自动化', 'code'],
+    ai_prompts: ['AI 提示词', 'idea'],
+    ai_search: ['AI 搜索', 'search'],
+    ecommerce: ['电商平台', 'store'],
+    social: ['社交平台', 'social'],
+    website: ['建站工具', 'globe'],
+    resources: ['资源导引', 'book'],
+    tech_blog: ['技术实战', 'code'],
+    craft_apps: ['开源创作软件', 'box'],
+    github_repos: ['GitHub 开源精选', 'code'],
+    video_downloads: ['视频下载', 'download'],
+    media: ['社媒数据', 'social'],
+    saved: ['我的收藏', 'star'],
+    results: ['搜索结果', 'search'],
+  };
+  if (en)
+    for (const [id, label] of Object.entries({
+      home: 'Home',
+      all: 'All tools',
+      recent: 'Recent',
+      ai_chat: 'AI chat',
+      ai_writing: 'AI writing',
+      ai_image: 'AI images',
+      ecommerce_zone: 'Seller toolkit',
+      ai_video: 'AI video',
+      ai_audio: 'AI audio',
+      ai_design: 'AI design',
+      ai_coding: 'AI coding',
+      ai_prompts: 'AI prompts',
+      ai_search: 'AI search',
+      ecommerce: 'Marketplaces',
+      social: 'Social media',
+      website: 'Website tools',
+      resources: 'Resources',
+      tech_blog: 'Technical guides',
+      craft_apps: 'Open-source apps',
+      github_repos: 'GitHub Picks',
+      video_downloads: 'Video downloads',
+      media: 'Social data',
+      saved: 'Favorites',
+      results: 'Search results',
+    }))
+      cats[id][0] = label;
+  const sub = en
+    ? {
+        workflow: 'Workflows',
+        automation: 'Automation',
+        design: 'Design',
+        development: 'Development',
+        research: 'Research',
+        office: 'Office',
+        writing: 'Writing',
+        github_examples: 'Examples',
+        ai_selection: 'Research',
+        ai_model: 'AI models',
+        product_photo: 'Photos',
+        listing_writing: 'Listings',
+        ad_assistant: 'Ads',
+        general_assistant: 'General',
+        professional_ai: 'Professional',
+        role_play: 'Roleplay',
+        multimodal_ai: 'Multimodal',
+        international_ai: 'Global',
+        general_image: 'Image generation',
+        brand_design: 'Branding',
+        background: 'Backgrounds',
+        photo_enhancement: 'Enhancement',
+        portrait: 'Portraits',
+        anime: 'Anime',
+        image_editing: 'Editing',
+        fun_tools: 'Fun',
+        professional_scene: 'Professional',
+        painting_creation: 'Art',
+        commercial_design: 'Design',
+        image_postprocess: 'Editing',
+        portrait_custom: 'Portraits',
+        resource_model_community: 'Models & communities',
+        resource_product_research: 'Product research',
+        resource_social_data: 'Social data',
+        resource_learning_news: 'Learning & news',
+        text_to_video: 'Text to video',
+        video_editing: 'Editing',
+        digital_human: 'Avatars',
+        professional_video: 'Professional',
+        short_video: 'Shorts',
+        image_to_video: 'Image to video',
+        animation: 'Animation',
+        speech_driven: 'Lip sync',
+        opensource_tools: 'Open source',
+        tts: 'Text to speech',
+        music_generation: 'Music',
+        speech_to_text: 'Transcription',
+        audio_editing: 'Editing',
+        voice_conversion: 'Voice conversion',
+        other_audio_tools: 'Other audio',
+        model_reasoning: 'General writing',
+        vertical_specialized: 'Specialized',
+        productivity_longform: 'Long form',
+        content_safety: 'Content checks',
+        automation_workflow: 'Automation',
+        cloud_ide: 'Cloud IDE',
+        code_generation: 'Code generation',
+        fullstack_dev: 'Full stack',
+        natural_language_dev: 'Natural language',
+        design_to_code: 'Design to code',
+        code_review: 'Code review',
+        low_code: 'Low code',
+        'social-global': 'Global',
+        'social-china': 'China',
+        other: 'Other',
+        amazon: 'Amazon',
+        aliexpress: 'AliExpress',
+        shopify: 'Store builders',
+        shopee: 'Shopee',
+        lazada: 'Lazada',
+        ebay: 'eBay',
+        'tiktok-shop': 'TikTok Shop',
+        temu: 'Temu',
+        'mercado-libre': 'Mercado Libre',
+        tech_official_docs: 'Documentation',
+        tech_tutorials: 'Tutorials',
+        tech_deploy_ops: 'Deployment',
+        tech_workflows: 'Workflows',
+        tech_case_studies: 'Case studies',
+        life_search: 'General',
+        academic_search: 'Academic',
+        programming_search: 'Programming',
+        finance_search: 'Finance',
+        product_search: 'Products',
+        ui_ux: 'UI & UX',
+        commerce_design: 'E-commerce',
+        illustration: 'Illustration',
+        special_tools: 'Specialized',
+        model_design: '3D modeling',
+        assistant_tools: 'Assistants',
+        chinese_resources: 'Chinese',
+        chatgpt_prompts: 'ChatGPT',
+        prompt_platforms: 'Platforms',
+        sd_tools: 'Stable Diffusion',
+        visual_tools: 'Visuals',
+        other_tools: 'Other',
+        analytics: 'Analytics',
+        backlink_submit: 'Submissions',
+        seo: 'SEO',
+        keyword: 'Keywords',
+        payment: 'Payments',
+        browser: 'Browsers',
+        network: 'Networking',
+        domain: 'Domains',
+        erp: 'ERP',
+        server: 'Servers',
+        learning: 'Learning',
+        content: 'Content',
+        'temp-mail': 'Temporary mail',
+        'ip-proxy': 'IP proxies',
+        backlink: 'Backlinks',
+        craft_ai: 'Generative AI',
+        craft_design: 'Design',
+        craft_video: 'Video',
+        craft_audio: 'Audio',
+        craft_cad: 'CAD',
+        craft_office: 'Office',
+        craft_dev: 'Development',
+        craft_third: 'Community',
+      }
+    : {
+        workflow: '通用流程',
+        automation: '自动化',
+        design: '设计',
+        development: '开发',
+        research: '研究',
+        office: '办公',
+        writing: '写作',
+        github_examples: '案例库',
+        ai_selection: '选品分析',
+        ai_model: 'AI 模特',
+        product_photo: '商品图片',
+        listing_writing: '商品文案',
+        ad_assistant: '广告投放',
+        general_assistant: '通用助手',
+        professional_ai: '专业助手',
+        role_play: '角色扮演',
+        multimodal_ai: '多模态',
+        international_ai: '海外助手',
+        painting_creation: '绘画创作',
+        commercial_design: '商业设计',
+        image_postprocess: '图像处理',
+        portrait_custom: '人像定制',
+        resource_model_community: '模型与社区',
+        resource_product_research: '产品研究',
+        resource_social_data: '社媒数据',
+        resource_learning_news: '学习与资讯',
+        text_to_video: '文生视频',
+        video_editing: '视频编辑',
+        digital_human: '数字人',
+        professional_video: '专业视频',
+        short_video: '短视频',
+        image_to_video: '图生视频',
+        animation: '动画',
+        speech_driven: '口型同步',
+        opensource_tools: '开源工具',
+        tts: '语音合成',
+        music_generation: '音乐生成',
+        speech_to_text: '语音转文字',
+        audio_editing: '音频编辑',
+        voice_conversion: '声音转换',
+        other_audio_tools: '其他音频',
+        model_reasoning: '通用写作',
+        vertical_specialized: '专业写作',
+        productivity_longform: '长文与效率',
+        content_safety: '内容检测',
+        automation_workflow: '自动化',
+        cloud_ide: '开发环境',
+        code_generation: '代码生成',
+        fullstack_dev: '全栈开发',
+        natural_language_dev: '自然语言开发',
+        design_to_code: '设计转代码',
+        code_review: '代码审查',
+        low_code: '低代码',
+        'social-global': '海外社交',
+        'social-china': '国内社交',
+        other: '其他',
+        amazon: '亚马逊',
+        aliexpress: '速卖通',
+        shopify: '独立站',
+        shopee: 'Shopee',
+        lazada: 'Lazada',
+        ebay: 'eBay',
+        'tiktok-shop': 'TikTok Shop',
+        temu: 'Temu',
+        'mercado-libre': '美客多',
+        tech_official_docs: '官方文档',
+        tech_tutorials: '教程',
+        tech_deploy_ops: '部署运维',
+        tech_workflows: '自动化流程',
+        tech_case_studies: '案例拆解',
+        life_search: '综合搜索',
+        academic_search: '学术搜索',
+        programming_search: '编程搜索',
+        finance_search: '金融搜索',
+        product_search: '产品搜索',
+        ui_ux: '界面设计',
+        commerce_design: '电商设计',
+        illustration: '插画设计',
+        special_tools: '专项工具',
+        model_design: '三维设计',
+        assistant_tools: '辅助工具',
+        chinese_resources: '中文资源',
+        chatgpt_prompts: 'ChatGPT',
+        prompt_platforms: '综合平台',
+        sd_tools: 'Stable Diffusion',
+        visual_tools: '视觉创作',
+        other_tools: '其他工具',
+        analytics: '数据分析',
+        backlink_submit: '外链提交',
+        seo: 'SEO',
+        keyword: '关键词',
+        payment: '支付',
+        browser: '浏览器',
+        network: '网络',
+        domain: '域名',
+        erp: 'ERP',
+        server: '服务器',
+        learning: '学习',
+        content: '内容',
+        'temp-mail': '临时邮箱',
+        'ip-proxy': 'IP 代理',
+        backlink: '外链分析',
+        craft_ai: 'AI 创作',
+        craft_design: '设计',
+        craft_video: '视频',
+        craft_audio: '音频',
+        craft_cad: 'CAD',
+        craft_office: '办公',
+        craft_dev: '开发',
+        craft_third: '社区',
+      };
+  const briefs = en
+    ? {
+        ChatGPT: ['AI chat', 'Write, analyze data and draw'],
+        Claude: ['AI chat', 'Read documents and write code'],
+        Gemini: ['Multimodal AI', 'Explore text, images and video'],
+        DeepSeek: ['Reasoning', 'Solve problems step by step'],
+        Midjourney: ['AI art', 'Turn prompts into images'],
+        Cursor: ['AI coding', 'Write, explain and debug code'],
+        Perplexity: ['AI search', 'Find answers with sources'],
+        'Kling AI': ['AI video', 'Animate images and text'],
+        'Helium 10': ['Product research', 'Analyze Amazon keywords'],
+        SellerSprite: ['Product research', 'Track sales and keyword ranks'],
+        Photoroom: ['Product photos', 'Remove backgrounds in bulk'],
+        WeShop: ['Product photos', 'Create product and model shots'],
+        'find-skills': ['Workflows', 'Find skills for a specific task'],
+        'frontend-design': ['Design', 'Create interfaces and components'],
+        'stop-slop': ['Writing', 'Edit out formulaic language'],
+        dbskill: ['Writing', 'Refine headlines and hooks'],
+      }
+    : {
+        ChatGPT: ['AI 对话', '写文案、分析数据和画图'],
+        Claude: ['AI 对话', '读长文、理思路、写代码'],
+        Gemini: ['多模态助手', '理解文本、图片和视频内容'],
+        DeepSeek: ['推理助手', '逐步推理，解答复杂问题'],
+        Midjourney: ['AI 绘画', '将文字描述转化为创意图像'],
+        Cursor: ['AI 编程', '编写、解释和调试代码'],
+        Perplexity: ['AI 搜索', '搜索网页，标注回答出处'],
+        'Kling AI': ['AI 视频', '用文字或图片生成动态视频'],
+        'Helium 10': ['选品分析', '分析亚马逊关键词需求'],
+        '卖家精灵 SellerSprite': ['选品分析', '查竞品销量与关键词排名'],
+        Photoroom: ['商品图片', '批量制作商品白底图'],
+        'Jungle Scout': ['选品分析', '跟踪商品表现，估算销售潜力'],
+        WeShop: ['商品图片', '生成模特图和场景图'],
+        'Flair.ai': ['商品图片', '搭建拍摄场景，制作产品海报'],
+        Pebblely: ['商品图片', '为商品照片更换背景'],
+        Kimi: ['AI 对话', '整理长文档，提取关键信息'],
+        豆包: ['AI 对话', '日常问答、写作与语音交流'],
+        通义千问: ['AI 对话', '问答、写作与代码生成'],
+        'GitHub Copilot': ['AI 编程', '补全代码并给出修改建议'],
+        'Figma AI': ['界面设计', '生成页面草稿和设计元素'],
+        'Hugging Face': ['模型社区', '探索模型、数据集和应用'],
+        n8n: ['工作流自动化', '连接应用，自动处理任务'],
+        即梦AI: ['视觉创作', '生成图片与短视频'],
+        'stop-slop': ['写作', '精简套话，让文章读起来更自然'],
+        dbskill: ['写作', '分析选题，打磨标题和文章开头'],
+        'frontend-design': ['设计', '设计网页界面与交互组件'],
+        'find-skills': ['通用流程', '按任务查找适用的 Agent Skills'],
+      };
+  const first = [
+    ['ai_chat', 'ChatGPT'],
+    ['ai_chat', 'Claude'],
+    ['ai_chat', 'Gemini'],
+    ['ai_chat', 'DeepSeek'],
+    ['ai_image', 'Midjourney'],
+    ['ai_coding', 'Cursor'],
+    ['ai_search', 'Perplexity'],
+    ['ai_video', 'Kling AI'],
+  ];
+  const names = en ? {} : { 'Kling AI': '可灵 AI', '卖家精灵 SellerSprite': '卖家精灵' };
+
+  const catalog = { ...sitesData, ai_search: aiSearchData };
+  const allowedURL = (value) => /^https?:\/\//i.test(value || '');
+  const data = Object.entries(catalog)
+    .flatMap(([c, items]) =>
+      items
+        .filter((item) => allowedURL(item.url))
+        .map((item) => {
+          const n = item.title || item.name;
+          const key = brandIcons[n] || n.toLowerCase();
+          const l = Object.hasOwn(logos, key)
+            ? key
+            : item.url.startsWith('https://github.com/')
+              ? 'github'
+              : '';
+          return {
+            c,
+            n,
+            u: item.url,
+            d: item.description || '',
+            t: item.tags || [],
+            s: (item.subcategory || '').split('/').pop(),
+            l,
+            item,
+          };
+        }),
+    )
+    .map((item, id) => ({ ...item, id }));
+
+  const find = (c, n) => data.find((a) => a.c === c && a.n === n);
+  function unique(arr) {
+    const seen = new Set();
+    return arr.filter((item) => {
+      if (!item || seen.has(item.u)) return false;
+      seen.add(item.u);
+      return true;
+    });
+  }
+  const inCat = (c) =>
+    unique(data.filter((a) => c === 'all' || (c === 'media' ? a.s === 'resource_social_data' : a.c === c)));
+  const picks = unique([
+    ...first.map((pair) => find(...pair)),
+    ...[
+      tr('即梦AI', 'Jimeng AI'),
+      'Kimi',
+      tr('豆包', 'Doubao'),
+      tr('通义千问', 'Tongyi Qianwen'),
+      'GitHub Copilot',
+      'Figma AI',
+      'Hugging Face',
+      'n8n',
+      'Grok',
+      'Krea',
+      'ElevenLabs',
+      'Lovable',
+      'Dify',
+      'CapCut',
+      'v0',
+      'Microsoft Copilot',
+    ].map((n) => data.find((a) => a.n === n)),
+  ]);
+  const field = $('#q'),
+    content = $('#content'),
+    root = document.documentElement,
+    select = $('select'),
+    form = $('form');
+  function read(k, f) {
+    try {
+      return JSON.parse(localStorage.getItem('ai365-' + k)) ?? f;
+    } catch {
+      return f;
+    }
+  }
+  function write(k, v) {
+    try {
+      localStorage.setItem('ai365-' + k, JSON.stringify(v));
+    } catch {}
+  }
+  let fav = read('fav', []),
+    historyIds = read('recent', []),
+    dark = read('dark', false),
+    list = read('list', false),
+    route = 'home',
+    filter = '',
+    limit = 32,
+    offset = 0,
+    toastTimer;
+  function notify(t) {
+    $('#toast').textContent = t;
+    $('#toast').hidden = false;
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => ($('#toast').hidden = true), 1700);
+  }
+  const topKeys = en
+    ? {
+        home: 'Directory',
+        github_repos: 'GitHub Picks',
+        video_downloads: 'Video downloads',
+        media: 'Social data',
+        resources: 'Resources',
+      }
+    : {
+        home: '工具导航',
+        github_repos: 'GitHub 开源精选',
+        video_downloads: '视频下载',
+        media: '社媒数据',
+        resources: '资源导引',
+      };
+  $('#top').innerHTML = Object.entries(topKeys)
+    .map(
+      ([k, n]) =>
+        '<a href="#' +
+        k +
+        '">' +
+        (k === 'github_repos' ? '<img alt="" src="' + logos.github + '">' : '') +
+        n +
+        '</a>',
+    )
+    .join('');
+  $('aside').innerHTML = Object.keys(cats)
+    .filter((k) => !['results', 'saved', 'media'].includes(k))
+    .map(
+      (k) =>
+        (({
+          ai_chat: '<h3>' + tr('核心工具分类', 'AI tools') + '</h3>',
+          ecommerce: '<h3>' + tr('电商与资源', 'Commerce & resources') + '</h3>',
+        })[k] || '') +
+        '<a href="#' +
+        k +
+        '">' +
+        ic(cats[k][1]) +
+        cats[k][0] +
+        (k === 'ecommerce_zone' ? '<small>Hot</small>' : '') +
+        '</a>',
+    )
+    .join('');
+  $('#menu').innerHTML = ic('menu');
+  $('#saved').innerHTML = ic('star') + tr('我的收藏', 'Favorites');
+  $('#clear').innerHTML = ic('x');
+  $('#down').innerHTML = ic('down');
+  $('.submit').innerHTML = ic('search') + '<span>' + tr('搜索', 'Search') + '</span>';
+  function theme() {
+    root.classList.toggle('dark', dark);
+    $('#theme').innerHTML = ic(dark ? 'sun' : 'moon');
+  }
+  theme();
+  $('#theme').onclick = () => {
+    dark = !dark;
+    theme();
+    write('dark', dark);
+  };
+  const languageLink = $('#language');
+  languageLink.addEventListener('click', () => {
+    try {
+      localStorage.setItem('preferredLanguage', en ? 'zh' : 'en');
+      sessionStorage.setItem('ipLanguageResolved', '1');
+    } catch {}
+  });
+  // Retain first-visit language detection, preserving shared category links.
+  async function resolveLanguage() {
+    try {
+      const preferred = localStorage.getItem('preferredLanguage');
+      let target = preferred;
+      if (!target && !sessionStorage.getItem('ipLanguageResolved')) {
+        target = await detectLanguageByIP();
+        sessionStorage.setItem('ipLanguageResolved', '1');
+        if (localStorage.getItem('preferredLanguage') || field.value) return;
+      }
+      if (target === (en ? 'zh' : 'en')) location.replace(languageLink.href);
+    } catch {
+      /* Storage or IP lookup unavailable. Keep the current language. */
+    }
+  }
+  const closeMenu = () => document.body.classList.remove('draw');
+  matchMedia('(max-width:1000px)').addEventListener('change', closeMenu);
+  $('#menu').onclick = () => document.body.classList.toggle(innerWidth <= 1000 ? 'draw' : 'fold');
+  $('#shade').onclick = closeMenu;
+
+  function extras(item) {
+    const links = [
+      ...(item.downloads || []),
+      { label: tr('文档', 'Docs'), url: item.docs },
+      { label: tr('安装', 'Install'), url: item.install },
+    ];
+    const linksHtml = links
+      .filter((link) => allowedURL(link.url))
+      .map(
+        (link) =>
+          '<a href="' +
+          esc(link.url) +
+          '" target="_blank" rel="noopener noreferrer">' +
+          esc(link.label) +
+          '</a>',
+      )
+      .join('');
+    return linksHtml ? '<div class="links">' + linksHtml + '</div>' : '';
+  }
+  function card(a) {
+    const { c, n, u, d, s, l, id } = a,
+      saved = fav.includes(u),
+      name = names[n] || n,
+      kind = briefs[n]?.[0] || sub[s] || cats[c][0],
+      blurb = briefs[n]?.[1] || d;
+    const logo = l
+      ? '<span class="logo ' + esc(l) + '"><img loading="lazy" alt="" src="' + logos[l] + '"></span>'
+      : '<span class="logo" style="background:hsl(' +
+        ((n.charCodeAt(0) * 43 + n.length * 21) % 340) +
+        ' 86% 93%);color:hsl(' +
+        ((n.charCodeAt(0) * 43 + n.length * 21) % 340) +
+        ' 65% 36%)">' +
+        esc(n[0].toUpperCase()) +
+        '</span>';
+    return (
+      '<article class="card"><a class="entry" href="' +
+      esc(u) +
+      '" target="_blank" rel="noopener noreferrer" data-id="' +
+      id +
+      '" title="' +
+      esc(n + ' · ' + d) +
+      '">' +
+      logo +
+      '<span class="info"><strong>' +
+      esc(name) +
+      '</strong><span>' +
+      esc(kind) +
+      '</span></span><span class="desc">' +
+      esc(blurb) +
+      '</span></a><button class="star ' +
+      (saved ? 'saved' : '') +
+      '" data-save="' +
+      id +
+      '" aria-label="' +
+      (saved ? tr('取消收藏', 'Unsave ') : tr('收藏', 'Save ')) +
+      esc(name) +
+      '" aria-pressed="' +
+      saved +
+      '">' +
+      ic('star') +
+      '</button>' +
+      extras(a.item) +
+      '</article>'
+    );
+  }
+  function sw() {
+    return (
+      '<div class="switch"><button data-view="grid" aria-label="' +
+      tr('网格视图', 'Grid view') +
+      '" class="' +
+      (!list ? 'on' : '') +
+      '">' +
+      ic('grid') +
+      '</button><button data-view="list" aria-label="' +
+      tr('列表视图', 'List view') +
+      '" class="' +
+      (list ? 'on' : '') +
+      '">' +
+      ic('list') +
+      '</button></div>'
+    );
+  }
+  const grid = (arr) => '<div class="grid">' + arr.filter(Boolean).map(card).join('') + '</div>';
+  const title = (i, t, count) =>
+    '<h2 class="title">' +
+    ic(i) +
+    esc(t) +
+    (count === undefined ? '' : '<small>' + count + '</small>') +
+    '</h2>';
+  const tabs = (keys, full = false) =>
+    '<div class="tabs ' +
+    (full ? 'full' : '') +
+    '">' +
+    ['', ...keys]
+      .map(
+        (k) =>
+          '<button data-filter="' +
+          esc(k) +
+          '" class="' +
+          (k === filter ? 'on' : '') +
+          '">' +
+          esc(k ? sub[k] || cats[k]?.[0] || k : full ? tr('全部', 'All') : tr('精选', 'Picks')) +
+          '</button>',
+      )
+      .join('') +
+    '</div>';
+  function block(c, arr, tab = '') {
+    return (
+      '<section class="section"><div class="heading">' +
+      title(cats[c][1], cats[c][0]) +
+      tab +
+      '<div class="tools"><a href="#' +
+      c +
+      '" class="secondary">' +
+      tr('查看全部', 'View all') +
+      '' +
+      ic('right') +
+      '</a></div></div>' +
+      grid(arr) +
+      '</section>'
+    );
+  }
+  function home() {
+    const count = innerWidth > 800 && innerWidth <= 1110 ? 6 : 8,
+      width = count / 2;
+    const featured = Array.from(
+      { length: Math.min(count, picks.length) },
+      (_, i) => picks[(offset + i) % picks.length],
+    );
+    const seller = filter
+      ? inCat('ecommerce_zone').filter((a) => a.s === filter)
+      : ['Helium 10', tr('卖家精灵 SellerSprite', 'SellerSprite'), 'Photoroom', 'WeShop']
+          .map((n) => find('ecommerce_zone', n))
+          .filter(Boolean);
+    return (
+      '<section class="section"><div class="heading">' +
+      title('spark', tr('精选推荐', 'Featured')) +
+      '<div class="tools"><button class="secondary" data-next="' +
+      count +
+      '">' +
+      ic('shuffle') +
+      tr('换一组', 'Shuffle') +
+      '</button>' +
+      sw() +
+      '</div></div>' +
+      grid(featured) +
+      '</section>' +
+      block(
+        'ecommerce_zone',
+        seller.slice(0, width),
+        tabs(['ai_selection', 'product_photo', 'ad_assistant']),
+      ) +
+      block(
+        'github_repos',
+        ['find-skills', 'frontend-design', 'stop-slop', 'dbskill']
+          .map((n) => find('github_repos', n))
+          .slice(0, width),
+      ) +
+      block('video_downloads', inCat('video_downloads')) +
+      block('media', inCat('media').slice(0, width)) +
+      '<a href="#all" class="more">' +
+      tr('浏览全部工具', 'Browse all tools') +
+      ' ' +
+      ic('right') +
+      '</a>'
+    );
+  }
+  const normalize = (t) => t.toLowerCase().replace(/[\s·.\-_/]+/g, '');
+  function search(q) {
+    const key = normalize(q);
+    if (!key) return [];
+    const alias = {
+      aiart: 'ai_image',
+      aivideo: 'ai_video',
+      removebackground: 'product_photo',
+      ai绘画: 'ai_image',
+      视频生成: 'ai_video',
+      商品抠图: 'product_photo',
+      ai写作: 'ai_writing',
+      ai对话: 'ai_chat',
+      电商: 'ecommerce_zone',
+      视频下载: 'video_downloads',
+      技能: 'github_repos',
+      skills: 'github_repos',
+    }[key];
+    return unique(
+      data
+        .map((a) => {
+          let title = normalize(a.n + (names[a.n] || '')),
+            score = title.includes(key)
+              ? 5
+              : alias && (a.c === alias || a.s === alias)
+                ? 4
+                : normalize([a.t, cats[a.c][0], sub[a.s], briefs[a.n], a.d, a.u].join(' ')).includes(key)
+                  ? 1
+                  : 0;
+          return { a, score };
+        })
+        .filter((r) => r.score)
+        .sort((x, y) => y.score - x.score)
+        .map((r) => r.a),
+    );
+  }
+  function render() {
+    content.classList.toggle('list', list);
+    $('.cover').classList.toggle('compact', route !== 'home');
+    form.classList.toggle('has', !!field.value);
+    for (const a of $$('header a,aside a')) a.classList.toggle('on', a.hash === '#' + route);
+    if (route === 'home') {
+      content.innerHTML = home();
+      return;
+    }
+    const favs = route === 'saved',
+      recent = route === 'recent',
+      results = route === 'results';
+    let arr =
+      favs || recent
+        ? (favs ? fav : historyIds).map((u) => data.find((a) => a.u === u)).filter(Boolean)
+        : results
+          ? search(field.value)
+          : inCat(route);
+    const grouped = route === 'all' || results || favs || recent;
+    const groups = [...new Set((route === 'all' ? data : arr).map((a) => (grouped ? a.c : a.s)))].filter(
+      Boolean,
+    );
+    if (filter) arr = route === 'all' ? inCat(filter) : arr.filter((a) => filter === (grouped ? a.c : a.s));
+    const empty = favs
+      ? tr('点击工具卡片右上角的星标，就能收藏常用工具。', 'Select the star on a tool to save it here.')
+      : recent
+        ? tr('打开过的工具会显示在这里。', 'Tools you open will appear here.')
+        : tr('没有找到匹配的工具，请试试其他关键词。', 'No matching tools. Try another search.');
+    const note =
+      route === 'craft_apps'
+        ? '<p class="note"><a target="_blank" rel="noopener noreferrer" href="https://www.scys.ai/insights/craft-apps-chinese-directory/">' +
+          tr('Craft 软件中文导航', 'Craft directory (Chinese)') +
+          ' ↗</a></p>'
+        : route === 'github_repos'
+          ? '<p class="note">' +
+            tr('部分技能参考', 'Selected skills based on') +
+            ' <a target="_blank" rel="noopener noreferrer" href="https://www.skills.sh/">Skills.sh</a> ' +
+            tr('累计安装量（2026-11-21）', 'installs as of Nov 21, 2026.') +
+            '</p>'
+          : '';
+    const clear =
+      recent && arr.length
+        ? '<button class="secondary" id="wipe">' + tr('清空记录', 'Clear history') + '</button>'
+        : '';
+    content.innerHTML =
+      '<section class="section"><div class="heading">' +
+      title(cats[route][1], cats[route][0], arr.length) +
+      '<div class="tools">' +
+      clear +
+      sw() +
+      '</div></div>' +
+      note +
+      (groups.length > 1 ? tabs(groups, true) : '') +
+      (arr.length
+        ? grid(arr.slice(0, limit))
+        : '<div class="empty">' +
+          empty +
+          '<br><a href="#home">' +
+          tr('返回首页', 'Back home') +
+          '</a></div>') +
+      (arr.length > limit
+        ? '<button class="more" id="more">' + tr('加载更多', 'Load more') + '' + ic('down') + '</button>'
+        : '') +
+      '</section>';
+  }
+  function go() {
+    const key = location.hash
+      .slice(1)
+      .replace(/-section$/, '')
+      .replaceAll('-', '_');
+    route = Object.hasOwn(cats, key) && key !== 'results' ? key : 'home';
+    languageLink.hash = location.hash;
+    filter = '';
+    limit = 32;
+    field.value = '';
+    closeMenu();
+    render();
+    scrollTo(0, 0);
+  }
+  window.onhashchange = go;
+  document.addEventListener('click', (ev) => {
+    const a = ev.target.closest('a');
+    if (a) {
+      if (a.dataset.id) {
+        const dest = data[a.dataset.id].u;
+        historyIds = [dest, ...historyIds.filter((u) => u !== dest)].slice(0, 50);
+        write('recent', historyIds);
+      } else if (a.getAttribute('href')?.startsWith('#') && a.hash === location.hash) go();
+      return;
+    }
+    const btn = ev.target.closest('button');
+    if (!btn) return;
+    const t = btn.dataset;
+    if (t.save !== undefined) {
+      const item = data[t.save],
+        saved = fav.includes(item.u);
+      fav = saved ? fav.filter((u) => u !== item.u) : [item.u, ...fav];
+      write('fav', fav);
+      notify(saved ? tr('已取消收藏', 'Removed from favorites') : tr('已加入我的收藏', 'Saved to favorites'));
+      if (route === 'saved') {
+        filter = '';
+        render();
+      } else {
+        for (const el of $$('[data-save]'))
+          if (data[el.dataset.save].u === item.u) {
+            el.classList.toggle('saved', !saved);
+            el.setAttribute('aria-pressed', String(!saved));
+            el.setAttribute(
+              'aria-label',
+              (saved ? tr('收藏', 'Save ') : tr('取消收藏', 'Unsave ')) + (names[item.n] || item.n),
+            );
+          }
+      }
+    } else if (t.next) {
+      offset = (offset + Number(t.next)) % picks.length;
+      render();
+    } else if (t.view) {
+      list = t.view === 'list';
+      write('list', list);
+      render();
+    } else if (t.filter !== undefined) {
+      const x = btn.parentNode.scrollLeft;
+      filter = t.filter;
+      limit = 32;
+      render();
+      if ($('.tabs')) $('.tabs').scrollLeft = x;
+    } else if (btn.id === 'more') {
+      limit += 32;
+      render();
+    } else if (btn.id === 'wipe') {
+      historyIds = [];
+      write('recent', []);
+      filter = '';
+      render();
+    } else if (btn.closest('.hot')) {
+      select.selectedIndex = 0;
+      engine();
+      field.value = btn.textContent;
+      localSearch();
+    }
+  });
+  function localSearch() {
+    if (!field.value.trim()) {
+      go();
+      return;
+    }
+    route = 'results';
+    filter = '';
+    limit = 32;
+    render();
+    scrollTo(0, 0);
+  }
+  function engine() {
+    $('#ename').textContent = select.value;
+    field.placeholder = select.selectedIndex
+      ? tr('在 ' + select.value + ' 中搜索', 'Search ' + select.value)
+      : tr('搜索工具、网站或关键词', 'Find tools, sites or keywords');
+    if (!select.selectedIndex && field.value.trim()) localSearch();
+  }
+  select.onchange = engine;
+  field.oninput = () => {
+    form.classList.toggle('has', !!field.value);
+    if (!select.selectedIndex) localSearch();
+  };
+  form.onsubmit = (e) => {
+    e.preventDefault();
+    if (!field.value.trim()) return field.focus();
+    if (!select.selectedIndex) {
+      localSearch();
+      return;
+    }
+    window.open(
+      [
+        '',
+        'https://www.google.com/search?q=',
+        'https://www.baidu.com/s?wd=',
+        'https://www.bing.com/search?q=',
+        'https://github.com/search?q=',
+        'https://gemini.google.com/app?q=',
+      ][select.selectedIndex] + encodeURIComponent(field.value.trim()),
+      '_blank',
+      'noopener,noreferrer',
+    );
+  };
+  $('#clear').onclick = () => {
+    go();
+    field.focus();
+  };
+  document.onkeydown = (e) => {
+    if (e.key === 'Escape') {
+      closeMenu();
+      if (field.value) go();
+      field.blur();
+    }
+    if (e.key === '/' && !e.ctrlKey && !e.metaKey && document.activeElement !== field) {
+      e.preventDefault();
+      scrollTo(0, 0);
+      field.focus();
+    }
+  };
+  for (let breakpoint of [800, 1110])
+    matchMedia('(max-width:' + breakpoint + 'px)').onchange = () => {
+      if (route === 'home') render();
+    };
+  go();
+  resolveLanguage();
+})();

@@ -1,987 +1,140 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>AI365导航 - 跨境电商与AI工具一站式导航平台</title>
-    <meta name="description" content="AI365导航为跨境电商卖家、独立站运营者与 AI 创作者精选电商平台、AI工具、资源导引与技术实战内容，新增更完整的前端、AI、自动化工作流、部署运维与案例拆解资源库。">
-    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
-    <meta name="theme-color" content="#4285f4">
-    <link rel="canonical" href="https://www.aitool365.com/">
-    <link rel="alternate" hreflang="zh-CN" href="https://www.aitool365.com/">
-    <link rel="alternate" hreflang="en" href="https://www.aitool365.com/en.html">
-    <link rel="alternate" hreflang="x-default" href="https://www.aitool365.com/">
-    <meta property="og:type" content="website">
-    <meta property="og:locale" content="zh_CN">
-    <meta property="og:site_name" content="AI365导航">
-    <meta property="og:title" content="AI365导航 - 跨境电商与AI工具一站式导航平台">
-    <meta property="og:description" content="覆盖跨境电商运营、AI资源导引与技术实战场景的高质量导航，汇集官方文档、教程实战、自动化工作流、部署运维与真实工程案例。">
-    <meta property="og:url" content="https://www.aitool365.com/">
-    <meta property="og:image" content="https://www.aitool365.com/logo.svg">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="AI365导航 - 跨境电商与AI工具一站式导航平台">
-    <meta name="twitter:description" content="跨境卖家、开发者与 AI 爱好者常用工具导航，技术实战已扩展为官方文档、教程、工作流、部署与案例资源库。">
-    <meta name="twitter:image" content="https://www.aitool365.com/logo.svg">
-    <link rel="icon" type="image/png" href="favicon/default.png">
-    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.7.2/font/bootstrap-icons.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    <link rel="stylesheet" href="css/styles.css">
-    <style>
-        html { scroll-behavior: smooth; }
-        /* 搜索结果页面样式 */
-        #search-results-section {
-            padding: 2rem 1rem;
-            background-color: #fff;
-            border-radius: 10px;
-            box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
-            margin-bottom: 2rem;
-        }
-        
-        #search-results-section .section-header {
-            display: flex;
-            align-items: center;
-            margin-bottom: 1.5rem;
-            border-bottom: 1px solid #f0f0f0;
-            padding-bottom: 0.5rem;
-        }
-        
-        #search-results-section h2 {
-            display: flex;
-            align-items: center;
-            font-size: 1.5rem;
-            margin: 0;
-        }
-        
-        #search-results-section h2 i {
-            margin-right: 10px;
-            color: #4285f4;
-        }
-        
-        #search-results-section .category-badge {
-            font-size: 0.75rem;
-            padding: 3px 8px;
-            border-radius: 12px;
-            background-color: #f0f0f0;
-            color: #555;
-            margin-left: 5px;
-        }
-        
-        .no-results-message {
-            text-align: center;
-            padding: 50px 20px;
-            background-color: #f9f9f9;
-            border-radius: 8px;
-        }
-        
-        .no-results-message i {
-            font-size: 3rem;
-            color: #ccc;
-            margin-bottom: 1rem;
-            display: block;
-        }
-        
-        /* 增强搜索框样式 */
-        .search-box {
-            transition: all 0.3s ease;
-        }
-        
-        .search-box:focus-within {
-            transform: scale(1.02);
-        }
-        
-        .search-input:focus {
-            box-shadow: 0 0 15px rgba(66, 133, 244, 0.3);
-        }
-        
-        /* 增强站点卡片样式 */
-        .search-results-grid .site-card {
-            transition: transform 0.2s ease, box-shadow 0.2s ease;
-        }
-        
-        .search-results-grid .site-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
-        }
-        
-        /* 修复网格布局 - 强制使用4列 */
-        .site-grid, #search-results-grid {
-            display: grid !important;
-            grid-template-columns: repeat(4, 1fr) !important;
-            gap: 20px !important;
-            width: 100% !important;
-        }
-        
-        /* 确保所有卡片正确显示 */
-        .site-card {
-            width: 100% !important;
-            margin: 0 !important;
-            min-width: 0 !important;
-            box-sizing: border-box !important;
-        }
-        
-        /* 确保卡片内容不溢出 */
-        .site-card .card-title {
-            overflow: hidden;
-            text-overflow: ellipsis;
-            white-space: nowrap;
-        }
-        
-        /* 隐藏多余卡片的CSS */
-        .site-card.hidden {
-            display: none !important;
-        }
-        
-        /* 修复卡片内部布局 */
-        .site-card .card-header {
-            display: flex;
-            align-items: center;
-        }
-        
-        .site-card .card-logo {
-            margin-right: 10px;
-            width: 32px;
-            height: 32px;
-            object-fit: contain;
-            display: none; /* 隐藏logo */
-        }
-        
-        .site-card .card-description {
-            display: -webkit-box;
-            -webkit-line-clamp: 3;
-            line-clamp: 3;
-            -webkit-box-orient: vertical;
-            overflow: hidden;
-            line-height: 1.5;
-        }
-        
-        /* 显示更多按钮样式 */
-        .more-sites-btn-container {
-            width: 100%;
-            text-align: center;
-            margin: 1.5rem 0;
-        }
-        
-        .btn-101 {
-            position: relative;
-            padding: 10px 25px;
-            border-radius: 30px;
-            background-color: transparent;
-            color: #4285f4;
-            border: 1px solid #4285f4;
-            cursor: pointer;
-            font-weight: 500;
-            overflow: hidden;
-            z-index: 1;
-            transition: all 0.3s ease;
-            outline: none;
-        }
-        
-        .btn-101:hover {
-            color: white;
-            background-color: #4285f4;
-        }
-        
-        .btn-101 svg {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            z-index: -1;
-            opacity: 0;
-        }
-        
-        .btn-101:hover svg {
-            opacity: 1;
-        }
-        
-        /* 语言切换按钮样式 */
-        .language-toggle {
-            position: fixed;
-            top: 20px;
-            right: 20px;
-            background-color: #4285f4;
-            color: white;
-            border: none;
-            border-radius: 20px;
-            padding: 8px 15px;
-            font-size: 14px;
-            cursor: pointer;
-            z-index: 1000;
-            transition: all 0.3s ease;
-        }
-        
-        .language-toggle:hover {
-            background-color: #3367d6;
-            transform: scale(1.05);
-        }
-    </style>
-    <link rel="stylesheet" href="css/directory-theme.css?v=20261205">
-</head>
-<body class="directory-theme">
-    <!-- 语言切换按钮 -->
-    <div class="language-toggle-container">
-        <button id="chinese-toggle" class="language-toggle active" onclick="switchLanguage('zh')">中文</button>
-        <button id="english-toggle" class="language-toggle" onclick="switchLanguage('en')">English</button>
-    </div>
-
-    <!-- 新增导航栏 -->
-    <div class="top-nav-bar">
-        <div class="top-nav-links">
-            <button type="button" class="directory-menu-toggle" id="directory-menu-toggle" aria-label="浏览分类" aria-controls="directory-sidebar" aria-expanded="false"><i class="bi bi-list" aria-hidden="true"></i></button>
-            <div class="sidebar-logo">
-                <img src="logo.svg" alt="AI365导航">
-                <span>AI365导航</span>
-            </div>
-            <div class="right-nav-links">
-                <a href="#resources" title="跳转到资源导引" class="top-nav-link top-nav-special" onclick="showCategory('resources'); return false;">
-                    <i class="fa-solid fa-compass"></i> 资源导引
-                </a>
-                <a href="#tech-blog" title="跳转到技术实战" class="top-nav-link top-nav-special" onclick="showCategory('tech-blog'); return false;">
-                    <i class="fa-solid fa-pen-nib"></i> 技术实战
-                </a>
-                <a href="#github_repos" title="跳转到 GitHub 开源精选" class="top-nav-link top-nav-special" onclick="showCategory('github_repos'); return false;">
-                    <i class="bi bi-github" aria-hidden="true"></i> GitHub 开源精选
-                </a>
-                <a href="#video_downloads" class="top-nav-link" onclick="showCategory('video_downloads'); return false;">
-                    <i class="bi bi-download" aria-hidden="true"></i> 视频下载
-                </a>
-                <a href="https://virtualbrains.feishu.cn/wiki/SHUPwNzcbi3SkGkV3Vgcptb0nVb?from=from_copylink" target="_blank" rel="noopener noreferrer" title="打开飞书小众网址资源库" class="top-nav-link">
-                    <i class="bi bi-collection"></i> 小众网址
-                </a>
-                <div class="language-buttons">
-                    <button id="chinese-nav-toggle" class="language-nav-toggle active" onclick="switchLanguage('zh')">中文</button>
-                    <button id="english-nav-toggle" class="language-nav-toggle" onclick="switchLanguage('en')">English</button>
-                    <button type="button" class="search-tool-btn header-bookmark-btn" title="收藏 AI365导航，方便下次快速访问" aria-label="收藏 AI365导航，方便下次快速访问" onclick="saveBookmarkSite()">
-                        <i class="bi bi-bookmark-star"></i>
-                        <span>网站收藏</span>
-                    </button>
-                </div>
-            </div>
+    <meta
+      name="description"
+      content="AI365导航为跨境电商卖家、独立站运营者与 AI 创作者精选电商平台、AI工具、资源导引与技术实战内容，新增更完整的前端、AI、自动化工作流、部署运维与案例拆解资源库。"
+    />
+    <meta
+      name="robots"
+      content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+    />
+    <meta name="theme-color" content="#4285f4" />
+    <link rel="canonical" href="https://www.aitool365.com/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://www.aitool365.com/" />
+    <link rel="alternate" hreflang="en" href="https://www.aitool365.com/en" />
+    <link rel="alternate" hreflang="x-default" href="https://www.aitool365.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:site_name" content="AI365导航" />
+    <meta property="og:title" content="AI365导航 - 跨境电商与AI工具一站式导航平台" />
+    <meta
+      property="og:description"
+      content="覆盖跨境电商运营、AI资源导引与技术实战场景的高质量导航，汇集官方文档、教程实战、自动化工作流、部署运维与真实工程案例。"
+    />
+    <meta property="og:url" content="https://www.aitool365.com/" />
+    <meta property="og:image" content="https://www.aitool365.com/assets/directory/plane.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="AI365导航 - 跨境电商与AI工具一站式导航平台" />
+    <meta
+      name="twitter:description"
+      content="跨境卖家、开发者与 AI 爱好者常用工具导航，技术实战已扩展为官方文档、教程、工作流、部署与案例资源库。"
+    />
+    <meta name="twitter:image" content="https://www.aitool365.com/assets/directory/plane.svg" />
+    <link rel="icon" type="image/svg+xml" href="assets/directory/plane.svg" />
+    <link rel="stylesheet" href="css/directory.css?v=20261213.2" />
+    <script defer src="js/sites-data.js?v=20261213.2"></script>
+    <script defer src="js/language.js?v=20261213.2"></script>
+    <script defer src="js/directory.js?v=20261213.2"></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="#home" aria-label="AI365 首页"
+        ><svg viewBox="0 0 40 40" aria-hidden="true">
+          <path fill="#2367f4" d="M2 17 35 3q4-1 3 3L27 37q-1 2-3 0L16 25 2 20q-2-1 0-3Z" />
+          <path fill="#9ed6ff" d="m16 25-1 11 7-7L34 7Z" />
+          <path fill="#fff" d="M12 24 34 7 16 25Z" />
+          <path fill="#1344c3" d="M16 25 34 7 21 31Z" /></svg
+        ><span>AI<b>365</b></span></a
+      >
+      <div class="hd">
+        <button class="icon" id="menu" title="切换侧边栏" aria-label="切换侧边栏"></button>
+        <nav id="top"></nav>
+        <div class="actions">
+          <a id="language" href="en.html" lang="en" hreflang="en">EN</a
+          ><button class="icon" id="theme" aria-label="切换深浅主题" title="切换深浅主题"></button
+          ><a href="#saved" id="saved"></a>
         </div>
-    </div>
-
-    <!-- 侧边栏 -->
-    <div class="sidebar" id="directory-sidebar">
-        <ul class="nav-menu">
-
-            <!-- ══ 特色专区 ══ -->
-            <li class="sidebar-group-header">
-                <span class="sidebar-group-label">特色专区</span>
-            </li>
-            <li class="nav-item">
-                <a class="nav-link nav-special-item" onclick="showCategory('resources')">
-                    <i class="fa-solid fa-compass sidebar-fa-icon"></i>
-                    资源导引
-                </a>
-            </li>
-            <li class="nav-item">
-                <a class="nav-link nav-special-item" onclick="showCategory('tech-blog')">
-                    <i class="fa-solid fa-code sidebar-fa-icon"></i>
-                    技术实战
-                </a>
-            </li>
-
-            <!-- ══ 常用平台入口 ══ -->
-            <li class="sidebar-group-header">
-                <span class="sidebar-group-label">常用平台入口</span>
-            </li>
-            <li class="nav-item">
-                <a class="nav-link" onclick="showCategory('ecommerce')">
-                    <i class="fa-brands fa-amazon sidebar-fa-icon" style="color:#FF9E40;"></i>
-                    电商平台
-                </a>
-            </li>
-            <li class="nav-item">
-                <a class="nav-link" onclick="showCategory('social')">
-                    <i class="fa-solid fa-share-nodes sidebar-fa-icon" style="color:#A177FF;"></i>
-                    全球社媒
-                </a>
-            </li>
-            <li class="nav-item">
-                <a class="nav-link" onclick="showCategory('website')">
-                    <i class="fa-solid fa-globe sidebar-fa-icon" style="color:#5D9CEC;"></i>
-                    独立站建站
-                </a>
-            </li>
-
-            <!-- ══ 核心工具分类 ══ -->
-            <li class="sidebar-group-header">
-                <span class="sidebar-group-label">核心工具分类</span>
-            </li>
-            <li class="nav-item">
-                <a class="nav-link" onclick="showCategory('ai_chat')">
-                    <i class="fa-solid fa-comments sidebar-fa-icon" style="color:#50A7FF;"></i>
-                    AI 语言与对话
-                </a>
-            </li>
-            <li class="nav-item">
-                <a class="nav-link" onclick="showCategory('ai_writing')">
-                    <i class="fa-solid fa-pen-fancy sidebar-fa-icon" style="color:#50A7FF;"></i>
-                    AI 写作工具
-                </a>
-            </li>
-            <li class="nav-item">
-                <a class="nav-link" onclick="showCategory('ai_image')">
-                    <i class="fa-solid fa-palette sidebar-fa-icon" style="color:#FF54B0;"></i>
-                    AI 视觉创作
-                </a>
-            </li>
-            <li class="nav-item">
-                <a class="nav-link nav-hot-item" onclick="showCategory('ecommerce_zone')">
-                    <i class="fa-solid fa-crown sidebar-fa-icon"></i>
-                    电商专供
-                    <span class="nav-hot-badge">Hot</span>
-                </a>
-            </li>
-            <li class="nav-item">
-                <a class="nav-link" onclick="showCategory('ai_video')">
-                    <i class="fa-solid fa-video sidebar-fa-icon" style="color:#34C0EB;"></i>
-                    AI 视频生成
-                </a>
-            </li>
-            <li class="nav-item">
-                <a class="nav-link" onclick="showCategory('ai_audio')">
-                    <i class="fa-solid fa-music sidebar-fa-icon" style="color:#FFCE44;"></i>
-                    AI 音频与配音
-                </a>
-            </li>
-            <li class="nav-item">
-                <a class="nav-link" onclick="showCategory('ai_design')">
-                    <i class="fa-solid fa-bezier-curve sidebar-fa-icon" style="color:#FF77BC;"></i>
-                    AI 设计工具
-                </a>
-            </li>
-            <li class="nav-item">
-                <a class="nav-link" onclick="showCategory('ai_coding')">
-                    <i class="fa-solid fa-terminal sidebar-fa-icon" style="color:#4CD964;"></i>
-                    AI 编程与自动化
-                </a>
-            </li>
-            <li class="nav-item">
-                <a class="nav-link" onclick="showCategory('ai_prompts')">
-                    <i class="fa-solid fa-lightbulb sidebar-fa-icon" style="color:#FFD34D;"></i>
-                    AI 提示词
-                </a>
-            </li>
-            <li class="nav-item">
-                <a class="nav-link" onclick="showCategory('ai_search')">
-                    <i class="fa-solid fa-magnifying-glass sidebar-fa-icon" style="color:#5D9CEC;"></i>
-                    AI 搜索
-                </a>
-            </li>
-            <li class="nav-item">
-                <a href="#video_downloads" class="nav-link" onclick="showCategory('video_downloads'); return false;">
-                    <i class="bi bi-download" aria-hidden="true"></i>
-                    视频下载
-                </a>
-            </li>
-            <li class="nav-item">
-                <a href="#github_repos" class="nav-link" onclick="showCategory('github_repos'); return false;">
-                    <i class="bi bi-github"></i>
-                    GitHub 开源精选
-                </a>
-            </li>
-            <li class="nav-item">
-                <a class="nav-link" onclick="showCategory('craft_apps')">
-                    <i class="fa-solid fa-puzzle-piece sidebar-fa-icon" style="color:#17947F;"></i>
-                    Craft 开源软件
-                    <span class="nav-hot-badge">New</span>
-                </a>
-            </li>
-
-        </ul>
-    </div>
-
-    <!-- 主内容区域 -->
-    <div class="main-content">
-        <!-- 搜索容器 -->
-        <div class="search-container">
-            <h1 class="search-title">AI365 导航</h1>
-            <p class="search-subtitle">查找 AI 工具、跨境电商资源和开源项目。</p>
-            <div class="search-box">
-                <div class="search-border-effect"></div>
-                <div class="search-engine-selector">
-                    <button id="search-engine-btn" class="search-engine-btn" onclick="toggleSearchEngines()">
-                        <span id="current-engine-icon"><i class="bi bi-search"></i></span>
-                        <span id="current-engine-name">站内搜索</span>
-                        <i class="bi bi-chevron-down"></i>
-                    </button>
-                    <div id="search-engine-dropdown" class="search-engine-dropdown">
-                        <div class="search-engine-item active" data-engine="site" onclick="selectSearchEngine('site')">
-                            <i class="bi bi-search"></i> 站内搜索
-                        </div>
-                        <div class="search-engine-item" data-engine="baidu" onclick="selectSearchEngine('baidu')">
-                            <img src="https://www.baidu.com/favicon.ico" alt="百度" class="search-engine-icon"> 百度
-                        </div>
-                        <div class="search-engine-item" data-engine="google" onclick="selectSearchEngine('google')">
-                            <img src="https://www.google.com/favicon.ico" alt="Google" class="search-engine-icon"> Google
-                        </div>
-                        <div class="search-engine-item" data-engine="bing" onclick="selectSearchEngine('bing')">
-                            <img src="https://www.bing.com/favicon.ico" alt="Bing" class="search-engine-icon"> Bing
-                        </div>
-                        <div class="search-engine-item" data-engine="gemini" onclick="selectSearchEngine('gemini')">
-                            <img src="https://gemini.google.com/favicon.ico" alt="Gemini" class="search-engine-icon"> Gemini
-                        </div>
-                    </div>
-                </div>
-                <input type="text" id="search-input" class="search-input" placeholder="搜索AI工具名称、描述..." aria-label="站内搜索">
-                <button id="clear-search-btn" class="clear-search-btn" title="清空搜索" aria-label="清空搜索" onclick="clearSearch()">
-                    <i class="bi bi-x-lg"></i>
-                </button>
-                <button id="search-button" class="search-button" title="执行搜索" aria-label="执行搜索" onclick="performSearch()">
-                    <i class="bi bi-search"></i> 搜索
-                </button>
-            </div>
+      </div>
+    </header>
+    <aside></aside>
+    <div id="shade"></div>
+    <main>
+      <div class="wrap">
+        <div class="cover">
+          <h1>今天想用 AI 做什么？</h1>
+          <form role="search">
+            <label class="engine"
+              ><span id="ename">站内搜索</span><span id="down"></span
+              ><select aria-label="搜索范围">
+                <option>站内搜索</option>
+                <option>Google</option>
+                <option>百度</option>
+                <option>Bing</option>
+                <option>GitHub</option>
+                <option>Gemini</option>
+              </select></label
+            >
+            <input id="q" aria-label="搜索工具" placeholder="搜索工具、网站或关键词" autocomplete="off" /><kbd
+              >/</kbd
+            ><button type="button" id="clear" aria-label="清空搜索"></button
+            ><button class="submit" aria-label="搜索"></button>
+          </form>
+          <div class="hot">
+            <span>热门搜索</span><button>AI 绘画</button><button>视频生成</button><button>商品抠图</button
+            ><button>Agent Skills</button>
+          </div>
         </div>
-        
-        <!-- 内容区域 -->
-        <nav class="directory-shortcuts" aria-label="常用分类">
-            <a class="directory-shortcut directory-shortcut--market" href="#ecommerce-section" onclick="showCategory('ecommerce'); return false;">
-                <span class="directory-shortcut-icon"><i class="bi bi-shop" aria-hidden="true"></i></span>
-                <span><strong>跨境电商</strong><small>查找平台、卖家后台和选品工具</small></span>
-                <i class="bi bi-arrow-up-right directory-shortcut-arrow" aria-hidden="true"></i>
-            </a>
-            <a class="directory-shortcut directory-shortcut--skills" href="#github_repos" onclick="showCategory('github_repos'); return false;">
-                <span class="directory-shortcut-icon"><i class="bi bi-github" aria-hidden="true"></i></span>
-                <span><strong>GitHub 开源精选</strong><small>按用途浏览 Skills 与案例</small></span>
-                <i class="bi bi-arrow-up-right directory-shortcut-arrow" aria-hidden="true"></i>
-            </a>
-            <a class="directory-shortcut directory-shortcut--media" href="#video_downloads" onclick="showCategory('video_downloads'); return false;">
-                <span class="directory-shortcut-icon"><i class="bi bi-download" aria-hidden="true"></i></span>
-                <span><strong>视频下载</strong><small>查找视频号、抖音和 YouTube 工具</small></span>
-                <i class="bi bi-arrow-up-right directory-shortcut-arrow" aria-hidden="true"></i>
-            </a>
-        </nav>
-
-        <div id="content-area">
-            <!-- 资源导引 -->
-            <section id="resources-section" class="category-section" aria-labelledby="resources-heading">
-                <div id="resources" class="category-anchor"></div>
-                <div class="category-title">
-                    <h2 id="resources-heading"><i class="bi bi-book"></i> 资源导引</h2>
-                </div>
-                <div class="channel-intro">
-                    <p>聚合 AI 工具目录、模型社区、产品发现平台与精选资源库，适合做工具发现、竞品调研、资料收藏与专题导引。</p>
-                </div>
-                <div class="subcategory-nav">
-                    <button class="subcategory-btn active" onclick="filterResourcesSubcategory('all')">全部</button>
-                    <button class="subcategory-btn" onclick="filterResourcesSubcategory('resource_tool_navigation')">工具导航</button>
-                    <button type="button" class="subcategory-btn" onclick="filterResourcesSubcategory('resource_social_data')">社媒数据</button>
-                    <button class="subcategory-btn" onclick="filterResourcesSubcategory('resource_model_community')">模型与社区</button>
-                    <button class="subcategory-btn" onclick="filterResourcesSubcategory('resource_product_research')">产品研究</button>
-                    <button class="subcategory-btn" onclick="filterResourcesSubcategory('resource_learning_news')">学习与资讯</button>
-                </div>
-                <div class="site-grid placeholder-grid" id="resources-grid">
-                    <!-- 资源导引卡片将通过JavaScript动态添加 -->
-                </div>
-            </section>
-
-            <!-- 技术实战 -->
-            <section id="tech-blog-section" class="category-section" aria-labelledby="tech-blog-heading">
-                <div id="tech-blog" class="category-anchor"></div>
-                <div class="category-title">
-                    <h2 id="tech-blog-heading"><i class="bi bi-code-square"></i> 技术实战</h2>
-                </div>
-                <div class="channel-intro">
-                    <p>聚焦前端、AI、自动化与部署落地，集中整理官方文档、教程实战、工作流平台、运维上线资料与真实工程案例。</p>
-                </div>
-                <div class="subcategory-nav">
-                    <button class="subcategory-btn active" onclick="filterTechBlogSubcategory('all')">全部</button>
-                    <button class="subcategory-btn" onclick="filterTechBlogSubcategory('tech_official_docs')">官方文档</button>
-                    <button class="subcategory-btn" onclick="filterTechBlogSubcategory('tech_tutorials')">教程实战</button>
-                    <button class="subcategory-btn" onclick="filterTechBlogSubcategory('tech_workflows')">自动化工作流</button>
-                    <button class="subcategory-btn" onclick="filterTechBlogSubcategory('tech_deploy_ops')">部署与运维</button>
-                    <button class="subcategory-btn" onclick="filterTechBlogSubcategory('tech_case_studies')">案例拆解</button>
-                </div>
-                <div class="site-grid placeholder-grid" id="tech-blog-grid">
-                    <!-- 技术实战卡片将通过JavaScript动态添加 -->
-                </div>
-            </section>
-
-            <!-- 电商平台 -->
-            <div id="ecommerce-section" class="category-section">
-                <div class="category-title">
-                    <h2><i class="bi bi-shop"></i> 电商平台</h2>
-                </div>
-                <!-- 二级分类导航 -->
-                <div class="subcategory-nav">
-                    <button class="subcategory-btn active" onclick="filterEcommerceSubcategory('all')">全部</button>
-                    <button class="subcategory-btn" onclick="filterEcommerceSubcategory('amazon')">亚马逊</button>
-                    <button class="subcategory-btn" onclick="filterEcommerceSubcategory('aliexpress')">速卖通</button>
-                    <button class="subcategory-btn" onclick="filterEcommerceSubcategory('ebay')">Ebay</button>
-                    <button class="subcategory-btn" onclick="filterEcommerceSubcategory('lazada')">Lazada</button>
-                    <button class="subcategory-btn" onclick="filterEcommerceSubcategory('shopee')">Shopee</button>
-                    <button class="subcategory-btn" onclick="filterEcommerceSubcategory('tiktok-shop')">TikTok Shop</button>
-                    <button class="subcategory-btn" onclick="filterEcommerceSubcategory('temu')">Temu</button>
-                    <button class="subcategory-btn" onclick="filterEcommerceSubcategory('mercado-libre')">Mercado Libre</button>
-                    <button class="subcategory-btn" onclick="filterEcommerceSubcategory('shopify')">Shopify</button>
-                    <button class="subcategory-btn" onclick="filterEcommerceSubcategory('other')">其他</button>
-                </div>
-                <div class="site-grid" id="ecommerce-grid">
-                    <!-- 电商平台网站卡片将通过JavaScript动态添加 -->
-                </div>
-            </div>
-
-            <!-- 社交平台 -->
-            <div id="social-section" class="category-section">
-                <div class="category-title">
-                    <h2><i class="bi bi-people"></i> 社交平台</h2>
-                </div>
-                <!-- 二级分类导航 -->
-                <div class="subcategory-nav">
-                    <button class="subcategory-btn active" onclick="filterSocialSubcategory('all')">全部</button>
-                    <button class="subcategory-btn" onclick="filterSocialSubcategory('social-global')">全球平台</button>
-                    <button class="subcategory-btn" onclick="filterSocialSubcategory('social-china')">中国平台</button>
-                </div>
-                <div class="site-grid" id="social-grid">
-                    <!-- 社交平台网站卡片将通过JavaScript动态添加 -->
-                </div>
-            </div>
-
-            <!-- 建站工具 -->
-            <div id="website-section" class="category-section">
-                <div class="category-title">
-                    <h2><i class="bi bi-globe"></i> 建站工具</h2>
-                </div>
-                <!-- 二级分类导航 -->
-                <div class="subcategory-nav">
-                    <button class="subcategory-btn active" onclick="filterSubcategory('all')">全部</button>
-                    <button class="subcategory-btn" onclick="filterSubcategory('seo')">SEO工具</button>
-                    <button class="subcategory-btn" onclick="filterSubcategory('keyword')">关键字工具</button>
-                    <button class="subcategory-btn" onclick="filterSubcategory('analytics')">网站分析</button>
-                    <button class="subcategory-btn" onclick="filterSubcategory('domain')">域名注册</button>
-                    <button class="subcategory-btn" onclick="filterSubcategory('server')">服务器</button>
-                    <button class="subcategory-btn" onclick="filterSubcategory('payment')">收款工具</button>
-                    <button class="subcategory-btn" onclick="filterSubcategory('erp')">ERP</button>
-                    <button class="subcategory-btn" onclick="filterSubcategory('network')">网络优化</button>
-                    <button class="subcategory-btn" onclick="filterSubcategory('account')">账号资源</button>
-                    <button class="subcategory-btn" onclick="filterSubcategory('temp-mail')">临时邮箱</button>
-                    <button class="subcategory-btn" onclick="filterSubcategory('ip-proxy')">IP代理</button>
-                    <button class="subcategory-btn" onclick="filterSubcategory('browser')">指纹浏览器</button>
-                    <button class="subcategory-btn" onclick="filterSubcategory('backlink')">反向外链</button>
-                    <button class="subcategory-btn" onclick="filterSubcategory('backlink_submit')">外链提交</button>
-                    <button class="subcategory-btn" onclick="filterSubcategory('content')">内容优化</button>
-                    <button class="subcategory-btn" onclick="filterSubcategory('learning')">学习资料</button>
-                </div>
-                <div class="site-grid" id="website-tools-grid">
-                    <!-- 建站工具网站卡片将通过JavaScript动态添加 -->
-                </div>
-            </div>
-            
-            <!-- AI对话 -->
-            <div id="ai-chat-section" class="category-section">
-                <div class="category-title">
-                    <h2><i class="bi bi-chat-dots"></i> AI语言与对话</h2>
-                </div>
-                <div class="seo-desc" aria-label="AI对话工具简介">
-                    <!-- SEO百科描述区域：AI对话工具涵盖通用聊天助手、多模态AI与专业办公助手，适合写作提效、知识问答、任务拆解与工作流自动化等多种场景的高频使用需求。 -->
-                </div>
-                <!-- 二级分类导航 -->
-                <div class="subcategory-nav">
-                    <button class="subcategory-btn active" onclick="filterAiChatSubcategory('all')">全部</button>
-                    <button class="subcategory-btn" onclick="filterAiChatSubcategory('general_assistant')">AI聊天助手</button>
-                    <button class="subcategory-btn" onclick="filterAiChatSubcategory('multimodal_ai')">多模态AI聊天</button>
-                    <button class="subcategory-btn" onclick="filterAiChatSubcategory('professional_ai')">AI办公与专业助手</button>
-                </div>
-                <div class="site-grid" id="ai-chat-grid">
-                    <!-- AI对话工具网站卡片将通过JavaScript动态添加 -->
-                </div>
-            </div>
-            
-            <!-- AI写作 -->
-            <div id="ai-writing-section" class="category-section">
-                <div class="category-title">
-                    <h2><i class="bi bi-pen"></i> AI写作工具</h2>
-                </div>
-                <div class="seo-desc" aria-label="AI写作工具简介">
-                    <!-- SEO百科描述区域：AI写作工具覆盖长文生成、内容安全检测、AI伪装改写与垂直领域专精写作，帮助内容运营者、跨境卖家与自媒体作者高效产出高质量、合规可用的文案内容。 -->
-                </div>
-                <!-- 二级分类导航 -->
-                <div class="subcategory-nav">
-                    <button class="subcategory-btn active" onclick="filterAiWritingSubcategory('all')">全部</button>
-                    <button class="subcategory-btn" onclick="filterAiWritingSubcategory('model_reasoning')">综合写作与逻辑之王</button>
-                    <button class="subcategory-btn" onclick="filterAiWritingSubcategory('productivity_longform')">生产力与长文辅助</button>
-                    <button class="subcategory-btn" onclick="filterAiWritingSubcategory('content_safety')">内容安全与AI伪装</button>
-                    <button class="subcategory-btn" onclick="filterAiWritingSubcategory('vertical_specialized')">垂直领域专精</button>
-                </div>
-                <div class="site-grid" id="ai-writing-grid">
-                    <!-- AI写作工具网站卡片将通过JavaScript动态添加 -->
-                </div>
-            </div>
-            
-            <!-- AI图像 -->
-            <div id="ai-image-section" class="category-section">
-                <div class="category-title">
-                    <h2><i class="bi bi-image"></i> AI视觉创作</h2>
-                </div>
-                <div class="seo-desc" aria-label="AI图像工具简介">
-                    <!-- SEO百科描述区域：请在此补充约100字的分类说明，用于提升该页面在搜索引擎中的内容权重。示例：AI图像工具涵盖文本生成图像、人像定制、背景处理与商业设计等场景，帮助创作者与电商运营者高效产出视觉素材。 -->
-                </div>
-                <!-- 二级分类导航 -->
-                <div class="subcategory-nav">
-                    <button class="subcategory-btn active" onclick="filterAiImageSubcategory('all')">全部</button>
-                    <button class="subcategory-btn" onclick="filterAiImageSubcategory('painting_creation')">绘画创作</button>
-                    <button class="subcategory-btn" onclick="filterAiImageSubcategory('image_postprocess')">图像后处理</button>
-                    <button class="subcategory-btn" onclick="filterAiImageSubcategory('portrait_custom')">人像定制</button>
-                    <button class="subcategory-btn" onclick="filterAiImageSubcategory('commercial_design')">商业设计</button>
-                </div>
-                <div class="site-grid" id="ai-image-grid">
-                    <!-- AI图像工具网站卡片将通过JavaScript动态添加 -->
-                </div>
-            </div>
-            
-            <!-- 电商专区 -->
-            <div id="ecommerce-zone-section" class="category-section">
-                <div class="category-title">
-                    <h2><i class="fa-solid fa-crown" style="color:#FF9E40;font-size:1.2rem;"></i> 电商专供工具箱</h2>
-                </div>
-                <div class="seo-desc" aria-label="电商专供工具简介">
-                    <!-- SEO百科描述区域：为跨境电商卖家精选AI选品、AI模特换装、商品摄影、Listing写作与广告投放助手等核心场景工具，覆盖亚马逊、TikTok Shop、独立站全链路提效需求。 -->
-                </div>
-                <!-- 二级分类导航 -->
-                <div class="subcategory-nav">
-                    <button class="subcategory-btn active" onclick="filterEcommerceZoneSubcategory('all')">全部</button>
-                    <button class="subcategory-btn" onclick="filterEcommerceZoneSubcategory('ai_selection')">AI选品</button>
-                    <button class="subcategory-btn" onclick="filterEcommerceZoneSubcategory('ai_model')">AI模特</button>
-                    <button class="subcategory-btn" onclick="filterEcommerceZoneSubcategory('product_photo')">商品摄影</button>
-                    <button class="subcategory-btn" onclick="filterEcommerceZoneSubcategory('listing_writing')">Listing写作</button>
-                    <button class="subcategory-btn" onclick="filterEcommerceZoneSubcategory('ad_assistant')">投放助手</button>
-                </div>
-                <div class="site-grid" id="ecommerce-zone-grid">
-                    <!-- 电商专区工具网站卡片将通过JavaScript动态添加 -->
-                </div>
-            </div>
-            
-            <!-- AI视频 -->
-            <div id="ai-video-section" class="category-section">
-                <div class="category-title">
-                    <h2><i class="bi bi-film"></i> AI视频生成</h2>
-                </div>
-                <div class="seo-desc" aria-label="AI视频工具简介">
-                    <!-- SEO百科描述区域：请在此补充约100字的分类说明，用于提升搜索权重。示例：AI视频工具涵盖文生视频、图生视频、数字人与短视频制作，适合内容创作者、电商运营者和企业品宣快速产出高质量视频素材。 -->
-                </div>
-                <!-- 二级分类导航 -->
-                <div class="subcategory-nav">
-                    <button class="subcategory-btn active" onclick="filterAiVideoSubcategory('all')">全部</button>
-                    <button class="subcategory-btn" onclick="filterAiVideoSubcategory('text_to_video')">AI文生视频</button>
-                    <button class="subcategory-btn" onclick="filterAiVideoSubcategory('image_to_video')">AI图生视频</button>
-                    <button class="subcategory-btn" onclick="filterAiVideoSubcategory('video_editing')">AI视频编辑</button>
-                    <button class="subcategory-btn" onclick="filterAiVideoSubcategory('digital_human')">AI数字人与虚拟主播</button>
-                    <button class="subcategory-btn" onclick="filterAiVideoSubcategory('animation')">AI动画生成</button>
-                    <button class="subcategory-btn" onclick="filterAiVideoSubcategory('short_video')">AI短视频制作</button>
-                    <button class="subcategory-btn" onclick="filterAiVideoSubcategory('speech_driven')">AI口播与配音视频</button>
-                    <button class="subcategory-btn" onclick="filterAiVideoSubcategory('professional_video')">AI专业视频生成</button>
-                    <button class="subcategory-btn" onclick="filterAiVideoSubcategory('opensource_tools')">AI视频开源工具</button>
-                </div>
-                <div class="site-grid" id="ai-video-grid">
-                    <!-- AI视频工具网站卡片将通过JavaScript动态添加 -->
-                </div>
-            </div>
-            
-            <!-- AI音频 -->
-            <div id="ai-audio-section" class="category-section">
-                <div class="category-title">
-                    <h2><i class="bi bi-soundwave"></i> AI音频与配音</h2>
-                </div>
-                <div class="seo-desc" aria-label="AI音频工具简介">
-                    <!-- SEO百科描述区域：AI音频工具涵盖文字转语音、AI音乐生成、语音克隆与音频编辑，适合播客、广告配音与短视频内容创作者高效生产专业级音频内容。 -->
-                </div>
-                <!-- 二级分类导航 -->
-                <div class="subcategory-nav">
-                    <button class="subcategory-btn active" onclick="filterAiAudioSubcategory('all')">全部</button>
-                    <button class="subcategory-btn" onclick="filterAiAudioSubcategory('tts')">AI配音与文本转语音</button>
-                    <button class="subcategory-btn" onclick="filterAiAudioSubcategory('music_generation')">AI音乐生成</button>
-                    <button class="subcategory-btn" onclick="filterAiAudioSubcategory('speech_to_text')">AI语音转文字</button>
-                    <button class="subcategory-btn" onclick="filterAiAudioSubcategory('voice_conversion')">AI变声与语音克隆</button>
-                    <button class="subcategory-btn" onclick="filterAiAudioSubcategory('audio_editing')">AI音频编辑与增强</button>
-                    <button class="subcategory-btn" onclick="filterAiAudioSubcategory('other_audio_tools')">其他AI音频工具</button>
-                </div>
-                <div class="site-grid" id="ai-audio-grid">
-                    <!-- AI音频工具网站卡片将通过JavaScript动态添加 -->
-                </div>
-            </div>
-            
-            <!-- AI设计 -->
-            <div id="ai-design-section" class="category-section">
-                <div class="category-title">
-                    <h2><i class="bi bi-palette"></i> AI设计工具</h2>
-                </div>
-                <div class="seo-desc" aria-label="AI设计工具简介">
-                    <!-- SEO百科描述区域：AI设计工具覆盖品牌Logo、UI原型、插画矢量、3D建模与电商海报等场景，帮助设计师与运营者在无专业背景情况下快速输出高水准视觉方案。 -->
-                </div>
-                <!-- 二级分类导航 -->
-                <div class="subcategory-nav">
-                    <button class="subcategory-btn active" onclick="filterAiDesignSubcategory('all')">全部</button>
-                    <button class="subcategory-btn" onclick="filterAiDesignSubcategory('commerce_design')">AI电商设计</button>
-                    <button class="subcategory-btn" onclick="filterAiDesignSubcategory('ui_ux')">AI UI设计与原型</button>
-                    <button class="subcategory-btn" onclick="filterAiDesignSubcategory('illustration')">AI插画与矢量设计</button>
-                    <button class="subcategory-btn" onclick="filterAiDesignSubcategory('model_design')">AI 3D建模与模型设计</button>
-                    <button class="subcategory-btn" onclick="filterAiDesignSubcategory('assistant_tools')">AI设计辅助工具</button>
-                    <button class="subcategory-btn" onclick="filterAiDesignSubcategory('special_tools')">AI专项设计工具</button>
-                </div>
-                <div class="site-grid" id="ai-design-grid">
-                    <!-- AI设计工具网站卡片将通过JavaScript动态添加 -->
-                </div>
-            </div>
-            
-            <!-- AI编程 -->
-            <div id="ai-coding-section" class="category-section">
-                <div class="category-title">
-                    <h2><i class="bi bi-code-slash"></i> AI编程与自动化</h2>
-                </div>
-                <div class="seo-desc" aria-label="AI编程工具简介">
-                    <!-- SEO百科描述区域：AI编程工具涵盖代码生成、全栈开发、低代码平台与编程 IDE，帮助开发者、独立开发者与非技术创业者用对话指令快速构建应用，大幅降低研发门槛与成本。 -->
-                </div>
-                <!-- 二级分类导航 -->
-                <div class="subcategory-nav">
-                    <button class="subcategory-btn active" onclick="filterAiCodingSubcategory('all')">全部</button>
-                    <button class="subcategory-btn" onclick="filterAiCodingSubcategory('code_generation')">AI代码生成</button>
-                    <button class="subcategory-btn" onclick="filterAiCodingSubcategory('fullstack_dev')">AI全栈开发</button>
-                    <button class="subcategory-btn" onclick="filterAiCodingSubcategory('automation_workflow')">自动化工作流</button>
-                    <button class="subcategory-btn" onclick="filterAiCodingSubcategory('design_to_code')">AI设计稿转代码</button>
-                    <button class="subcategory-btn" onclick="filterAiCodingSubcategory('code_review')">AI代码审查与测试</button>
-                    <button class="subcategory-btn" onclick="filterAiCodingSubcategory('natural_language_dev')">AI对话式编程</button>
-                    <button class="subcategory-btn" onclick="filterAiCodingSubcategory('low_code')">AI低代码与无代码开发</button>
-                    <button class="subcategory-btn" onclick="filterAiCodingSubcategory('cloud_ide')">AI编程编辑器与IDE</button>
-                </div>
-                <div class="site-grid" id="ai-coding-grid">
-                    <!-- AI编程工具网站卡片将通过JavaScript动态添加 -->
-                </div>
-            </div>
-            
-            <!-- AI提示词 -->
-            <div id="ai-prompts-section" class="category-section">
-                <div class="category-title">
-                    <h2><i class="bi bi-lightbulb"></i> AI提示词</h2>
-                </div>
-                <!-- 二级分类导航 -->
-                <div class="subcategory-nav">
-                    <button class="subcategory-btn active" onclick="filterAiPromptsSubcategory('all')">全部</button>
-                    <button class="subcategory-btn" onclick="filterAiPromptsSubcategory('prompt_platforms')">AI提示词平台</button>
-                    <button class="subcategory-btn" onclick="filterAiPromptsSubcategory('sd_tools')">Stable Diffusion提示词工具</button>
-                    <button class="subcategory-btn" onclick="filterAiPromptsSubcategory('chatgpt_prompts')">ChatGPT提示词优化</button>
-                    <button class="subcategory-btn" onclick="filterAiPromptsSubcategory('visual_tools')">AI可视化提示词工具</button>
-                    <button class="subcategory-btn" onclick="filterAiPromptsSubcategory('chinese_resources')">中文AI提示词资源</button>
-                    <button class="subcategory-btn" onclick="filterAiPromptsSubcategory('other_tools')">AI提示词辅助工具</button>
-                </div>
-                <div class="site-grid" id="ai-prompts-grid">
-                    <!-- AI提示词工具网站卡片将通过JavaScript动态添加 -->
-                </div>
-            </div>
-            
-            <!-- AI搜索 -->
-            <div id="ai-search-section" class="category-section">
-                <div class="category-title">
-                    <h2><i class="bi bi-search"></i>AI搜索</h2>
-                </div>
-                <!-- 二级分类导航 -->
-                <div class="subcategory-nav">
-                    <button class="subcategory-btn active" onclick="filterAiSearchSubcategory('all')">全部</button>
-                    <button class="subcategory-btn" onclick="filterAiSearchSubcategory('academic_search')">AI学术搜索</button>
-                    <button class="subcategory-btn" onclick="filterAiSearchSubcategory('programming_search')">AI编程搜索</button>
-                    <button class="subcategory-btn" onclick="filterAiSearchSubcategory('finance_search')">AI金融与商业搜索</button>
-                    <button class="subcategory-btn" onclick="filterAiSearchSubcategory('life_search')">AI生活与娱乐搜索</button>
-                    <button class="subcategory-btn" onclick="filterAiSearchSubcategory('product_search')">AI产品与公司搜索</button>
-                </div>
-                <div id="ai-search-grid" class="site-grid">
-                    <!-- 网站卡片将通过JavaScript动态添加 -->
-                </div>
-            </div>
-
-            <section id="video-downloads-section" class="category-section" aria-labelledby="video-downloads-heading">
-                <div class="category-title">
-                    <h2 id="video-downloads-heading"><i class="bi bi-download" aria-hidden="true"></i> 视频下载</h2>
-                </div>
-                <div id="video-downloads-grid" class="site-grid"></div>
-            </section>
-
-            <section id="github-repos-section" class="category-section" aria-labelledby="github-repos-heading">
-                <div class="category-title">
-                    <h2 id="github-repos-heading"><i class="bi bi-github"></i> GitHub 开源精选</h2>
-                </div>
-                <div class="subcategory-nav">
-                    <button type="button" class="subcategory-btn active" aria-pressed="true" onclick="filterSubcategoryGeneric('github-repos', 'all')">全部</button>
-                    <button type="button" class="subcategory-btn" aria-pressed="false" onclick="filterSubcategoryGeneric('github-repos', 'github_skills')">热门 Skills</button>
-                    <button type="button" class="subcategory-btn" aria-pressed="false" onclick="filterSubcategoryGeneric('github-repos', 'github_skills/workflow')">通用工作流</button>
-                    <button type="button" class="subcategory-btn" aria-pressed="false" onclick="filterSubcategoryGeneric('github-repos', 'github_skills/development')">开发与测试</button>
-                    <button type="button" class="subcategory-btn" aria-pressed="false" onclick="filterSubcategoryGeneric('github-repos', 'github_skills/automation')">网页自动化</button>
-                    <button type="button" class="subcategory-btn" aria-pressed="false" onclick="filterSubcategoryGeneric('github-repos', 'github_skills/writing')">写作与营销</button>
-                    <button type="button" class="subcategory-btn" aria-pressed="false" onclick="filterSubcategoryGeneric('github-repos', 'github_skills/research')">研究与知识</button>
-                    <button type="button" class="subcategory-btn" aria-pressed="false" onclick="filterSubcategoryGeneric('github-repos', 'github_skills/design')">设计与视频</button>
-                    <button type="button" class="subcategory-btn" aria-pressed="false" onclick="filterSubcategoryGeneric('github-repos', 'github_skills/office')">办公与文档</button>
-                    <button type="button" class="subcategory-btn" aria-pressed="false" onclick="filterSubcategoryGeneric('github-repos', 'github_examples')">案例库</button>
-                </div>
-                <p class="small text-muted mb-3">热门条目参考 <a href="https://www.skills.sh/" target="_blank" rel="noopener noreferrer">Skills.sh</a> 累计安装量（2026-11-21）。</p>
-                <div id="github-repos-grid" class="site-grid"></div>
-            </section>
-
-            <!-- Craft 开源创作软件 -->
-            <div id="craft-apps-section" class="category-section">
-                <div class="category-title">
-                    <h2><i class="bi bi-puzzle"></i> Craft 开源创作软件</h2>
-                </div>
-                <div class="craft-intro">
-                    20 款免费开源创作工具 · 8 个用途分类 · 73 个官方下载入口，覆盖 macOS / Windows / Linux / FreeBSD。内容整理自
-                    <a href="https://www.scys.ai/insights/craft-apps-chinese-directory/" target="_blank" rel="noopener noreferrer">Craft 软件中文导航 ↗</a>，
-                    软件保留英文原名，下载直链指向各项目 GitHub Releases，文档目前仍为英文原站。
-                </div>
-                <!-- 二级分类导航 -->
-                <div class="subcategory-nav">
-                    <button class="subcategory-btn active" onclick="filterCraftAppsSubcategory('all')">全部</button>
-                    <button class="subcategory-btn" onclick="filterCraftAppsSubcategory('craft_ai')">AI 与生成式媒体</button>
-                    <button class="subcategory-btn" onclick="filterCraftAppsSubcategory('craft_design')">图形与设计</button>
-                    <button class="subcategory-btn" onclick="filterCraftAppsSubcategory('craft_video')">视频与特效</button>
-                    <button class="subcategory-btn" onclick="filterCraftAppsSubcategory('craft_audio')">音频</button>
-                    <button class="subcategory-btn" onclick="filterCraftAppsSubcategory('craft_cad')">CAD 与制图</button>
-                    <button class="subcategory-btn" onclick="filterCraftAppsSubcategory('craft_office')">办公</button>
-                    <button class="subcategory-btn" onclick="filterCraftAppsSubcategory('craft_dev')">开发者工具</button>
-                    <button class="subcategory-btn" onclick="filterCraftAppsSubcategory('craft_third')">第三方社区</button>
-                </div>
-                <div class="site-grid" id="craft-apps-grid">
-                    <!-- Craft 软件卡片将通过JavaScript动态添加 -->
-                </div>
-            </div>
-        </div>
-
-        <!-- 底部分类导航 -->
-        <div class="footer-categories">
-            <div class="footer-categories-header">
-                <span class="footer-categories-kicker">快速导航</span>
-                <h3>继续探索更多工具分类</h3>
-                <p>从电商平台到 AI 工具与技术实战，按场景快速跳转到你要找的资源。</p>
-            </div>
-            <div class="categories-container" role="navigation" aria-label="快速导航分类" data-footer-layout="grouped">
-                <!-- 分类项由JS动态生成 -->
-            </div>
-        </div>
-
+        <noscript>请启用 JavaScript 浏览工具分类。</noscript>
+        <div id="content"></div>
         <footer class="site-footer-info" aria-label="网站底部信息">
-            <div class="site-footer-panels">
-                <section class="site-footer-panel footer-about-panel" aria-labelledby="footer-about-title">
-                    <span class="site-footer-eyebrow">关于</span>
-                    <h3 id="footer-about-title">做给电商人的 AI 导航站</h3>
-                    <p>作为电商人，我看过很多 AI 导航网站，但真正围绕卖家工作流整理内容的平台并不多。AI365 导航想做的不是再堆一份“工具清单”，而是把跨境卖家、独立站运营者、内容团队和技术实战需要的入口放到同一张地图里。</p>
-                    <p>这里会持续整理电商平台、AI 工具、资源导引、技术实战和专题资料，让你少花时间在重复搜索上，把更多精力放在选品、运营、内容和增长本身。</p>
-                </section>
+          <div class="site-footer-panels">
+            <section class="site-footer-panel footer-about-panel" aria-labelledby="footer-about-title">
+              <span class="site-footer-eyebrow">关于</span>
+              <h3 id="footer-about-title">做给电商人的 AI 导航站</h3>
+              <p>
+                作为电商人，我看过很多 AI 导航网站，但真正围绕卖家工作流整理内容的平台并不多。AI365
+                导航想做的不是再堆一份“工具清单”，而是把跨境卖家、独立站运营者、内容团队和技术实战需要的入口放到同一张地图里。
+              </p>
+              <p>
+                这里会持续整理电商平台、AI
+                工具、资源导引、技术实战和专题资料，让你少花时间在重复搜索上，把更多精力放在选品、运营、内容和增长本身。
+              </p>
+              <div class="links">
+                <a
+                  href="https://virtualbrains.feishu.cn/wiki/SHUPwNzcbi3SkGkV3Vgcptb0nVb?from=from_copylink"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                  >小众网址 ↗</a
+                ><a href="#tech_blog">技术实战</a><a href="#craft_apps">开源创作软件</a>
+              </div>
+            </section>
 
-                <section class="site-footer-panel footer-wechat-panel" aria-labelledby="footer-wechat-title">
-                
-                    <h3 id="footer-wechat-title">公众号二维码</h3>
-                    <div class="footer-wechat-card">
-                        <img src="assets/images/WechatIMG410.jpg" alt="AI365导航公众号二维码" class="footer-wechat-qr">
-                    </div>
-                </section>
-            </div>
+            <section class="site-footer-panel footer-wechat-panel" aria-labelledby="footer-wechat-title">
+              <h3 id="footer-wechat-title">公众号二维码</h3>
+              <div class="footer-wechat-card">
+                <img
+                  loading="lazy"
+                  src="assets/images/WechatIMG410.jpg"
+                  alt="AI365导航公众号二维码"
+                  class="footer-wechat-qr"
+                />
+              </div>
+            </section>
+          </div>
 
-            <div class="site-footer-privacy" aria-labelledby="footer-privacy-title">
-                <h4 id="footer-privacy-title">隐私声明</h4>
-                <p>本网站主要用于整理公开可访问的网址导航与资料入口，不主动收集敏感个人信息。站内搜索和页面交互主要在本地浏览器中完成；跳转到第三方网站后，其数据、Cookie 与隐私规则由对应平台自行负责。</p>
-            </div>
+          <div class="site-footer-privacy" aria-labelledby="footer-privacy-title">
+            <h4 id="footer-privacy-title">隐私声明</h4>
+            <p>
+              站内搜索在浏览器中完成。收藏、最近使用、语言和显示偏好保存在当前设备。使用外部搜索或访问第三方网站时，适用对应服务的隐私规则。
+            </p>
+          </div>
         </footer>
-    </div>
-
-    <!-- JavaScript依赖 -->
-    <script src="js/sites-data.js?v=core-links-20261213"></script>
-    <script src="js/language.js?v=directory-20261205"></script>
-    <script src="js/scripts.js?v=directory-20261205"></script>
-
-    <!-- 初始化语言 -->
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            // 初始化语言设置
-            initLanguage();
-            
-            // 加载所有网站数据
-            loadSites();
-            
-            // 隐藏不需要的分类按钮和内容
-            setTimeout(function() {
-                // 隐藏"速读与摘要工具"、"互动式写作"和"办公与综合写作"按钮
-                const buttonsToHide = [
-                    'filterAiWritingSubcategory(\'office_writing\')',
-                    'filterAiWritingSubcategory(\'summary_tools\')',
-                    'filterAiWritingSubcategory(\'interactive_writing\')'
-                ];
-                
-                // 寻找并移除这些按钮
-                buttonsToHide.forEach(btnSelector => {
-                    const btn = document.querySelector(`.subcategory-btn[onclick*="${btnSelector}"]`);
-                    if (btn) {
-                        btn.style.display = 'none';
-                    }
-                });
-                
-                // 隐藏这三个分类的卡片
-                const cardsToHide = document.querySelectorAll('.site-card[data-subcategory="office_writing"], .site-card[data-subcategory="summary_tools"], .site-card[data-subcategory="interactive_writing"]');
-                cardsToHide.forEach(card => {
-                    card.style.display = 'none';
-                });
-                
-                // 初始化分类链接点击事件
-                initCategoryLinks();
-            }, 500);
-        });
-    </script>
-
-    <!-- SVG定义 - 用于按钮发光效果 -->
-    <svg xmlns="http://www.w3.org/2000/svg" version="1.1" style="display: none;">
-        <defs>
-            <filter id="glow">
-                <feGaussianBlur in="SourceGraphic" stdDeviation="2" result="blur" />
-                <feFlood flood-color="rgba(255,255,255,0.2)" result="glow-color" />
-                <feComposite in="glow-color" in2="blur" operator="in" result="glow-blur" />
-                <feComposite in="SourceGraphic" in2="glow-blur" operator="over" />
-            </filter>
-        </defs>
-    </svg>
-
-    <script>
-        // 语言切换功能
-        function switchLanguage(lang) {
-            localStorage.setItem('preferredLanguage', lang);
-            sessionStorage.setItem('ipLanguageResolved', '1');
-            const currentPageLanguage = typeof detectPageLanguage === 'function'
-                ? detectPageLanguage()
-                : ((document.documentElement.lang || '').toLowerCase().startsWith('en') ? 'en' : 'zh');
-            if (lang === currentPageLanguage) {
-                return;
-            }
-            if (lang === 'en') {
-                window.location.href = "en.html";
-            } else {
-                window.location.href = "index.html";
-            }
-        }
-        
-        // 同步导航栏的语言切换按钮状态
-        function syncLanguageButtons(lang) {
-            // 设置顶部导航栏语言按钮状态
-            document.getElementById('chinese-nav-toggle').classList.remove('active');
-            document.getElementById('english-nav-toggle').classList.remove('active');
-            
-            // 设置原有语言按钮状态（虽然已隐藏，但保持状态同步避免潜在问题）
-            document.getElementById('chinese-toggle').classList.remove('active');
-            document.getElementById('english-toggle').classList.remove('active');
-            
-            if (lang === 'en') {
-                document.getElementById('english-nav-toggle').classList.add('active');
-                document.getElementById('english-toggle').classList.add('active');
-            } else {
-                document.getElementById('chinese-nav-toggle').classList.add('active');
-                document.getElementById('chinese-toggle').classList.add('active');
-            }
-        }
-        
-        // 页面加载时同步语言按钮状态
-        document.addEventListener('DOMContentLoaded', function() {
-            const currentPageLanguage = typeof detectPageLanguage === 'function'
-                ? detectPageLanguage()
-                : ((document.documentElement.lang || '').toLowerCase().startsWith('en') ? 'en' : 'zh');
-            syncLanguageButtons(currentPageLanguage);
-        });
-    </script>
-</body>
+      </div>
+    </main>
+    <div id="toast" role="status" hidden></div>
+  </body>
 </html>
