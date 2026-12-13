@@ -208,9 +208,9 @@ const sitesData = {
             subcategory: "github_skills/research"
         },
         {
-            title: "Punk-Skill",
-            description: "Create covers for Rednote, WeChat, and X, plus avatars. The repo is now Punk-Posters. Commercial use requires a license.",
-            tags: ["GitHub", "Agent Skills", "Covers & Avatars"],
+            title: "Punk-Posters",
+            description: "Design social covers and avatars. Check licensing before commercial use.",
+            tags: ["Punk-Skill","GitHub","Covers","Avatars"],
             url: "https://github.com/adrianpunk/Punk-Posters",
             subcategory: "github_skills/design",
             isRecommended: true
@@ -237,10 +237,10 @@ const sitesData = {
             subcategory: "github_skills/design"
         },
         {
-            title: "html-anything",
-            description: "Turn Markdown or notes into publishable HTML articles, cards, and posters. The original app is kept on the legacy branch.",
-            tags: ["GitHub", "Agent Skills", "HTML Publishing"],
-            url: "https://github.com/nexu-io/openmotion/tree/legacy",
+            title: "OpenMotion",
+            description: "Create motion graphics and product demos with agents.",
+            tags: ["GitHub","Video","Demos","Motion"],
+            url: "https://github.com/nexu-io/openmotion",
             subcategory: "github_skills/design"
         },
         {
@@ -1151,7 +1151,7 @@ const sitesData = {
         },
         {
             title: "Payoneer",
-            description: "Provides virtual bank accounts (USD/GBP/EUR etc.), suitable for platform commissions and freelancer payments, with ~1.2% withdrawal fees",
+            description: "Receive marketplace payments and manage withdrawals.",
             tags: ["Virtual Accounts", "Cross-Border Payments", "Platform Commissions"],
             url: "https://www.payoneer.com/",
             subcategory: "payment",
@@ -1167,7 +1167,7 @@ const sitesData = {
         },
         {
             title: "Airwallex",
-            description: "Multi-currency accounts supporting global collections and batch payments, transparent fees (0.3%-1%), ideal for B2B/high-frequency trading",
+            description: "Manage currency accounts, collections and batch payouts.",
             tags: ["Multi-Currency Accounts", "Batch Payments", "B2B Payments"],
             url: "https://www.airwallex.com/",
             subcategory: "payment",
@@ -1175,7 +1175,7 @@ const sitesData = {
         },
         {
             title: "PingPong",
-            description: "Focuses on Chinese sellers, supports Amazon/Shopify with ~1% fees, offers VISA cards and supplier payments",
+            description: "Collect marketplace payouts and pay suppliers.",
             tags: ["Cross-Border Payments", "Chinese Sellers", "VISA Cards"],
             url: "https://www.pingpongx.com/",
             subcategory: "payment",
@@ -1183,7 +1183,7 @@ const sitesData = {
         },
         {
             title: "LianLian Pay",
-            description: "Wide platform integration (Wish/Shopee etc.), supports direct CNY withdrawals with ~0.7% fees",
+            description: "Manage marketplace payouts and CNY withdrawals.",
             tags: ["Cross-Border Payments", "Direct Withdrawals", "Platform Settlements"],
             url: "https://www.lianlianpay.com/",
             subcategory: "payment",
@@ -1702,7 +1702,7 @@ const sitesData = {
         },
         {
             title: "Shopify Payments",
-            description: "Built-in Shopify payment (powered by Stripe), fees vary by plan (2.4%-2.9%)",
+            description: "Check payment options and payout details for Shopify stores.",
             tags: ["Shopify Built-in", "E-Commerce Payments", "Credit Card Processing"],
             url: "https://www.shopify.com/payments",
             subcategory: "payment",
@@ -2014,21 +2014,13 @@ const sitesData = {
             needsMagic: true
         },
         {
-            title: "Afilias",
-            description: "Global registry operator managing multiple TLDs including .INFO and .MOBI",
-            tags: ["Multiple TLDs", "Registry Operator", "Global Services"],
-            url: "https://afilias.info/",
+            title: "Identity Digital",
+            description: "Explore domain extensions and registry services.",
+            tags: ["Domains","Afilias","Donuts"],
+            url: "https://identity.digital/",
             subcategory: "domain",
             needsMagic: true
         },
-        {
-            title: "Donuts Inc",
-            description: "Large domain registry operator managing hundreds of new generic top-level domains",
-            tags: ["New gTLDs", "Registry Operator", "Domain Portfolio"],
-            url: "https://donuts.domains/",
-            subcategory: "domain",
-            needsMagic: true
-        }
     ],
     ai_writing: [
         {
@@ -2151,15 +2143,6 @@ const sitesData = {
             needsMagic: false
         },
         {
-            title: "Lex.page",
-            description: "Purpose-built for writers and bloggers, with a minimal editor that can continue drafts like a copilot when you get stuck.",
-            tags: ["Writers", "Blogging", "Minimal Editor"],
-            url: "https://lex.page/",
-            subcategory: "vertical_specialized",
-            needsMagic: true,
-            isRecommended: true
-        },
-        {
             title: "AI New Media Articles (Quark)",
             description: "A new media article creation tool launched by Quark Search, supporting one-click generation of complete articles.",
             tags: ["new media", "one-click generation", "content creation"],
@@ -2227,10 +2210,10 @@ const sitesData = {
             needsMagic: false
         },
         {
-            title: "Tongyi Qianwen",
-            description: "Alibaba's latest assistant for chat, writing, reasoning and workflow-style task execution",
-            tags: ["Alibaba AI", "multi-turn chat", "workflow execution"],
-            url: "https://www.qianwen.com/",
+            title: "Qwen Chat",
+            description: "Access the international Qwen chat interface.",
+            tags: ["Qwen","Chat","International"],
+            url: "https://chat.qwen.ai/",
             subcategory: "professional_ai",
             needsMagic: false
         },
@@ -2291,9 +2274,9 @@ const sitesData = {
             needsMagic: false
         },
         {
-            title: "NotebookLM",
-            description: "Google AI notebook assistant focused on source-grounded document Q&A",
-            tags: ["document Q&A", "research", "source grounding"],
+            title: "Gemini Notebook",
+            description: "Summarize and explore answers grounded in your sources.",
+            tags: ["NotebookLM","Google","Research"],
             url: "https://notebook.google.com/",
             subcategory: "professional_ai",
             needsMagic: true
@@ -2339,18 +2322,18 @@ const sitesData = {
             needsMagic: true
         },
         {
-            title: "天工AI",
-            description: "昆仑万维推出的中文大语言模型，具有较强的指令理解能力",
-            tags: ["中文AI", "指令理解", "国产模型"],
+            title: "SkyClaw",
+            description: "Work with projects, knowledge bases and scheduled tasks.",
+            tags: ["Tiangong","Design","Video"],
             url: "https://www.tiangong.cn/",
             subcategory: "general_assistant",
             needsMagic: false
         },
         {
-            title: "通义星尘",
-            description: "阿里推出的虚拟数字人助手，提供情感化的对话体验",
-            tags: ["数字人", "情感对话", "虚拟形象"],
-            url: "https://tongyi.aliyun.com/xingchen",
+            title: "Qwen Character",
+            description: "Explore character chat models and integration options.",
+            tags: ["Qwen","Character","Chat"],
+            url: "https://tongyi.aliyun.com/character/",
             subcategory: "role_play",
             needsMagic: false
         },
@@ -2376,22 +2359,6 @@ const sitesData = {
             tags: ["open - source model", "custom deployment", "community support"],
             url: "https://stability.ai/",
             subcategory: "multimodal_ai",
-            needsMagic: true
-        },
-        {
-            title: "天工图像",
-            description: "昆仑万维推出的多模态AI，支持图像识别和生成功能",
-            tags: ["图像处理", "多模态", "中文优化"],
-            url: "https://tiangong.kunlun.com/image",
-            subcategory: "multimodal_ai",
-            needsMagic: false
-        },
-        {
-            title: "Tabnine",
-            description: "AI-based intelligent code completion tool enhancing programming efficiency",
-            tags: ["code completion", "intelligent suggestions", "programming efficiency"],
-            url: "https://www.tabnine.com/",
-            subcategory: "professional_ai",
             needsMagic: true
         },
         {
@@ -2526,9 +2493,9 @@ const sitesData = {
             needsMagic: true
         },
         {
-            title: "Remove.bg (Canva)",
-            description: "Remove.bg now lives on Canva. This link opens Canva’s background remover.",
-            tags: ["background removal", "transparent background", "one - click operation"],
+            title: "Canva Background Remover",
+            description: "Remove backgrounds from product photos in Canva.",
+            tags: ["Cutouts","Backgrounds","Products"],
             url: "https://www.canva.com/features/background-remover/",
             subcategory: "background",
             needsMagic: true
@@ -2542,10 +2509,10 @@ const sitesData = {
             needsMagic: true
         },
         {
-            title: "Topaz Photo AI",
-            description: "An AI - driven logo design tool that helps create professional brand identities",
-            tags: ["brand suite", "logo design", "color scheme"],
-            url: "https://www.topazlabs.com/topaz-photo-ai",
+            title: "Topaz Photo",
+            description: "Denoise, sharpen and restore product photos.",
+            tags: ["Topaz","Editing","Denoising"],
+            url: "https://www.topazlabs.com/topaz-photo",
             subcategory: "photo_enhancement",
             needsMagic: true
         },
@@ -2591,8 +2558,8 @@ const sitesData = {
         },
         {
             title: "Bing Image Creator",
-            description: "Microsoft's free AI image generation tool, based on the DALL-E model",
-            tags: ["Microsoft", "free tool", "easy operation"],
+            description: "Create images from text prompts.",
+            tags: ["Microsoft","Images"],
             url: "https://www.bing.com/images/create/ai-image-generator",
             subcategory: "general_image",
             needsMagic: true
@@ -2765,14 +2732,6 @@ const sitesData = {
             subcategory: "professional_scene",
             needsMagic: true
         },
-        {
-            title: "NVIDIA Canvas",
-            description: "An AI - driven logo design tool that helps create professional brand identities",
-            tags: ["brand suite", "logo design", "color scheme"],
-            url: "https://www.nvidia.com/en-us/studio/canvas/",
-            subcategory: "professional_scene",
-            needsMagic: true
-        }
     ],
     ecommerce_zone: [
         {
@@ -2859,10 +2818,10 @@ const sitesData = {
             needsMagic: true
         },
         {
-            title: "Mokker AI",
-            description: "Generates scene backgrounds for a product photo.",
-            tags: ["Scene", "Product photo", "Background"],
-            url: "https://mokker.ai/",
+            title: "soona AI Studio",
+            description: "Find the AI product photography studio and Mokker migration details.",
+            tags: ["Mokker","Photos","Backgrounds"],
+            url: "https://soona.co/mokker",
             subcategory: "product_photo",
             needsMagic: true
         },
@@ -2944,9 +2903,9 @@ const sitesData = {
             needsMagic: false
         },
         {
-            title: "Runway Gen-4.5",
-            description: "Generate short videos from text or reference images and describe camera work and motion in natural language.",
-            tags: ["text-to-video generation", "creative synthesis", "AI special effects"],
+            title: "Runway Studio",
+            description: "Sign in to generate and edit video shots from prompts or images.",
+            tags: ["Runway","Video"],
             url: "https://app.runwayml.com/",
             subcategory: "text_to_video",
             needsMagic: true
@@ -3016,9 +2975,9 @@ const sitesData = {
             needsMagic: true
         },
         {
-            title: "Runway ML",
-            description: "AI video editing platform offering advanced features like green screen keying and object removal",
-            tags: ["green screen", "object removal", "advanced editing"],
+            title: "Runway",
+            description: "Explore Runway models, creative tools and team plans.",
+            tags: ["Video","Overview"],
             url: "https://runway.com/",
             subcategory: "video_editing",
             needsMagic: true
@@ -3096,10 +3055,10 @@ const sitesData = {
             needsMagic: true
         },
         {
-            title: "Topaz Video AI",
-            description: "Professional video enhancement tool supporting super-resolution, noise reduction and slow motion optimization",
-            tags: ["super resolution", "professional enhancement", "video optimization"],
-            url: "https://www.topazlabs.com/topaz-video-ai",
+            title: "Topaz Video",
+            description: "Denoise and upscale footage for product demos.",
+            tags: ["Topaz","Upscaling","Video"],
+            url: "https://www.topazlabs.com/topaz-video",
             subcategory: "video_editing",
             needsMagic: true
         },
@@ -3132,14 +3091,6 @@ const sitesData = {
             description: "Convert static photos into talking digital humans, suitable for personalized messages and marketing",
             tags: ["photo animation", "digital human", "personalized video"],
             url: "https://www.d-id.com/",
-            subcategory: "digital_human",
-            needsMagic: true
-        },
-        {
-            title: "DeepBrain AI Studios",
-            description: "Create ultra-realistic AI virtual humans for news broadcasting, education and marketing",
-            tags: ["ultra-realistic", "multi-scenario", "enterprise applications"],
-            url: "https://www.aistudios.com/",
             subcategory: "digital_human",
             needsMagic: true
         },
@@ -3256,8 +3207,8 @@ const sitesData = {
             needsMagic: true
         },
         {
-            title: "Synclabs",
-            description: "Professional AI speech-driven video synthesis platform offering high-quality lip synchronization",
+            title: "Sync",
+            description: "Match lip movements to a translated voice track.",
             tags: ["professional platform", "high quality", "commercial use"],
             url: "https://sync.so/",
             subcategory: "speech_driven",
@@ -3427,7 +3378,7 @@ const sitesData = {
         },
         {
             title: "TTSMaker",
-            description: "Professional AI dubbing tool meeting various commercial dubbing needs",
+            description: "Turn product descriptions and scripts into narration.",
             tags: ["Commercial Dubbing", "Professional Service", "Multi-scenario"],
             url: "https://ttsmaker.cn/",
             subcategory: "tts",
@@ -3506,14 +3457,6 @@ const sitesData = {
             needsMagic: true
         },
         {
-            title: "Ximalaya Yinjian",
-            description: "Himalaya's one-stop AI audio creation platform, a professional audio processing tool",
-            tags: ["Himalaya", "audio creation", "AI editing"],
-            url: "https://www.ximalaya.com/yinjian",
-            subcategory: "audio_editing",
-            needsMagic: false
-        },
-        {
             title: "Audacity",
             description: "A noise cancellation and sound balancing tool to improve audio quality",
             tags: ["noise cancellation", "sound balancing", "audio processing"],
@@ -3523,7 +3466,7 @@ const sitesData = {
         },
         {
             title: "Wondercraft",
-            description: "Generates diverse audio content such as podcasts and audiobooks",
+            description: "Turn scripts into narrated video and audio.",
             tags: ["podcast generation", "audiobooks", "content creation"],
             url: "https://www.wondercraft.ai/",
             subcategory: "other_audio_tools",
@@ -3537,14 +3480,6 @@ const sitesData = {
             subcategory: "other_audio_tools",
             needsMagic: false
         },
-        {
-            title: "Meta Audiobox",
-            description: "Meta’s research demo for generating speech and sound effects, with audio examples and a demo.",
-            tags: ["Meta", "Speech Generation", "Sound Effects"],
-            url: "https://audiobox.metademolab.com/",
-            subcategory: "other_audio_tools",
-            needsMagic: true
-        }
     ],
     ai_design: [
         {
@@ -4046,14 +3981,6 @@ const sitesData = {
             needsMagic: true
         },
         {
-            title: "Tabnine",
-            description: "AI-based intelligent code completion tool enhancing programming efficiency",
-            tags: ["code completion", "intelligent suggestions", "programming efficiency"],
-            url: "https://www.tabnine.com/",
-            subcategory: "code_generation",
-            needsMagic: true
-        },
-        {
             title: "Amazon Q Developer",
             description: "Amazon's AI coding assistant for code completion, developer Q&A and workflow help across AWS environments",
             tags: ["Amazon", "code generation", "developer AI"],
@@ -4110,10 +4037,10 @@ const sitesData = {
             needsMagic: true
         },
         {
-            title: "Codiga",
-            description: "Real-time code analysis tool providing instant code quality feedback",
-            tags: ["real-time analysis", "code quality", "instant feedback"],
-            url: "https://www.codiga.io/",
+            title: "Datadog Static Analysis",
+            description: "Read the setup guide for Datadog static code analysis.",
+            tags: ["Codiga","CodeQuality","Docs"],
+            url: "https://docs.datadoghq.com/security/code_security/static_analysis/",
             subcategory: "code_review",
             needsMagic: true
         },
@@ -4216,30 +4143,6 @@ const sitesData = {
             needsMagic: true
         },
         {
-            title: "PromptPerfect",
-            description: "Professional prompt optimization tool supporting multiple models (e.g., GPT, Stable Diffusion) with automatic prompt structure optimization.",
-            tags: ["prompt optimization", "multi-model support", "automatic optimization"],
-            url: "https://promptperfect.jina.ai",
-            subcategory: "prompt_platforms",
-            needsMagic: true
-        },
-        {
-            title: "PublicPrompts",
-            description: "Open-source prompt library suitable for artistic creation and design inspiration.",
-            tags: ["open-source prompts", "artistic creation", "design inspiration"],
-            url: "https://publicprompts.art",
-            subcategory: "sd_tools",
-            needsMagic: true
-        },
-        {
-            title: "Generrated",
-            description: "DALL·E 2 prompt design guide with case analyses.",
-            tags: ["DALL·E 2", "prompt design", "case analysis"],
-            url: "https://generrated.com/",
-            subcategory: "visual_tools",
-            needsMagic: true
-        },
-        {
             title: "Snack Prompt",
             description: "Minimalist prompt generator suitable for quick experiments.",
             tags: ["minimalist generator", "quick experiments", "prompts"],
@@ -4326,10 +4229,10 @@ const sitesData = {
             subcategory: "resource_social_data"
         },
         {
-            title: "Hugging Face Open LLM Leaderboard",
-            description: "One of the central public ranking hubs for open LLMs, useful for tracking evaluation results and submission activity for Qwen, DeepSeek, GLM, and more.",
-            tags: ["Open LLM Rankings", "Eval Submissions", "Model Comparison"],
-            url: "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard",
+            title: "Artificial Analysis",
+            description: "Compare AI model quality, speed and pricing.",
+            tags: ["Models","Evaluations","Benchmarks"],
+            url: "https://artificialanalysis.ai/",
             subcategory: "resource_model_community",
             isRecommended: true
         },
@@ -4447,7 +4350,7 @@ const sitesData = {
         },
         {
             title: "State of AI Report",
-            description: "High-signal annual AI analysis hub with the latest 2025 report and ongoing 2026 survey cycle, useful for macro industry understanding.",
+            description: "Explore annual reports on AI research, industry and policy.",
             tags: ["Annual Report", "Industry Insights", "Macro Trends"],
             url: "https://www.stateof.ai/",
             subcategory: "resource_learning_news",
@@ -4738,10 +4641,10 @@ const sitesData = {
             isRecommended: true
         },
         {
-            title: "AutoGen",
-            description: "Microsoft AutoGen framework docs for Python multi-agent conversations, event-driven systems and code execution.",
-            tags: ["AutoGen", "Multi-Agent", "Python"],
-            url: "https://microsoft.github.io/autogen/stable/",
+            title: "Microsoft Agent Framework",
+            description: "Build agents and explore migration from AutoGen.",
+            tags: ["AutoGen","Agents","Microsoft"],
+            url: "https://learn.microsoft.com/en-us/agent-framework/overview/",
             subcategory: "tech_official_docs",
             isRecommended: true
         },
@@ -5111,35 +5014,35 @@ const sitesData = {
         {
             title: "PhotoCraft",
             titleEn: "PhotoCraft",
-            description: "Image Editor | A familiar open-source image editor you already know how to use, ready to go from the first launch. v0.23.1 - Free & open source",
-            descriptionEn: "Image Editor | A familiar open-source image editor you already know how to use, ready to go from the first launch. v0.23.1 - Free & open source",
+            description: "Image Editor | A familiar open-source image editor you already know how to use, ready to go from the first launch. v0.24.6 - Free & open source",
+            descriptionEn: "Image Editor | A familiar open-source image editor you already know how to use, ready to go from the first launch. v0.24.6 - Free & open source",
             tags: ["Free & Open Source", "Graphics", "Cross-platform"],
             tagsEn: ["Free & Open Source", "Graphics", "Cross-platform"],
             url: "https://github.com/storytold/photocraft/releases/latest",
             subcategory: "craft_design",
             visitLabel: "View Releases",
             visitLabelEn: "View Releases",
-            version: "v0.23.1",
+            version: "v0.24.6",
             downloads: [
                 {
                     label: "macOS",
                     labelEn: "macOS",
-                    url: "https://github.com/storytold/photocraft/releases/download/v0.23.1/photocraft-0.23.1-macos-universal.dmg"
+                    url: "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-macos-universal.dmg"
                 },
                 {
                     label: "Windows",
                     labelEn: "Windows",
-                    url: "https://github.com/storytold/photocraft/releases/download/v0.23.1/photocraft-0.23.1-windows-x64.msi"
+                    url: "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-windows-x64.msi"
                 },
                 {
                     label: "Linux",
                     labelEn: "Linux",
-                    url: "https://github.com/storytold/photocraft/releases/download/v0.23.1/photocraft-0.23.1-linux-x86_64.flatpak"
+                    url: "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-x86_64.flatpak"
                 },
                 {
                     label: "FreeBSD",
                     labelEn: "FreeBSD",
-                    url: "https://github.com/storytold/photocraft/releases/download/v0.23.1/photocraft-0.23.1-freebsd-x86_64.tar.gz"
+                    url: "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-freebsd-x86_64.tar.gz"
                 }
             ],
             docs: "https://craft.wiki/apps/photocraft/overview/",
@@ -5149,35 +5052,35 @@ const sitesData = {
         {
             title: "VectorCraft",
             titleEn: "VectorCraft",
-            description: "Vector Graphics Editor | A fast vector illustration app built entirely in Rust, with pen tools, boolean operations and live effects. v0.24.1 - Free & open source",
-            descriptionEn: "Vector Graphics Editor | A fast vector illustration app built entirely in Rust, with pen tools, boolean operations and live effects. v0.24.1 - Free & open source",
+            description: "Vector Graphics Editor | A fast vector illustration app built entirely in Rust, with pen tools, boolean operations and live effects. v0.25.3 - Free & open source",
+            descriptionEn: "Vector Graphics Editor | A fast vector illustration app built entirely in Rust, with pen tools, boolean operations and live effects. v0.25.3 - Free & open source",
             tags: ["Free & Open Source", "Graphics", "Cross-platform"],
             tagsEn: ["Free & Open Source", "Graphics", "Cross-platform"],
             url: "https://github.com/storytold/vectorcraft/releases/latest",
             subcategory: "craft_design",
             visitLabel: "View Releases",
             visitLabelEn: "View Releases",
-            version: "v0.24.1",
+            version: "v0.25.3",
             downloads: [
                 {
                     label: "macOS",
                     labelEn: "macOS",
-                    url: "https://github.com/storytold/vectorcraft/releases/download/v0.24.1/vectorcraft-0.24.1-macos-universal.dmg"
+                    url: "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-0.25.3-macos-universal.dmg"
                 },
                 {
                     label: "Windows",
                     labelEn: "Windows",
-                    url: "https://github.com/storytold/vectorcraft/releases/download/v0.24.1/vectorcraft-0.24.1-windows-x64.msi"
+                    url: "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-0.25.3-windows-x64.msi"
                 },
                 {
                     label: "Linux",
                     labelEn: "Linux",
-                    url: "https://github.com/storytold/vectorcraft/releases/download/v0.24.1/vectorcraft-0.24.1-linux-x86_64.flatpak"
+                    url: "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-0.25.3-linux-x86_64.flatpak"
                 },
                 {
                     label: "FreeBSD",
                     labelEn: "FreeBSD",
-                    url: "https://github.com/storytold/vectorcraft/releases/download/v0.24.1/vectorcraft-0.24.1-freebsd-x86_64.tar.gz"
+                    url: "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-0.25.3-freebsd-x86_64.tar.gz"
                 }
             ],
             docs: "https://craft.wiki/apps/vectorcraft/overview/",
@@ -5187,35 +5090,35 @@ const sitesData = {
         {
             title: "LightCraft",
             titleEn: "LightCraft",
-            description: "Photo Manager & RAW Editor | An open-source photo library and RAW developer that runs on your own computer. v0.21.1 - Free & open source",
-            descriptionEn: "Photo Manager & RAW Editor | An open-source photo library and RAW developer that runs on your own computer. v0.21.1 - Free & open source",
+            description: "Photo Manager & RAW Editor | An open-source photo library and RAW developer that runs on your own computer. v0.22.0 - Free & open source",
+            descriptionEn: "Photo Manager & RAW Editor | An open-source photo library and RAW developer that runs on your own computer. v0.22.0 - Free & open source",
             tags: ["Free & Open Source", "Graphics", "Cross-platform"],
             tagsEn: ["Free & Open Source", "Graphics", "Cross-platform"],
             url: "https://github.com/storytold/lightcraft/releases/latest",
             subcategory: "craft_design",
             visitLabel: "View Releases",
             visitLabelEn: "View Releases",
-            version: "v0.21.1",
+            version: "v0.22.0",
             downloads: [
                 {
                     label: "macOS",
                     labelEn: "macOS",
-                    url: "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-macos-universal.dmg"
+                    url: "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-macos-universal.dmg"
                 },
                 {
                     label: "Windows",
                     labelEn: "Windows",
-                    url: "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-windows-x64.msi"
+                    url: "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-windows-x64.msi"
                 },
                 {
                     label: "Linux",
                     labelEn: "Linux",
-                    url: "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-x86_64.flatpak"
+                    url: "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.flatpak"
                 },
                 {
                     label: "FreeBSD",
                     labelEn: "FreeBSD",
-                    url: "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-freebsd-x86_64.tar.gz"
+                    url: "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-freebsd-x86_64.tar.gz"
                 }
             ],
             docs: "https://craft.wiki/apps/lightcraft/overview/",
@@ -5225,35 +5128,35 @@ const sitesData = {
         {
             title: "DesignCraft",
             titleEn: "DesignCraft",
-            description: "Page Layout & Publishing | Open-source page layout and publishing software, rebuilt in Rust. v0.20.1 - Free & open source",
-            descriptionEn: "Page Layout & Publishing | Open-source page layout and publishing software, rebuilt in Rust. v0.20.1 - Free & open source",
+            description: "Page Layout & Publishing | Open-source page layout and publishing software, rebuilt in Rust. v0.22.0 - Free & open source",
+            descriptionEn: "Page Layout & Publishing | Open-source page layout and publishing software, rebuilt in Rust. v0.22.0 - Free & open source",
             tags: ["Free & Open Source", "Graphics", "Cross-platform"],
             tagsEn: ["Free & Open Source", "Graphics", "Cross-platform"],
             url: "https://github.com/storytold/designcraft/releases/latest",
             subcategory: "craft_design",
             visitLabel: "View Releases",
             visitLabelEn: "View Releases",
-            version: "v0.20.1",
+            version: "v0.22.0",
             downloads: [
                 {
                     label: "macOS",
                     labelEn: "macOS",
-                    url: "https://github.com/storytold/designcraft/releases/download/v0.20.1/designcraft-0.20.1-macos-universal.dmg"
+                    url: "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-macos-universal.dmg"
                 },
                 {
                     label: "Windows",
                     labelEn: "Windows",
-                    url: "https://github.com/storytold/designcraft/releases/download/v0.20.1/designcraft-0.20.1-windows-x64.msi"
+                    url: "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-windows-x64.msi"
                 },
                 {
                     label: "Linux",
                     labelEn: "Linux",
-                    url: "https://github.com/storytold/designcraft/releases/download/v0.20.1/designcraft-0.20.1-linux-x86_64.flatpak"
+                    url: "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.flatpak"
                 },
                 {
                     label: "FreeBSD",
                     labelEn: "FreeBSD",
-                    url: "https://github.com/storytold/designcraft/releases/download/v0.20.1/designcraft-0.20.1-freebsd-x86_64.tar.gz"
+                    url: "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-freebsd-x86_64.tar.gz"
                 }
             ],
             docs: "https://craft.wiki/apps/designcraft/overview/",
@@ -5263,35 +5166,35 @@ const sitesData = {
         {
             title: "FigCraft",
             titleEn: "FigCraft",
-            description: "UI Design & Prototyping | Open-source UI design and prototyping tool with live collaboration sessions. v0.18.1 - Free & open source",
-            descriptionEn: "UI Design & Prototyping | Open-source UI design and prototyping tool with live collaboration sessions. v0.18.1 - Free & open source",
+            description: "UI Design & Prototyping | Open-source UI design and prototyping tool with live collaboration sessions. v0.20.0 - Free & open source",
+            descriptionEn: "UI Design & Prototyping | Open-source UI design and prototyping tool with live collaboration sessions. v0.20.0 - Free & open source",
             tags: ["Free & Open Source", "Graphics", "Cross-platform"],
             tagsEn: ["Free & Open Source", "Graphics", "Cross-platform"],
             url: "https://github.com/storytold/figcraft/releases/latest",
             subcategory: "craft_design",
             visitLabel: "View Releases",
             visitLabelEn: "View Releases",
-            version: "v0.18.1",
+            version: "v0.20.0",
             downloads: [
                 {
                     label: "macOS",
                     labelEn: "macOS",
-                    url: "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-macos-universal.dmg"
+                    url: "https://github.com/storytold/figcraft/releases/download/v0.20.0/figcraft-0.20.0-macos-universal.dmg"
                 },
                 {
                     label: "Windows",
                     labelEn: "Windows",
-                    url: "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-windows-x64.msi"
+                    url: "https://github.com/storytold/figcraft/releases/download/v0.20.0/figcraft-0.20.0-windows-x64.msi"
                 },
                 {
                     label: "Linux",
                     labelEn: "Linux",
-                    url: "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-x86_64.flatpak"
+                    url: "https://github.com/storytold/figcraft/releases/download/v0.20.0/figcraft-0.20.0-linux-x86_64.flatpak"
                 },
                 {
                     label: "FreeBSD",
                     labelEn: "FreeBSD",
-                    url: "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-freebsd-x86_64.tar.gz"
+                    url: "https://github.com/storytold/figcraft/releases/download/v0.20.0/figcraft-0.20.0-freebsd-x86_64.tar.gz"
                 }
             ],
             docs: "https://craft.wiki/apps/figcraft/overview/",
@@ -5301,35 +5204,35 @@ const sitesData = {
         {
             title: "TextureCraft",
             titleEn: "TextureCraft",
-            description: "3D Texture Painting | Open-source 3D texture painting software - paint directly on the model. v0.6.1 - Free & open source",
-            descriptionEn: "3D Texture Painting | Open-source 3D texture painting software - paint directly on the model. v0.6.1 - Free & open source",
+            description: "3D Texture Painting | Open-source 3D texture painting software - paint directly on the model. v0.7.3 - Free & open source",
+            descriptionEn: "3D Texture Painting | Open-source 3D texture painting software - paint directly on the model. v0.7.3 - Free & open source",
             tags: ["Free & Open Source", "Graphics", "Cross-platform"],
             tagsEn: ["Free & Open Source", "Graphics", "Cross-platform"],
             url: "https://github.com/storytold/texturecraft/releases/latest",
             subcategory: "craft_design",
             visitLabel: "View Releases",
             visitLabelEn: "View Releases",
-            version: "v0.6.1",
+            version: "v0.7.3",
             downloads: [
                 {
                     label: "macOS",
                     labelEn: "macOS",
-                    url: "https://github.com/storytold/texturecraft/releases/download/v0.6.1/texturecraft-0.6.1-macos-universal.dmg"
+                    url: "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-macos-universal.dmg"
                 },
                 {
                     label: "Windows",
                     labelEn: "Windows",
-                    url: "https://github.com/storytold/texturecraft/releases/download/v0.6.1/texturecraft-0.6.1-windows-x64.msi"
+                    url: "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-windows-x64.msi"
                 },
                 {
                     label: "Linux",
                     labelEn: "Linux",
-                    url: "https://github.com/storytold/texturecraft/releases/download/v0.6.1/texturecraft-0.6.1-linux-x86_64.flatpak"
+                    url: "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.flatpak"
                 },
                 {
                     label: "FreeBSD",
                     labelEn: "FreeBSD",
-                    url: "https://github.com/storytold/texturecraft/releases/download/v0.6.1/texturecraft-0.6.1-freebsd-x86_64.tar.gz"
+                    url: "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-freebsd-x86_64.tar.gz"
                 }
             ],
             docs: "https://craft.wiki/apps/texturecraft/overview/",
@@ -5339,35 +5242,35 @@ const sitesData = {
         {
             title: "MaterialCraft",
             titleEn: "MaterialCraft",
-            description: "Procedural Material Editor | A node-based, open-source procedural material editor. v0.4.1 - Free & open source",
-            descriptionEn: "Procedural Material Editor | A node-based, open-source procedural material editor. v0.4.1 - Free & open source",
+            description: "Procedural Material Editor | A node-based, open-source procedural material editor. v0.5.0 - Free & open source",
+            descriptionEn: "Procedural Material Editor | A node-based, open-source procedural material editor. v0.5.0 - Free & open source",
             tags: ["Free & Open Source", "Graphics", "Cross-platform"],
             tagsEn: ["Free & Open Source", "Graphics", "Cross-platform"],
             url: "https://github.com/storytold/materialcraft/releases/latest",
             subcategory: "craft_design",
             visitLabel: "View Releases",
             visitLabelEn: "View Releases",
-            version: "v0.4.1",
+            version: "v0.5.0",
             downloads: [
                 {
                     label: "macOS",
                     labelEn: "macOS",
-                    url: "https://github.com/storytold/materialcraft/releases/download/v0.4.1/materialcraft-0.4.1-macos-universal.dmg"
+                    url: "https://github.com/storytold/materialcraft/releases/download/v0.5.0/materialcraft-0.5.0-macos-universal.dmg"
                 },
                 {
                     label: "Windows",
                     labelEn: "Windows",
-                    url: "https://github.com/storytold/materialcraft/releases/download/v0.4.1/materialcraft-0.4.1-windows-x64.msi"
+                    url: "https://github.com/storytold/materialcraft/releases/download/v0.5.0/materialcraft-0.5.0-windows-x64.msi"
                 },
                 {
                     label: "Linux",
                     labelEn: "Linux",
-                    url: "https://github.com/storytold/materialcraft/releases/download/v0.4.1/materialcraft-0.4.1-linux-x86_64.flatpak"
+                    url: "https://github.com/storytold/materialcraft/releases/download/v0.5.0/materialcraft-0.5.0-linux-x86_64.flatpak"
                 },
                 {
                     label: "FreeBSD",
                     labelEn: "FreeBSD",
-                    url: "https://github.com/storytold/materialcraft/releases/download/v0.4.1/materialcraft-0.4.1-freebsd-x86_64.tar.gz"
+                    url: "https://github.com/storytold/materialcraft/releases/download/v0.5.0/materialcraft-0.5.0-freebsd-x86_64.tar.gz"
                 }
             ],
             docs: "https://craft.wiki/apps/materialcraft/overview/",
@@ -5377,35 +5280,35 @@ const sitesData = {
         {
             title: "FilmCraft",
             titleEn: "FilmCraft",
-            description: "Video Editor | A professional-grade open-source video editor rewritten from scratch in Rust. v0.20.1 - Free & open source",
-            descriptionEn: "Video Editor | A professional-grade open-source video editor rewritten from scratch in Rust. v0.20.1 - Free & open source",
+            description: "Video Editor | A professional-grade open-source video editor rewritten from scratch in Rust. v0.21.1 - Free & open source",
+            descriptionEn: "Video Editor | A professional-grade open-source video editor rewritten from scratch in Rust. v0.21.1 - Free & open source",
             tags: ["Free & Open Source", "Video", "Cross-platform"],
             tagsEn: ["Free & Open Source", "Video", "Cross-platform"],
             url: "https://github.com/storytold/filmcraft/releases/latest",
             subcategory: "craft_video",
             visitLabel: "View Releases",
             visitLabelEn: "View Releases",
-            version: "v0.20.1",
+            version: "v0.21.1",
             downloads: [
                 {
                     label: "macOS",
                     labelEn: "macOS",
-                    url: "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-macos-universal.dmg"
+                    url: "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-macos-universal.dmg"
                 },
                 {
                     label: "Windows",
                     labelEn: "Windows",
-                    url: "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-windows-x64.msi"
+                    url: "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-windows-x64.msi"
                 },
                 {
                     label: "Linux",
                     labelEn: "Linux",
-                    url: "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-x86_64.flatpak"
+                    url: "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-linux-x86_64.flatpak"
                 },
                 {
                     label: "FreeBSD",
                     labelEn: "FreeBSD",
-                    url: "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-freebsd-x86_64.tar.gz"
+                    url: "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-freebsd-x86_64.tar.gz"
                 }
             ],
             docs: "https://craft.wiki/apps/filmcraft/overview/",
@@ -5415,35 +5318,35 @@ const sitesData = {
         {
             title: "EffectCraft",
             titleEn: "EffectCraft",
-            description: "Motion Graphics & VFX | Open-source motion graphics and visual effects software. v0.24.1 - Free & open source",
-            descriptionEn: "Motion Graphics & VFX | Open-source motion graphics and visual effects software. v0.24.1 - Free & open source",
+            description: "Motion Graphics & VFX | Open-source motion graphics and visual effects software. v0.26.0 - Free & open source",
+            descriptionEn: "Motion Graphics & VFX | Open-source motion graphics and visual effects software. v0.26.0 - Free & open source",
             tags: ["Free & Open Source", "Video", "Cross-platform"],
             tagsEn: ["Free & Open Source", "Video", "Cross-platform"],
             url: "https://github.com/storytold/effectcraft/releases/latest",
             subcategory: "craft_video",
             visitLabel: "View Releases",
             visitLabelEn: "View Releases",
-            version: "v0.24.1",
+            version: "v0.26.0",
             downloads: [
                 {
                     label: "macOS",
                     labelEn: "macOS",
-                    url: "https://github.com/storytold/effectcraft/releases/download/v0.24.1/effectcraft-0.24.1-macos-universal.dmg"
+                    url: "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-macos-universal.dmg"
                 },
                 {
                     label: "Windows",
                     labelEn: "Windows",
-                    url: "https://github.com/storytold/effectcraft/releases/download/v0.24.1/effectcraft-0.24.1-windows-x64.msi"
+                    url: "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-windows-x64.msi"
                 },
                 {
                     label: "Linux",
                     labelEn: "Linux",
-                    url: "https://github.com/storytold/effectcraft/releases/download/v0.24.1/effectcraft-0.24.1-linux-x86_64.flatpak"
+                    url: "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.flatpak"
                 },
                 {
                     label: "FreeBSD",
                     labelEn: "FreeBSD",
-                    url: "https://github.com/storytold/effectcraft/releases/download/v0.24.1/effectcraft-0.24.1-freebsd-x86_64.tar.gz"
+                    url: "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-freebsd-x86_64.tar.gz"
                 }
             ],
             docs: "https://craft.wiki/apps/effectcraft/overview/",
@@ -5453,35 +5356,35 @@ const sitesData = {
         {
             title: "AniCraft",
             titleEn: "AniCraft",
-            description: "2D Vector Animation | An open-source 2D vector animation tool built in pure Rust. v0.2.1 - Free & open source",
-            descriptionEn: "2D Vector Animation | An open-source 2D vector animation tool built in pure Rust. v0.2.1 - Free & open source",
+            description: "2D Vector Animation | An open-source 2D vector animation tool built in pure Rust. v0.3.0 - Free & open source",
+            descriptionEn: "2D Vector Animation | An open-source 2D vector animation tool built in pure Rust. v0.3.0 - Free & open source",
             tags: ["Free & Open Source", "Video", "Cross-platform"],
             tagsEn: ["Free & Open Source", "Video", "Cross-platform"],
             url: "https://github.com/storytold/anicraft/releases/latest",
             subcategory: "craft_video",
             visitLabel: "View Releases",
             visitLabelEn: "View Releases",
-            version: "v0.2.1",
+            version: "v0.3.0",
             downloads: [
                 {
                     label: "macOS",
                     labelEn: "macOS",
-                    url: "https://github.com/storytold/anicraft/releases/download/v0.2.1/anicraft-0.2.1-macos-universal.dmg"
+                    url: "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-macos-universal.dmg"
                 },
                 {
                     label: "Windows",
                     labelEn: "Windows",
-                    url: "https://github.com/storytold/anicraft/releases/download/v0.2.1/anicraft-0.2.1-windows-x64.msi"
+                    url: "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-windows-x64.msi"
                 },
                 {
                     label: "Linux",
                     labelEn: "Linux",
-                    url: "https://github.com/storytold/anicraft/releases/download/v0.2.1/anicraft-0.2.1-linux-x86_64.flatpak"
+                    url: "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-x86_64.flatpak"
                 },
                 {
                     label: "FreeBSD",
                     labelEn: "FreeBSD",
-                    url: "https://github.com/storytold/anicraft/releases/download/v0.2.1/anicraft-0.2.1-freebsd-x86_64.tar.gz"
+                    url: "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-freebsd-x86_64.tar.gz"
                 }
             ],
             docs: "https://craft.wiki/apps/anicraft/overview/",
@@ -5491,35 +5394,35 @@ const sitesData = {
         {
             title: "SoundCraft",
             titleEn: "SoundCraft",
-            description: "Digital Audio Workstation | Professional recording, editing and mixing, implemented in pure Rust. v0.20.1 - Free & open source",
-            descriptionEn: "Digital Audio Workstation | Professional recording, editing and mixing, implemented in pure Rust. v0.20.1 - Free & open source",
+            description: "Digital Audio Workstation | Professional recording, editing and mixing, implemented in pure Rust. v0.21.0 - Free & open source",
+            descriptionEn: "Digital Audio Workstation | Professional recording, editing and mixing, implemented in pure Rust. v0.21.0 - Free & open source",
             tags: ["Free & Open Source", "Audio", "Cross-platform"],
             tagsEn: ["Free & Open Source", "Audio", "Cross-platform"],
             url: "https://github.com/storytold/soundcraft/releases/latest",
             subcategory: "craft_audio",
             visitLabel: "View Releases",
             visitLabelEn: "View Releases",
-            version: "v0.20.1",
+            version: "v0.21.0",
             downloads: [
                 {
                     label: "macOS",
                     labelEn: "macOS",
-                    url: "https://github.com/storytold/soundcraft/releases/download/v0.20.1/soundcraft-0.20.1-macos-universal.dmg"
+                    url: "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-macos-universal.dmg"
                 },
                 {
                     label: "Windows",
                     labelEn: "Windows",
-                    url: "https://github.com/storytold/soundcraft/releases/download/v0.20.1/soundcraft-0.20.1-windows-x64.msi"
+                    url: "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-windows-x64.msi"
                 },
                 {
                     label: "Linux",
                     labelEn: "Linux",
-                    url: "https://github.com/storytold/soundcraft/releases/download/v0.20.1/soundcraft-0.20.1-linux-x86_64.flatpak"
+                    url: "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-linux-x86_64.flatpak"
                 },
                 {
                     label: "FreeBSD",
                     labelEn: "FreeBSD",
-                    url: "https://github.com/storytold/soundcraft/releases/download/v0.20.1/soundcraft-0.20.1-freebsd-x86_64.tar.gz"
+                    url: "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-freebsd-x86_64.tar.gz"
                 }
             ],
             docs: "https://craft.wiki/apps/soundcraft/overview/",
@@ -5529,35 +5432,35 @@ const sitesData = {
         {
             title: "CADCraft",
             titleEn: "CADCraft",
-            description: "CAD & Drafting | A fast, open-source computer-aided design and engineering drafting tool. v0.20.1 - Free & open source",
-            descriptionEn: "CAD & Drafting | A fast, open-source computer-aided design and engineering drafting tool. v0.20.1 - Free & open source",
+            description: "CAD & Drafting | A fast, open-source computer-aided design and engineering drafting tool. v0.21.0 - Free & open source",
+            descriptionEn: "CAD & Drafting | A fast, open-source computer-aided design and engineering drafting tool. v0.21.0 - Free & open source",
             tags: ["Free & Open Source", "CAD", "Cross-platform"],
             tagsEn: ["Free & Open Source", "CAD", "Cross-platform"],
             url: "https://github.com/storytold/cadcraft/releases/latest",
             subcategory: "craft_cad",
             visitLabel: "View Releases",
             visitLabelEn: "View Releases",
-            version: "v0.20.1",
+            version: "v0.21.0",
             downloads: [
                 {
                     label: "macOS",
                     labelEn: "macOS",
-                    url: "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-macos-universal.dmg"
+                    url: "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-macos-universal.dmg"
                 },
                 {
                     label: "Windows",
                     labelEn: "Windows",
-                    url: "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-windows-x64.msi"
+                    url: "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-windows-x64.msi"
                 },
                 {
                     label: "Linux",
                     labelEn: "Linux",
-                    url: "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-x86_64.flatpak"
+                    url: "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.flatpak"
                 },
                 {
                     label: "FreeBSD",
                     labelEn: "FreeBSD",
-                    url: "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-freebsd-x86_64.tar.gz"
+                    url: "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-freebsd-x86_64.tar.gz"
                 }
             ],
             docs: "https://craft.wiki/apps/cadcraft/overview/",
@@ -5567,35 +5470,35 @@ const sitesData = {
         {
             title: "WordCraft",
             titleEn: "WordCraft",
-            description: "Word Processor | A fast, open-source document writing and layout tool. v0.18.1 - Free & open source",
-            descriptionEn: "Word Processor | A fast, open-source document writing and layout tool. v0.18.1 - Free & open source",
+            description: "Word Processor | A fast, open-source document writing and layout tool. v0.21.0 - Free & open source",
+            descriptionEn: "Word Processor | A fast, open-source document writing and layout tool. v0.21.0 - Free & open source",
             tags: ["Free & Open Source", "Office", "Cross-platform"],
             tagsEn: ["Free & Open Source", "Office", "Cross-platform"],
             url: "https://github.com/storytold/wordcraft/releases/latest",
             subcategory: "craft_office",
             visitLabel: "View Releases",
             visitLabelEn: "View Releases",
-            version: "v0.18.1",
+            version: "v0.21.0",
             downloads: [
                 {
                     label: "macOS",
                     labelEn: "macOS",
-                    url: "https://github.com/storytold/wordcraft/releases/download/v0.18.1/wordcraft-0.18.1-macos-universal.dmg"
+                    url: "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-macos-universal.dmg"
                 },
                 {
                     label: "Windows",
                     labelEn: "Windows",
-                    url: "https://github.com/storytold/wordcraft/releases/download/v0.18.1/wordcraft-0.18.1-windows-x64.msi"
+                    url: "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-windows-x64.msi"
                 },
                 {
                     label: "Linux",
                     labelEn: "Linux",
-                    url: "https://github.com/storytold/wordcraft/releases/download/v0.18.1/wordcraft-0.18.1-linux-x86_64.flatpak"
+                    url: "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-linux-x86_64.flatpak"
                 },
                 {
                     label: "FreeBSD",
                     labelEn: "FreeBSD",
-                    url: "https://github.com/storytold/wordcraft/releases/download/v0.18.1/wordcraft-0.18.1-freebsd-x86_64.tar.gz"
+                    url: "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-freebsd-x86_64.tar.gz"
                 }
             ],
             docs: "https://craft.wiki/apps/wordcraft/overview/",
@@ -5605,35 +5508,35 @@ const sitesData = {
         {
             title: "GridCraft",
             titleEn: "GridCraft",
-            description: "Spreadsheet & Data Analysis | An open-source spreadsheet and data analysis tool. v0.19.1 - Free & open source",
-            descriptionEn: "Spreadsheet & Data Analysis | An open-source spreadsheet and data analysis tool. v0.19.1 - Free & open source",
+            description: "Spreadsheet & Data Analysis | An open-source spreadsheet and data analysis tool. v0.20.0 - Free & open source",
+            descriptionEn: "Spreadsheet & Data Analysis | An open-source spreadsheet and data analysis tool. v0.20.0 - Free & open source",
             tags: ["Free & Open Source", "Office", "Cross-platform"],
             tagsEn: ["Free & Open Source", "Office", "Cross-platform"],
             url: "https://github.com/storytold/gridcraft/releases/latest",
             subcategory: "craft_office",
             visitLabel: "View Releases",
             visitLabelEn: "View Releases",
-            version: "v0.19.1",
+            version: "v0.20.0",
             downloads: [
                 {
                     label: "macOS",
                     labelEn: "macOS",
-                    url: "https://github.com/storytold/gridcraft/releases/download/v0.19.1/gridcraft-0.19.1-macos-universal.dmg"
+                    url: "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-macos-universal.dmg"
                 },
                 {
                     label: "Windows",
                     labelEn: "Windows",
-                    url: "https://github.com/storytold/gridcraft/releases/download/v0.19.1/gridcraft-0.19.1-windows-x64.msi"
+                    url: "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-windows-x64.msi"
                 },
                 {
                     label: "Linux",
                     labelEn: "Linux",
-                    url: "https://github.com/storytold/gridcraft/releases/download/v0.19.1/gridcraft-0.19.1-linux-x86_64.flatpak"
+                    url: "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-linux-x86_64.flatpak"
                 },
                 {
                     label: "FreeBSD",
                     labelEn: "FreeBSD",
-                    url: "https://github.com/storytold/gridcraft/releases/download/v0.19.1/gridcraft-0.19.1-freebsd-x86_64.tar.gz"
+                    url: "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-freebsd-x86_64.tar.gz"
                 }
             ],
             docs: "https://craft.wiki/apps/gridcraft/overview/",
@@ -5643,35 +5546,35 @@ const sitesData = {
         {
             title: "DeckCraft",
             titleEn: "DeckCraft",
-            description: "Presentations & Slides | Create and present dynamic slide decks. v0.18.1 - Free & open source",
-            descriptionEn: "Presentations & Slides | Create and present dynamic slide decks. v0.18.1 - Free & open source",
+            description: "Presentations & Slides | Create and present dynamic slide decks. v0.20.0 - Free & open source",
+            descriptionEn: "Presentations & Slides | Create and present dynamic slide decks. v0.20.0 - Free & open source",
             tags: ["Free & Open Source", "Office", "Cross-platform"],
             tagsEn: ["Free & Open Source", "Office", "Cross-platform"],
             url: "https://github.com/storytold/deckcraft/releases/latest",
             subcategory: "craft_office",
             visitLabel: "View Releases",
             visitLabelEn: "View Releases",
-            version: "v0.18.1",
+            version: "v0.20.0",
             downloads: [
                 {
                     label: "macOS",
                     labelEn: "macOS",
-                    url: "https://github.com/storytold/deckcraft/releases/download/v0.18.1/deckcraft-0.18.1-macos-universal.dmg"
+                    url: "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-macos-universal.dmg"
                 },
                 {
                     label: "Windows",
                     labelEn: "Windows",
-                    url: "https://github.com/storytold/deckcraft/releases/download/v0.18.1/deckcraft-0.18.1-windows-x64.msi"
+                    url: "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-windows-x64.msi"
                 },
                 {
                     label: "Linux",
                     labelEn: "Linux",
-                    url: "https://github.com/storytold/deckcraft/releases/download/v0.18.1/deckcraft-0.18.1-linux-x86_64.flatpak"
+                    url: "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.flatpak"
                 },
                 {
                     label: "FreeBSD",
                     labelEn: "FreeBSD",
-                    url: "https://github.com/storytold/deckcraft/releases/download/v0.18.1/deckcraft-0.18.1-freebsd-x86_64.tar.gz"
+                    url: "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-freebsd-x86_64.tar.gz"
                 }
             ],
             docs: "https://craft.wiki/apps/deckcraft/overview/",
@@ -5681,35 +5584,35 @@ const sitesData = {
         {
             title: "PdfCraft",
             titleEn: "PdfCraft",
-            description: "PDF Workbench | An open-source workbench to read, organize, merge, split and encrypt PDFs. v0.21.1 - Free & open source",
-            descriptionEn: "PDF Workbench | An open-source workbench to read, organize, merge, split and encrypt PDFs. v0.21.1 - Free & open source",
+            description: "PDF Workbench | An open-source workbench to read, organize, merge, split and encrypt PDFs. v0.23.2 - Free & open source",
+            descriptionEn: "PDF Workbench | An open-source workbench to read, organize, merge, split and encrypt PDFs. v0.23.2 - Free & open source",
             tags: ["Free & Open Source", "Office", "Cross-platform"],
             tagsEn: ["Free & Open Source", "Office", "Cross-platform"],
             url: "https://github.com/storytold/pdfcraft/releases/latest",
             subcategory: "craft_office",
             visitLabel: "View Releases",
             visitLabelEn: "View Releases",
-            version: "v0.21.1",
+            version: "v0.23.2",
             downloads: [
                 {
                     label: "macOS",
                     labelEn: "macOS",
-                    url: "https://github.com/storytold/pdfcraft/releases/download/v0.21.1/pdfcraft-0.21.1-macos-universal.dmg"
+                    url: "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-macos-universal.dmg"
                 },
                 {
                     label: "Windows",
                     labelEn: "Windows",
-                    url: "https://github.com/storytold/pdfcraft/releases/download/v0.21.1/pdfcraft-0.21.1-windows-x64.msi"
+                    url: "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-windows-x64.msi"
                 },
                 {
                     label: "Linux",
                     labelEn: "Linux",
-                    url: "https://github.com/storytold/pdfcraft/releases/download/v0.21.1/pdfcraft-0.21.1-linux-x86_64.flatpak"
+                    url: "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.flatpak"
                 },
                 {
                     label: "FreeBSD",
                     labelEn: "FreeBSD",
-                    url: "https://github.com/storytold/pdfcraft/releases/download/v0.21.1/pdfcraft-0.21.1-freebsd-x86_64.tar.gz"
+                    url: "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-freebsd-x86_64.tar.gz"
                 }
             ],
             docs: "https://craft.wiki/apps/pdfcraft/overview/",
@@ -5719,35 +5622,35 @@ const sitesData = {
         {
             title: "Craft Anything",
             titleEn: "Craft Anything",
-            description: "Software Exploration & Creation | See how software works, then build your own version. v0.6.1 - Free & open source",
-            descriptionEn: "Software Exploration & Creation | See how software works, then build your own version. v0.6.1 - Free & open source",
+            description: "Software Exploration & Creation | See how software works, then build your own version. v0.7.0 - Free & open source",
+            descriptionEn: "Software Exploration & Creation | See how software works, then build your own version. v0.7.0 - Free & open source",
             tags: ["Free & Open Source", "Developer", "Cross-platform"],
             tagsEn: ["Free & Open Source", "Developer", "Cross-platform"],
             url: "https://github.com/storytold/craft-anything/releases/latest",
             subcategory: "craft_dev",
             visitLabel: "View Releases",
             visitLabelEn: "View Releases",
-            version: "v0.6.1",
+            version: "v0.7.0",
             downloads: [
                 {
                     label: "macOS",
                     labelEn: "macOS",
-                    url: "https://github.com/storytold/craft-anything/releases/download/v0.6.1/craft-anything-0.6.1-macos-universal.dmg"
+                    url: "https://github.com/storytold/craft-anything/releases/download/v0.7.0/craft-anything-0.7.0-macos-universal.dmg"
                 },
                 {
                     label: "Windows",
                     labelEn: "Windows",
-                    url: "https://github.com/storytold/craft-anything/releases/download/v0.6.1/craft-anything-0.6.1-windows-x64.msi"
+                    url: "https://github.com/storytold/craft-anything/releases/download/v0.7.0/craft-anything-0.7.0-windows-x64.msi"
                 },
                 {
                     label: "Linux",
                     labelEn: "Linux",
-                    url: "https://github.com/storytold/craft-anything/releases/download/v0.6.1/craft-anything-0.6.1-linux-x86_64.flatpak"
+                    url: "https://github.com/storytold/craft-anything/releases/download/v0.7.0/craft-anything-0.7.0-linux-x86_64.flatpak"
                 },
                 {
                     label: "FreeBSD",
                     labelEn: "FreeBSD",
-                    url: "https://github.com/storytold/craft-anything/releases/download/v0.6.1/craft-anything-0.6.1-freebsd-x86_64.tar.gz"
+                    url: "https://github.com/storytold/craft-anything/releases/download/v0.7.0/craft-anything-0.7.0-freebsd-x86_64.tar.gz"
                 }
             ],
             docs: "https://craft.wiki/apps/craft-anything/overview/",
@@ -5909,14 +5812,6 @@ const aiSearchData = [
         tags: ["Academic", "Scholars", "Chinese"],
         subcategory: "academic_search",
         needsMagic: false
-    },
-    {
-        name: "Phind",
-        description: "Developer AI search for programming questions.",
-        url: "https://www.phind.com/",
-        tags: ["Programming", "Developers", "Search"],
-        subcategory: "programming_search",
-        needsMagic: true
     },
     {
         name: "Exa",

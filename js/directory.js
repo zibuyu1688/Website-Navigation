@@ -224,11 +224,13 @@
     home: ['首页推荐', 'home'],
     all: ['全部工具', 'grid'],
     recent: ['最近使用', 'history'],
+    latest: [tr('近期收录', 'New arrivals'), 'spark'],
     seller_hubs: [tr('商家后台', 'Seller centers'), 'store'],
     sourcing: [tr('选品与货源', 'Sourcing'), 'trend'],
     ip: [tr('专利与商标', 'Patents & marks'), 'shield'],
     ecommerce_zone: [tr('商品图与文案', 'Product content'), 'picture'],
     marketing: [tr('广告与推广', 'Advertising'), 'megaphone'],
+    customer: [tr('客服与复购', 'CRM & loyalty'), 'chat'],
     fulfillment: [tr('订单与物流', 'Orders & shipping'), 'truck'],
     finance: [tr('收款与利润', 'Payments & profit'), 'wallet'],
     compliance: [tr('关税与合规', 'Trade compliance'), 'file'],
@@ -512,6 +514,15 @@
         craft_third: '社区',
       };
   Object.assign(sub, {
+    support: tr('客服与工单', 'Support'),
+    reviews: tr('商品评价', 'Reviews'),
+    retention: tr('会员与复购', 'Retention'),
+    official_guides: tr('官方指南', 'Official guides'),
+    storefront: tr('店铺搭建', 'Storefront'),
+    creator_ads: tr('达人合作', 'Creators'),
+    packaging: tr('包装合规', 'Packaging'),
+    fees: tr('平台费率', 'Fees'),
+    marketing_skills: tr('营销技能', 'Marketing skills'),
     patent_search: tr('专利查询', 'Patent search'),
     patent_apply: tr('专利申请', 'Patent filing'),
     mark_search: tr('商标查询', 'Trademark search'),
@@ -600,6 +611,39 @@
   const catalog = buildSellerCatalog({ ...sitesData, ai_search: aiSearchData }, en);
   const allowedURL = (value) => /^https?:\/\//i.test(value || '');
   const sellerLogos = {
+    new_luopan: '抖音',
+    new_star: '抖音',
+    new_douyin: '抖音',
+    new_xiaohong: '小红书',
+    new_juguang: '小红书',
+    new_xhs: '小红书',
+    new_1688: '1688',
+    new_sycm: '淘宝',
+    new_amazon: 'amazon',
+    new_fba: 'amazon',
+    new_selleruni: 'amazon',
+    new_fee: 'amazon',
+    new_ebay: 'ebay',
+    new_ytstudio: 'youtube',
+    new_meta: 'facebook',
+    new_pin: 'pinterest',
+    new_wechat: '微信',
+    new_whats: 'whatsapp',
+    new_stripe: 'si-stripe',
+    new_cowork: 'claude-color',
+    new_claude: 'claude-color',
+    new_voice: 'elevenlabs',
+    new_pr: 'openai',
+    new_pomelli: 'google',
+    new_flow: 'google',
+    new_ag: 'google',
+    new_shopai: 'si-shopify',
+    new_shopdev: 'si-shopify',
+    new_shopflow: 'si-shopify',
+    new_shophelp: 'si-shopify',
+    new_shopapp: 'si-shopify',
+    new_translate: 'si-shopify',
+    new_inbox: 'si-shopify',
     gps: 'google',
     gads: 'google',
     googlemerchant: 'google',
@@ -653,8 +697,16 @@
       return true;
     });
   }
+  const latestDate = data.reduce((date, a) => (a.item.added > date ? a.item.added : date), '');
   const inCat = (c) =>
-    unique(data.filter((a) => c === 'all' || (c === 'media' ? a.s === 'resource_social_data' : a.c === c)));
+    unique(
+      data.filter(
+        (a) =>
+          c === 'all' ||
+          (c === 'latest' && latestDate && a.item.added === latestDate) ||
+          (c === 'media' ? a.s === 'resource_social_data' : a.c === c),
+      ),
+    );
   const byKey = (key) => data.find((a) => a.item.id === key || a.u === key);
   const sellerPicks = [
     'https://www.1688.com/',
@@ -705,8 +757,27 @@
       localStorage.setItem('ai365-' + k, JSON.stringify(v));
     } catch {}
   }
-  let fav = read('fav', []),
-    historyIds = read('recent', []),
+  // Only migrate bookmarks when there is a corresponding product or its successor.
+  const movedURLs = {
+    'https://github.com/nexu-io/openmotion/tree/legacy': 'https://github.com/nexu-io/openmotion',
+    'https://afilias.info/': 'https://identity.digital/',
+    'https://donuts.domains/': 'https://identity.digital/',
+    'https://tongyi.aliyun.com/xingchen': 'https://tongyi.aliyun.com/character/',
+    'https://www.topazlabs.com/topaz-photo-ai': 'https://www.topazlabs.com/topaz-photo',
+    'https://mokker.ai/': 'https://soona.co/mokker',
+    'https://www.topazlabs.com/topaz-video-ai': 'https://www.topazlabs.com/topaz-video',
+    'https://www.codiga.io/': 'https://docs.datadoghq.com/security/code_security/static_analysis/',
+    'https://microsoft.github.io/autogen/stable/':
+      'https://learn.microsoft.com/en-us/agent-framework/overview/',
+    'https://tiangong.kunlun.com/image': 'https://www.tiangong.cn/',
+  };
+  function savedURLs(key) {
+    const saved = read(key, []);
+    if (!Array.isArray(saved)) return [];
+    return [...new Set(saved.map((url) => movedURLs[url] || url))];
+  }
+  let fav = savedURLs('fav'),
+    historyIds = savedURLs('recent'),
     dark = read('dark', false),
     list = read('list', false),
     route = 'home',
@@ -752,7 +823,7 @@
         '">' +
         ic(cats[k][1]) +
         cats[k][0] +
-        (k === 'ip' ? '<small>New</small>' : '') +
+        (k === 'latest' ? '<small>' + inCat('latest').length + '</small>' : '') +
         '</a>',
     )
     .join('');
@@ -970,6 +1041,7 @@
         'sourcing',
         showcase(['https://keepa.com/', 'https://www.helium10.com/', 'ywg', 'https://www.alibaba.com/']),
       ) +
+      block('latest', showcase(['new_sycm', 'new_luopan', 'new_pomelli', 'new_shopai'])) +
       block(
         'ecommerce_zone',
         showcase([
@@ -979,6 +1051,7 @@
           'https://www.deepl.com/',
         ]),
       ) +
+      block('customer', showcase(['new_wechat', 'new_whats', 'new_judge', 'new_klav'])) +
       block(
         'fulfillment',
         showcase(['kd', 'fourpx', 'https://www.dianxiaomi.com/', 'https://www.lingxing.com/']),
@@ -1003,6 +1076,12 @@
     const key = normalize(q);
     if (!key) return [];
     const alias = {
+      客服: 'customer',
+      复购: 'retention',
+      商品评价: 'reviews',
+      新增: 'latest',
+      退换货: 'support',
+      达人合作: 'creator_ads',
       查专利: 'patent_search',
       查询专利: 'patent_search',
       专利检索: 'patent_search',
@@ -1042,7 +1121,8 @@
           let title = normalize(a.n + (names[a.n] || '')),
             score = title.includes(key)
               ? 5
-              : alias && (a.c === alias || a.s === alias)
+              : alias &&
+                  (a.c === alias || a.s === alias || (alias === 'latest' && a.item.added === latestDate))
                 ? 4
                 : normalize([a.t, cats[a.c][0], sub[a.s], briefs[a.n], a.d, a.u].join(' ')).includes(key)
                   ? 1
@@ -1072,7 +1152,7 @@
         : results
           ? search(field.value)
           : inCat(route);
-    const grouped = route === 'all' || results || favs || recent;
+    const grouped = route === 'all' || route === 'latest' || results || favs || recent;
     const groups =
       route === 'all'
         ? Object.keys(cats).filter((k) => catalog[k])
@@ -1084,24 +1164,26 @@
         ? tr('打开过的工具会显示在这里。', 'Tools you open will appear here.')
         : tr('没有找到匹配的工具，请试试其他关键词。', 'No matching tools. Try another search.');
     const note =
-      route === 'ip'
-        ? '<p class="note">' +
-          tr(
-            '先按销售地检索，再到对应机构办理。部分入口需登录，检索结果不能单独判定是否侵权。',
-            'Search the market where you sell. Some services require sign-in. Search results alone do not establish freedom to operate.',
-          ) +
-          '</p>'
-        : route === 'craft_apps'
-          ? '<p class="note"><a target="_blank" rel="noopener noreferrer" href="https://www.scys.ai/insights/craft-apps-chinese-directory/">' +
-            tr('Craft 软件中文导航', 'Craft directory (Chinese)') +
-            ' ↗</a></p>'
-          : route === 'github_repos'
-            ? '<p class="note">' +
-              tr('部分技能参考', 'Selected skills based on') +
-              ' <a target="_blank" rel="noopener noreferrer" href="https://www.skills.sh/">Skills.sh</a> ' +
-              tr('累计安装量（2026-11-21）', 'installs as of Nov 21, 2026.') +
-              '</p>'
-            : '';
+      route === 'latest'
+        ? '<p class="note">' + tr('收录日期 ', 'Added ') + esc(latestDate) + '</p>'
+        : route === 'ip'
+          ? '<p class="note">' +
+            tr(
+              '先按销售地检索，再到对应机构办理。部分入口需登录，检索结果不能单独判定是否侵权。',
+              'Search the market where you sell. Some services require sign-in. Search results alone do not establish freedom to operate.',
+            ) +
+            '</p>'
+          : route === 'craft_apps'
+            ? '<p class="note"><a target="_blank" rel="noopener noreferrer" href="https://www.scys.ai/insights/craft-apps-chinese-directory/">' +
+              tr('Craft 软件中文导航', 'Craft directory (Chinese)') +
+              ' ↗</a></p>'
+            : route === 'github_repos'
+              ? '<p class="note">' +
+                tr('部分技能参考', 'Selected skills based on') +
+                ' <a target="_blank" rel="noopener noreferrer" href="https://www.skills.sh/">Skills.sh</a> ' +
+                tr('公开安装量，按用途分类。', 'public install counts, grouped by use case.') +
+                '</p>'
+              : '';
     const clear =
       recent && arr.length
         ? '<button class="secondary" id="wipe">' + tr('清空记录', 'Clear history') + '</button>'

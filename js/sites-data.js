@@ -272,11 +272,11 @@ const sitesData = {
             subcategory: "github_skills/research"
         },
         {
-            title: "Punk-Skill",
-            description: "为小红书、公众号和 X 生成封面，也支持头像创作。现为 Punk-Posters，商用需授权。",
-            descriptionEn: "Create covers for Rednote, WeChat, and X, plus avatars. The repo is now Punk-Posters. Commercial use requires a license.",
-            tags: ["GitHub", "Agent Skills", "封面与头像"],
-            tagsEn: ["GitHub", "Agent Skills", "Covers & Avatars"],
+            title: "Punk-Posters",
+            description: "为社交媒体设计中文封面和头像，商用前核对项目授权。",
+            descriptionEn: "Design social covers and avatars. Check licensing before commercial use.",
+            tags: ["Punk-Skill","GitHub","封面","头像"],
+            tagsEn: ["Punk-Skill","GitHub","Covers","Avatars"],
             url: "https://github.com/adrianpunk/Punk-Posters",
             subcategory: "github_skills/design",
             isRecommended: true
@@ -309,12 +309,12 @@ const sitesData = {
             subcategory: "github_skills/design"
         },
         {
-            title: "html-anything",
-            description: "将 Markdown 或笔记做成可发布的 HTML 文章、卡片或海报。原版保留在 legacy 分支。",
-            descriptionEn: "Turn Markdown or notes into publishable HTML articles, cards, and posters. The original app is kept on the legacy branch.",
-            tags: ["GitHub", "Agent Skills", "HTML 排版发布"],
-            tagsEn: ["GitHub", "Agent Skills", "HTML Publishing"],
-            url: "https://github.com/nexu-io/openmotion/tree/legacy",
+            title: "OpenMotion",
+            description: "用智能体制作动态演示和产品视频。",
+            descriptionEn: "Create motion graphics and product demos with agents.",
+            tags: ["GitHub","视频","演示","动效"],
+            tagsEn: ["GitHub","Video","Demos","Motion"],
+            url: "https://github.com/nexu-io/openmotion",
             subcategory: "github_skills/design"
         },
         {
@@ -1392,7 +1392,7 @@ const sitesData = {
         },
         {
             title: "Payoneer",
-            description: "提供虚拟银行账户（USD/GBP/EUR等），适合平台佣金、自由职业者收款，提现费率1.2%左右",
+            description: "管理多币种跨境收款与提现。",
             tags: ["虚拟账户", "跨境收款", "平台佣金"],
             url: "https://www.payoneer.com/",
             subcategory: "payment",
@@ -1411,7 +1411,7 @@ const sitesData = {
         },
         {
             title: "Airwallex",
-            description: "多币种账户，支持全球收款、批量付款，费率透明（0.3%-1%），适合高频交易或B2B业务",
+            description: "多币种账户、跨境收款和批量付款。",
             tags: ["多币种账户", "批量付款", "B2B收款"],
             url: "https://www.airwallex.com/",
             subcategory: "payment",
@@ -1419,7 +1419,7 @@ const sitesData = {
         },
         {
             title: "PingPong",
-            description: "专注中国卖家，支持亚马逊、Shopify等，提现费率约1%，提供VISA卡、供应商付款等增值服务",
+            description: "管理跨境店铺回款和供应商付款。",
             tags: ["跨境收款", "中国卖家", "VISA卡"],
             url: "https://www.pingpongx.com/",
             subcategory: "payment",
@@ -1427,7 +1427,7 @@ const sitesData = {
         },
         {
             title: "连连支付",
-            description: "合作平台覆盖广（Wish、Shopee等），支持人民币直接提现，费率约0.7%",
+            description: "管理跨境平台收款及人民币提现。",
             tags: ["跨境支付", "直接提现", "平台收款"],
             url: "https://www.lianlianpay.com/",
             subcategory: "payment",
@@ -1974,7 +1974,7 @@ const sitesData = {
         },
         {
             title: "Shopify Payments",
-            description: "Shopify内置支付，直接关联Stripe，费率取决于套餐（2.4%-2.9%）",
+            description: "查看 Shopify 店铺的支付方式与结算说明。",
             tags: ["Shopify内置", "独立站支付", "信用卡支付"],
             url: "https://www.shopify.com/payments",
             subcategory: "payment",
@@ -2313,27 +2313,16 @@ const sitesData = {
             needsMagic: true
         },
         {
-            title: "Identity Digital（Afilias）",
-            titleEn: "Afilias",
-            description: "运营 .info 等多个顶级域的注册局。",
-            descriptionEn: "Global registry operator managing multiple TLDs including .INFO and .MOBI",
-            tags: ["注册局", ".info", "顶级域"],
-            tagsEn: ["Multiple TLDs", "Registry Operator", "Global Services"],
-            url: "https://afilias.info/",
+            title: "Identity Digital",
+            titleEn: "Identity Digital",
+            description: "查找域名后缀及注册服务渠道。",
+            descriptionEn: "Explore domain extensions and registry services.",
+            tags: ["域名","Afilias","Donuts"],
+            tagsEn: ["Domains","Afilias","Donuts"],
+            url: "https://identity.digital/",
             subcategory: "domain",
             needsMagic: true
         },
-        {
-            title: "Identity Digital（Donuts）",
-            titleEn: "Donuts Inc",
-            description: "运营多个新通用顶级域的注册局。",
-            descriptionEn: "Large domain registry operator managing hundreds of new generic top-level domains",
-            tags: ["注册局", "新顶级域", "域名"],
-            tagsEn: ["New gTLDs", "Registry Operator", "Domain Portfolio"],
-            url: "https://donuts.domains/",
-            subcategory: "domain",
-            needsMagic: true
-        }
     ],
     ai_writing: [
         {
@@ -2459,15 +2448,6 @@ const sitesData = {
             needsMagic: false
         },
         {
-            title: "Lex.page",
-            description: "专门为作家和博主设计的 AI 写作编辑器，界面极简，卡壳时能像副驾驶一样自然接龙。",
-            tags: ["作家工具", "博客写作", "极简编辑器"],
-            url: "https://lex.page/",
-            subcategory: "vertical_specialized",
-            needsMagic: true,
-            isRecommended: true
-        },
-        {
             title: "AI新媒体文章（夸克）",
             description: "夸克搜索推出的新媒体文章创作工具，支持一键生成完整文章",
             tags: ["新媒体", "一键生成", "内容创作"],
@@ -2539,9 +2519,9 @@ const sitesData = {
         },
         {
             title: "Qwen Chat",
-            description: "阿里开发者友好的AI助手，专为编程和技术开发设计",
-            tags: ["开发助手", "代码生成", "技术支持"],
-            url: "https://www.qianwen.com/",
+            description: "千问国际版对话入口，支持多语种问答。",
+            tags: ["千问","Qwen","国际版"],
+            url: "https://chat.qwen.ai/",
             subcategory: "professional_ai",
             needsMagic: false
         },
@@ -2617,12 +2597,12 @@ const sitesData = {
             needsMagic: false
         },
         {
-            title: "NotebookLM",
-            titleEn: "NotebookLM",
-            description: "Google 的资料笔记本，可对上传文档提问和生成摘要。",
-            descriptionEn: "Google’s notebook for asking questions about uploaded sources.",
-            tags: ["文档", "摘要", "Google"],
-            tagsEn: ["Documents", "Summary", "Google"],
+            title: "Gemini Notebook",
+            titleEn: "Gemini Notebook",
+            description: "基于上传的资料整理要点、生成摘要和问答。",
+            descriptionEn: "Summarize and explore answers grounded in your sources.",
+            tags: ["NotebookLM","谷歌","知识库"],
+            tagsEn: ["NotebookLM","Google","Research"],
             url: "https://notebook.google.com/",
             subcategory: "professional_ai",
             needsMagic: true
@@ -2674,18 +2654,18 @@ const sitesData = {
             needsMagic: true
         },
         {
-            title: "天工AI",
-            description: "昆仑万维推出的中文大语言模型，具有较强的指令理解能力",
-            tags: ["中文AI", "指令理解", "国产模型"],
+            title: "天工 SkyClaw",
+            description: "使用项目、知识库和定时任务处理日常工作。",
+            tags: ["天工AI","设计","视频"],
             url: "https://www.tiangong.cn/",
             subcategory: "general_assistant",
             needsMagic: false
         },
         {
-            title: "通义星尘",
-            description: "阿里推出的虚拟数字人助手，提供情感化的对话体验",
-            tags: ["数字人", "情感对话", "虚拟形象"],
-            url: "https://tongyi.aliyun.com/xingchen",
+            title: "千问星尘",
+            description: "了解角色对话模型与接入方式。",
+            tags: ["通义星尘","角色扮演","千问"],
+            url: "https://tongyi.aliyun.com/character/",
             subcategory: "role_play",
             needsMagic: false
         },
@@ -2711,22 +2691,6 @@ const sitesData = {
             tags: ["开源AI", "图像生成", "模型定制"],
             url: "https://stability.ai/",
             subcategory: "multimodal_ai",
-            needsMagic: true
-        },
-        {
-            title: "天工图像",
-            description: "昆仑万维推出的多模态AI，支持图像识别和生成功能",
-            tags: ["图像处理", "多模态", "中文优化"],
-            url: "https://tiangong.kunlun.com/image",
-            subcategory: "multimodal_ai",
-            needsMagic: false
-        },
-        {
-            title: "Tabnine",
-            description: "基于AI的代码补全工具，支持多种IDE和编程语言",
-            tags: ["代码补全", "IDE插件", "多平台"],
-            url: "https://www.tabnine.com/",
-            subcategory: "professional_ai",
             needsMagic: true
         },
         {
@@ -2887,9 +2851,9 @@ const sitesData = {
             needsMagic: true
         },
         {
-            title: "Remove.bg（Canva）",
-            description: "Remove.bg 已并入 Canva。这个地址打开 Canva 的去背景功能。",
-            tags: ["去背景", "透明背景", "一键操作"],
+            title: "Canva 去背景",
+            description: "在 Canva 中移除图片背景，制作商品图。",
+            tags: ["抠图","去背景","商品图"],
             url: "https://www.canva.com/features/background-remover/",
             subcategory: "image_postprocess",
             needsMagic: true
@@ -2906,10 +2870,10 @@ const sitesData = {
             needsMagic: true
         },
         {
-            title: "Topaz Photo AI",
-            description: "专业级照片增强工具，提供降噪、锐化和放大等功能",
-            tags: ["照片增强", "专业处理", "画质提升"],
-            url: "https://www.topazlabs.com/topaz-photo-ai",
+            title: "Topaz Photo",
+            description: "为商品照片降噪、锐化和修复模糊。",
+            tags: ["Topaz","修图","降噪"],
+            url: "https://www.topazlabs.com/topaz-photo",
             subcategory: "image_postprocess",
             needsMagic: true
         },
@@ -2957,8 +2921,8 @@ const sitesData = {
         },
         {
             title: "Bing Image Creator",
-            description: "微软推出的免费AI图像生成工具，基于DALL-E模型",
-            tags: ["微软", "免费工具", "简易操作"],
+            description: "用文字描述生成创意图像。",
+            tags: ["微软","文生图"],
             url: "https://www.bing.com/images/create/ai-image-generator",
             subcategory: "painting_creation",
             needsMagic: true
@@ -3131,14 +3095,6 @@ const sitesData = {
             subcategory: "commercial_design",
             needsMagic: true
         },
-        {
-            title: "NVIDIA Canvas",
-            description: "NVIDIA推出的实时场景绘制工具，将简单草图转换为实景图像",
-            tags: ["实时绘制", "NVIDIA", "场景转换"],
-            url: "https://www.nvidia.com/en-us/studio/canvas/",
-            subcategory: "commercial_design",
-            needsMagic: true
-        }
     ],
     ecommerce_zone: [
         {
@@ -3235,10 +3191,10 @@ const sitesData = {
             needsMagic: true
         },
         {
-            title: "Mokker AI",
-            description: "AI商品场景图生成工具，上传产品图自动匹配高质量场景背景，无需摄影棚",
-            tags: ["场景图生成", "商品摄影", "免摄影棚"],
-            url: "https://mokker.ai/",
+            title: "soona AI Studio",
+            description: "从 Mokker 迁移说明进入商品背景生成工具。",
+            tags: ["Mokker","商品图","背景"],
+            url: "https://soona.co/mokker",
             subcategory: "product_photo",
             needsMagic: true
         },
@@ -3329,9 +3285,9 @@ const sitesData = {
             needsMagic: false
         },
         {
-            title: "Runway Gen-4.5",
-            description: "通过文本或参考图片生成短视频，可用自然语言描述镜头与动作。",
-            tags: ["文本生成视频", "创意合成", "AI特效"],
+            title: "Runway 创作台",
+            description: "登录制作视频，使用文字或图片设计镜头。",
+            tags: ["Runway","视频生成"],
             url: "https://app.runwayml.com/",
             subcategory: "text_to_video",
             needsMagic: true
@@ -3407,9 +3363,9 @@ const sitesData = {
             needsMagic: true
         },
         {
-            title: "Runway ML",
-            description: "AI视频编辑平台，提供绿幕抠图、物体移除等高级功能",
-            tags: ["绿幕抠图", "物体移除", "高级编辑"],
+            title: "Runway 官网",
+            description: "了解视频模型、创作工具与团队方案。",
+            tags: ["视频","产品介绍"],
             url: "https://runway.com/",
             subcategory: "video_editing",
             needsMagic: true
@@ -3490,10 +3446,10 @@ const sitesData = {
             needsMagic: true
         },
         {
-            title: "Topaz Video AI",
-            description: "专业级视频增强工具，支持超分辨率、降噪和慢动作优化",
-            tags: ["超分辨率", "专业增强", "视频优化"],
-            url: "https://www.topazlabs.com/topaz-video-ai",
+            title: "Topaz Video",
+            description: "对商品演示视频进行降噪、放大和画质修复。",
+            tags: ["Topaz","放大","画质"],
+            url: "https://www.topazlabs.com/topaz-video",
             subcategory: "video_editing",
             needsMagic: true
         },
@@ -3526,14 +3482,6 @@ const sitesData = {
             description: "将静态照片转换为会说话的数字人，适合个性化消息和营销",
             tags: ["照片动画", "数字人", "个性化视频"],
             url: "https://www.d-id.com/",
-            subcategory: "digital_human",
-            needsMagic: true
-        },
-        {
-            title: "DeepBrain AI Studios",
-            description: "创建超逼真AI虚拟人，可用于新闻播报、教育和营销",
-            tags: ["超逼真", "多场景", "企业应用"],
-            url: "https://www.aistudios.com/",
             subcategory: "digital_human",
             needsMagic: true
         },
@@ -3650,8 +3598,8 @@ const sitesData = {
             needsMagic: true
         },
         {
-            title: "Synclabs",
-            description: "专业的AI语音驱动视频合成平台，提供高质量的唇形同步",
+            title: "Sync",
+            description: "为多语种视频匹配口型和声音。",
             tags: ["专业平台", "高质量", "商业应用"],
             url: "https://sync.so/",
             subcategory: "speech_driven",
@@ -3832,8 +3780,8 @@ const sitesData = {
             needsMagic: true
         },
         {
-            title: "刺鸟配音",
-            description: "专业AI配音工具，满足各类商业配音需求",
+            title: "TTSMaker 马克配音",
+            description: "将商品卖点和短视频脚本转成语音。",
             tags: ["商业配音", "专业服务", "多场景"],
             url: "https://ttsmaker.cn/",
             subcategory: "tts",
@@ -3912,14 +3860,6 @@ const sitesData = {
             needsMagic: true
         },
         {
-            title: "音剪",
-            description: "喜马拉雅一站式AI音频创作平台，专业音频处理工具",
-            tags: ["喜马拉雅", "音频创作", "AI编辑"],
-            url: "https://www.ximalaya.com/yinjian",
-            subcategory: "audio_editing",
-            needsMagic: false
-        },
-        {
             title: "Audacity",
             description: "开源音频编辑器，可用于录音、剪辑和降噪。",
             tags: ["噪音消除", "声音平衡", "音频处理"],
@@ -3929,7 +3869,7 @@ const sitesData = {
         },
         {
             title: "Wondercraft",
-            description: "用 AI 制作播客、有声内容的工作室。",
+            description: "用脚本制作带旁白的视频和音频内容。",
             tags: ["播客生成", "有声书", "内容创作"],
             url: "https://www.wondercraft.ai/",
             subcategory: "other_audio_tools",
@@ -3943,14 +3883,6 @@ const sitesData = {
             subcategory: "other_audio_tools",
             needsMagic: false
         },
-        {
-            title: "Meta Audiobox",
-            description: "Meta 的语音和音效生成研究演示，提供音频示例和体验入口。",
-            tags: ["Meta", "语音生成", "音效实验"],
-            url: "https://audiobox.metademolab.com/",
-            subcategory: "other_audio_tools",
-            needsMagic: true
-        }
     ],
     ai_design: [
         {
@@ -4479,14 +4411,6 @@ const sitesData = {
             needsMagic: true
         },
         {
-            title: "Tabnine",
-            description: "基于AI的代码智能补全工具，提高编程效率",
-            tags: ["代码补全", "智能提示", "编程效率"],
-            url: "https://www.tabnine.com/",
-            subcategory: "code_generation",
-            needsMagic: true
-        },
-        {
             title: "Amazon Q Developer",
             description: "亚马逊面向开发者的AI编程助手，整合代码补全、问答和工作流辅助能力",
             tags: ["亚马逊", "代码生成", "开发者AI"],
@@ -4543,10 +4467,10 @@ const sitesData = {
             needsMagic: true
         },
         {
-            title: "Codiga",
-            description: "实时代码分析工具，提供即时的代码质量反馈",
-            tags: ["实时分析", "代码质量", "即时反馈"],
-            url: "https://www.codiga.io/",
+            title: "Datadog 静态分析",
+            description: "查看静态代码分析的配置文档。",
+            tags: ["Codiga","代码质量","文档"],
+            url: "https://docs.datadoghq.com/security/code_security/static_analysis/",
             subcategory: "code_review",
             needsMagic: true
         },
@@ -4649,30 +4573,6 @@ const sitesData = {
             tags: ["开源项目", "对话模板", "ChatGPT"],
             url: "https://github.com/f/prompts.chat",
             subcategory: "chatgpt_prompts",
-            needsMagic: true
-        },
-        {
-            title: "PromptPerfect",
-            description: "专业提示词优化工具，支持多模型（如GPT、Stable Diffusion等），可自动优化提示结构。",
-            tags: ["提示词优化", "多模型支持", "自动优化"],
-            url: "https://promptperfect.jina.ai",
-            subcategory: "prompt_platforms",
-            needsMagic: true
-        },
-        {
-            title: "PublicPrompts",
-            description: "开源提示词库，适合艺术创作和设计灵感。",
-            tags: ["开源提示词", "艺术创作", "设计灵感"],
-            url: "https://publicprompts.art",
-            subcategory: "sd_tools",
-            needsMagic: true
-        },
-        {
-            title: "Generrated",
-            description: "DALL·E 2提示词设计指南，附案例解析。",
-            tags: ["DALL·E 2", "提示词设计", "案例解析"],
-            url: "https://generrated.com/",
-            subcategory: "visual_tools",
             needsMagic: true
         },
         {
@@ -4792,13 +4692,13 @@ const sitesData = {
             subcategory: "resource_social_data"
         },
         {
-            title: "Hugging Face Open LLM Leaderboard",
-            titleEn: "Hugging Face Open LLM Leaderboard",
-            description: "开源大模型最核心的公开排行榜入口之一，适合跟踪 Qwen、DeepSeek、GLM 等开源模型的评测结果与提交动态。",
-            descriptionEn: "One of the central public ranking hubs for open LLMs, useful for tracking evaluation results and submission activity for Qwen, DeepSeek, GLM, and more.",
-            tags: ["开源模型榜", "评测提交", "模型对比"],
-            tagsEn: ["Open LLM Rankings", "Eval Submissions", "Model Comparison"],
-            url: "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard",
+            title: "Artificial Analysis",
+            titleEn: "Artificial Analysis",
+            description: "比较 AI 模型的质量、响应速度与使用成本。",
+            descriptionEn: "Compare AI model quality, speed and pricing.",
+            tags: ["模型","评测","排行榜"],
+            tagsEn: ["Models","Evaluations","Benchmarks"],
+            url: "https://artificialanalysis.ai/",
             subcategory: "resource_model_community",
             isRecommended: true
         },
@@ -4959,8 +4859,8 @@ const sitesData = {
         {
             title: "State of AI Report",
             titleEn: "State of AI Report",
-            description: "长期高质量 AI 年度观察入口，当前可直达 2025 报告并延续到 2026 调研周期，适合做行业全局判断。",
-            descriptionEn: "High-signal annual AI analysis hub with the latest 2025 report and ongoing 2026 survey cycle, useful for macro industry understanding.",
+            description: "查看年度 AI 研究、产业和政策报告。",
+            descriptionEn: "Explore annual reports on AI research, industry and policy.",
             tags: ["年度报告", "行业洞察", "宏观趋势"],
             tagsEn: ["Annual Report", "Industry Insights", "Macro Trends"],
             url: "https://www.stateof.ai/",
@@ -5363,13 +5263,13 @@ const sitesData = {
             isRecommended: true
         },
         {
-            title: "AutoGen",
-            titleEn: "AutoGen",
-            description: "Microsoft AutoGen 框架文档，适合搭建 Python 多智能体对话、事件驱动与代码执行系统。",
-            descriptionEn: "Microsoft AutoGen framework docs for Python multi-agent conversations, event-driven systems and code execution.",
-            tags: ["AutoGen", "Multi-Agent", "Python"],
-            tagsEn: ["AutoGen", "Multi-Agent", "Python"],
-            url: "https://microsoft.github.io/autogen/stable/",
+            title: "Microsoft Agent Framework",
+            titleEn: "Microsoft Agent Framework",
+            description: "微软的智能体开发框架，提供从 AutoGen 迁移的参考。",
+            descriptionEn: "Build agents and explore migration from AutoGen.",
+            tags: ["AutoGen","智能体","微软"],
+            tagsEn: ["AutoGen","Agents","Microsoft"],
+            url: "https://learn.microsoft.com/en-us/agent-framework/overview/",
             subcategory: "tech_official_docs",
             isRecommended: true
         },
@@ -5862,35 +5762,35 @@ const sitesData = {
         {
             title: "PhotoCraft",
             titleEn: "PhotoCraft",
-            description: "图像编辑工具｜你早就上手的开源图像编辑器，熟悉的界面，打开就能用。 v0.23.1",
-            descriptionEn: "Image Editor | A familiar open-source image editor you already know how to use, ready to go from the first launch. v0.23.1 - Free & open source",
+            description: "图像编辑工具｜你早就上手的开源图像编辑器，熟悉的界面，打开就能用。 v0.24.6",
+            descriptionEn: "Image Editor | A familiar open-source image editor you already know how to use, ready to go from the first launch. v0.24.6 - Free & open source",
             tags: ["免费开源", "图形设计", "跨平台"],
             tagsEn: ["Free & Open Source", "Graphics", "Cross-platform"],
             url: "https://github.com/storytold/photocraft/releases/latest",
             subcategory: "craft_design",
             visitLabel: "查看发布页",
             visitLabelEn: "View Releases",
-            version: "v0.23.1",
+            version: "v0.24.6",
             downloads: [
                 {
                     label: "macOS",
                     labelEn: "macOS",
-                    url: "https://github.com/storytold/photocraft/releases/download/v0.23.1/photocraft-0.23.1-macos-universal.dmg"
+                    url: "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-macos-universal.dmg"
                 },
                 {
                     label: "Windows",
                     labelEn: "Windows",
-                    url: "https://github.com/storytold/photocraft/releases/download/v0.23.1/photocraft-0.23.1-windows-x64.msi"
+                    url: "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-windows-x64.msi"
                 },
                 {
                     label: "Linux",
                     labelEn: "Linux",
-                    url: "https://github.com/storytold/photocraft/releases/download/v0.23.1/photocraft-0.23.1-linux-x86_64.flatpak"
+                    url: "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-x86_64.flatpak"
                 },
                 {
                     label: "FreeBSD",
                     labelEn: "FreeBSD",
-                    url: "https://github.com/storytold/photocraft/releases/download/v0.23.1/photocraft-0.23.1-freebsd-x86_64.tar.gz"
+                    url: "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-freebsd-x86_64.tar.gz"
                 }
             ],
             docs: "https://craft.wiki/apps/photocraft/overview/",
@@ -5900,35 +5800,35 @@ const sitesData = {
         {
             title: "VectorCraft",
             titleEn: "VectorCraft",
-            description: "矢量图形设计工具｜纯 Rust 打造的快速矢量插画软件，钢笔、布尔运算、实时效果一应俱全。 v0.24.1 · 免费开源",
-            descriptionEn: "Vector Graphics Editor | A fast vector illustration app built entirely in Rust, with pen tools, boolean operations and live effects. v0.24.1 - Free & open source",
+            description: "矢量图形设计工具｜纯 Rust 打造的快速矢量插画软件，钢笔、布尔运算、实时效果一应俱全。 v0.25.3 · 免费开源",
+            descriptionEn: "Vector Graphics Editor | A fast vector illustration app built entirely in Rust, with pen tools, boolean operations and live effects. v0.25.3 - Free & open source",
             tags: ["免费开源", "图形设计", "跨平台"],
             tagsEn: ["Free & Open Source", "Graphics", "Cross-platform"],
             url: "https://github.com/storytold/vectorcraft/releases/latest",
             subcategory: "craft_design",
             visitLabel: "查看发布页",
             visitLabelEn: "View Releases",
-            version: "v0.24.1",
+            version: "v0.25.3",
             downloads: [
                 {
                     label: "macOS",
                     labelEn: "macOS",
-                    url: "https://github.com/storytold/vectorcraft/releases/download/v0.24.1/vectorcraft-0.24.1-macos-universal.dmg"
+                    url: "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-0.25.3-macos-universal.dmg"
                 },
                 {
                     label: "Windows",
                     labelEn: "Windows",
-                    url: "https://github.com/storytold/vectorcraft/releases/download/v0.24.1/vectorcraft-0.24.1-windows-x64.msi"
+                    url: "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-0.25.3-windows-x64.msi"
                 },
                 {
                     label: "Linux",
                     labelEn: "Linux",
-                    url: "https://github.com/storytold/vectorcraft/releases/download/v0.24.1/vectorcraft-0.24.1-linux-x86_64.flatpak"
+                    url: "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-0.25.3-linux-x86_64.flatpak"
                 },
                 {
                     label: "FreeBSD",
                     labelEn: "FreeBSD",
-                    url: "https://github.com/storytold/vectorcraft/releases/download/v0.24.1/vectorcraft-0.24.1-freebsd-x86_64.tar.gz"
+                    url: "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-0.25.3-freebsd-x86_64.tar.gz"
                 }
             ],
             docs: "https://craft.wiki/apps/vectorcraft/overview/",
@@ -5938,35 +5838,35 @@ const sitesData = {
         {
             title: "LightCraft",
             titleEn: "LightCraft",
-            description: "照片管理与 RAW 修图工具｜在自家电脑上运行的开源照片库与 RAW 显影工具。 v0.21.1",
-            descriptionEn: "Photo Manager & RAW Editor | An open-source photo library and RAW developer that runs on your own computer. v0.21.1 - Free & open source",
+            description: "照片管理与 RAW 修图工具｜在自家电脑上运行的开源照片库与 RAW 显影工具。 v0.22.0",
+            descriptionEn: "Photo Manager & RAW Editor | An open-source photo library and RAW developer that runs on your own computer. v0.22.0 - Free & open source",
             tags: ["免费开源", "图形设计", "跨平台"],
             tagsEn: ["Free & Open Source", "Graphics", "Cross-platform"],
             url: "https://github.com/storytold/lightcraft/releases/latest",
             subcategory: "craft_design",
             visitLabel: "查看发布页",
             visitLabelEn: "View Releases",
-            version: "v0.21.1",
+            version: "v0.22.0",
             downloads: [
                 {
                     label: "macOS",
                     labelEn: "macOS",
-                    url: "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-macos-universal.dmg"
+                    url: "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-macos-universal.dmg"
                 },
                 {
                     label: "Windows",
                     labelEn: "Windows",
-                    url: "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-windows-x64.msi"
+                    url: "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-windows-x64.msi"
                 },
                 {
                     label: "Linux",
                     labelEn: "Linux",
-                    url: "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-x86_64.flatpak"
+                    url: "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.flatpak"
                 },
                 {
                     label: "FreeBSD",
                     labelEn: "FreeBSD",
-                    url: "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-freebsd-x86_64.tar.gz"
+                    url: "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-freebsd-x86_64.tar.gz"
                 }
             ],
             docs: "https://craft.wiki/apps/lightcraft/overview/",
@@ -5976,35 +5876,35 @@ const sitesData = {
         {
             title: "DesignCraft",
             titleEn: "DesignCraft",
-            description: "页面排版与出版工具｜开源页面排版与出版软件，用 Rust 重新构建。 v0.20.1",
-            descriptionEn: "Page Layout & Publishing | Open-source page layout and publishing software, rebuilt in Rust. v0.20.1 - Free & open source",
+            description: "页面排版与出版工具｜开源页面排版与出版软件，用 Rust 重新构建。 v0.22.0",
+            descriptionEn: "Page Layout & Publishing | Open-source page layout and publishing software, rebuilt in Rust. v0.22.0 - Free & open source",
             tags: ["免费开源", "图形设计", "跨平台"],
             tagsEn: ["Free & Open Source", "Graphics", "Cross-platform"],
             url: "https://github.com/storytold/designcraft/releases/latest",
             subcategory: "craft_design",
             visitLabel: "查看发布页",
             visitLabelEn: "View Releases",
-            version: "v0.20.1",
+            version: "v0.22.0",
             downloads: [
                 {
                     label: "macOS",
                     labelEn: "macOS",
-                    url: "https://github.com/storytold/designcraft/releases/download/v0.20.1/designcraft-0.20.1-macos-universal.dmg"
+                    url: "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-macos-universal.dmg"
                 },
                 {
                     label: "Windows",
                     labelEn: "Windows",
-                    url: "https://github.com/storytold/designcraft/releases/download/v0.20.1/designcraft-0.20.1-windows-x64.msi"
+                    url: "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-windows-x64.msi"
                 },
                 {
                     label: "Linux",
                     labelEn: "Linux",
-                    url: "https://github.com/storytold/designcraft/releases/download/v0.20.1/designcraft-0.20.1-linux-x86_64.flatpak"
+                    url: "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.flatpak"
                 },
                 {
                     label: "FreeBSD",
                     labelEn: "FreeBSD",
-                    url: "https://github.com/storytold/designcraft/releases/download/v0.20.1/designcraft-0.20.1-freebsd-x86_64.tar.gz"
+                    url: "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-freebsd-x86_64.tar.gz"
                 }
             ],
             docs: "https://craft.wiki/apps/designcraft/overview/",
@@ -6014,35 +5914,35 @@ const sitesData = {
         {
             title: "FigCraft",
             titleEn: "FigCraft",
-            description: "界面设计与原型工具｜开源界面设计与原型制作工具，支持实时协作会话。 v0.18.1",
-            descriptionEn: "UI Design & Prototyping | Open-source UI design and prototyping tool with live collaboration sessions. v0.18.1 - Free & open source",
+            description: "界面设计与原型工具｜开源界面设计与原型制作工具，支持实时协作会话。 v0.20.0",
+            descriptionEn: "UI Design & Prototyping | Open-source UI design and prototyping tool with live collaboration sessions. v0.20.0 - Free & open source",
             tags: ["免费开源", "图形设计", "跨平台"],
             tagsEn: ["Free & Open Source", "Graphics", "Cross-platform"],
             url: "https://github.com/storytold/figcraft/releases/latest",
             subcategory: "craft_design",
             visitLabel: "查看发布页",
             visitLabelEn: "View Releases",
-            version: "v0.18.1",
+            version: "v0.20.0",
             downloads: [
                 {
                     label: "macOS",
                     labelEn: "macOS",
-                    url: "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-macos-universal.dmg"
+                    url: "https://github.com/storytold/figcraft/releases/download/v0.20.0/figcraft-0.20.0-macos-universal.dmg"
                 },
                 {
                     label: "Windows",
                     labelEn: "Windows",
-                    url: "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-windows-x64.msi"
+                    url: "https://github.com/storytold/figcraft/releases/download/v0.20.0/figcraft-0.20.0-windows-x64.msi"
                 },
                 {
                     label: "Linux",
                     labelEn: "Linux",
-                    url: "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-x86_64.flatpak"
+                    url: "https://github.com/storytold/figcraft/releases/download/v0.20.0/figcraft-0.20.0-linux-x86_64.flatpak"
                 },
                 {
                     label: "FreeBSD",
                     labelEn: "FreeBSD",
-                    url: "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-freebsd-x86_64.tar.gz"
+                    url: "https://github.com/storytold/figcraft/releases/download/v0.20.0/figcraft-0.20.0-freebsd-x86_64.tar.gz"
                 }
             ],
             docs: "https://craft.wiki/apps/figcraft/overview/",
@@ -6052,35 +5952,35 @@ const sitesData = {
         {
             title: "TextureCraft",
             titleEn: "TextureCraft",
-            description: "3D 纹理绘制工具｜开源 3D 纹理绘制软件，直接在模型上绘制贴图。 v0.6.1",
-            descriptionEn: "3D Texture Painting | Open-source 3D texture painting software - paint directly on the model. v0.6.1 - Free & open source",
+            description: "3D 纹理绘制工具｜开源 3D 纹理绘制软件，直接在模型上绘制贴图。 v0.7.3",
+            descriptionEn: "3D Texture Painting | Open-source 3D texture painting software - paint directly on the model. v0.7.3 - Free & open source",
             tags: ["免费开源", "图形设计", "跨平台"],
             tagsEn: ["Free & Open Source", "Graphics", "Cross-platform"],
             url: "https://github.com/storytold/texturecraft/releases/latest",
             subcategory: "craft_design",
             visitLabel: "查看发布页",
             visitLabelEn: "View Releases",
-            version: "v0.6.1",
+            version: "v0.7.3",
             downloads: [
                 {
                     label: "macOS",
                     labelEn: "macOS",
-                    url: "https://github.com/storytold/texturecraft/releases/download/v0.6.1/texturecraft-0.6.1-macos-universal.dmg"
+                    url: "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-macos-universal.dmg"
                 },
                 {
                     label: "Windows",
                     labelEn: "Windows",
-                    url: "https://github.com/storytold/texturecraft/releases/download/v0.6.1/texturecraft-0.6.1-windows-x64.msi"
+                    url: "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-windows-x64.msi"
                 },
                 {
                     label: "Linux",
                     labelEn: "Linux",
-                    url: "https://github.com/storytold/texturecraft/releases/download/v0.6.1/texturecraft-0.6.1-linux-x86_64.flatpak"
+                    url: "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.flatpak"
                 },
                 {
                     label: "FreeBSD",
                     labelEn: "FreeBSD",
-                    url: "https://github.com/storytold/texturecraft/releases/download/v0.6.1/texturecraft-0.6.1-freebsd-x86_64.tar.gz"
+                    url: "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-freebsd-x86_64.tar.gz"
                 }
             ],
             docs: "https://craft.wiki/apps/texturecraft/overview/",
@@ -6090,35 +5990,35 @@ const sitesData = {
         {
             title: "MaterialCraft",
             titleEn: "MaterialCraft",
-            description: "程序化材质制作工具｜基于节点的开源程序化材质编辑器。 v0.4.1",
-            descriptionEn: "Procedural Material Editor | A node-based, open-source procedural material editor. v0.4.1 - Free & open source",
+            description: "程序化材质制作工具｜基于节点的开源程序化材质编辑器。 v0.5.0",
+            descriptionEn: "Procedural Material Editor | A node-based, open-source procedural material editor. v0.5.0 - Free & open source",
             tags: ["免费开源", "图形设计", "跨平台"],
             tagsEn: ["Free & Open Source", "Graphics", "Cross-platform"],
             url: "https://github.com/storytold/materialcraft/releases/latest",
             subcategory: "craft_design",
             visitLabel: "查看发布页",
             visitLabelEn: "View Releases",
-            version: "v0.4.1",
+            version: "v0.5.0",
             downloads: [
                 {
                     label: "macOS",
                     labelEn: "macOS",
-                    url: "https://github.com/storytold/materialcraft/releases/download/v0.4.1/materialcraft-0.4.1-macos-universal.dmg"
+                    url: "https://github.com/storytold/materialcraft/releases/download/v0.5.0/materialcraft-0.5.0-macos-universal.dmg"
                 },
                 {
                     label: "Windows",
                     labelEn: "Windows",
-                    url: "https://github.com/storytold/materialcraft/releases/download/v0.4.1/materialcraft-0.4.1-windows-x64.msi"
+                    url: "https://github.com/storytold/materialcraft/releases/download/v0.5.0/materialcraft-0.5.0-windows-x64.msi"
                 },
                 {
                     label: "Linux",
                     labelEn: "Linux",
-                    url: "https://github.com/storytold/materialcraft/releases/download/v0.4.1/materialcraft-0.4.1-linux-x86_64.flatpak"
+                    url: "https://github.com/storytold/materialcraft/releases/download/v0.5.0/materialcraft-0.5.0-linux-x86_64.flatpak"
                 },
                 {
                     label: "FreeBSD",
                     labelEn: "FreeBSD",
-                    url: "https://github.com/storytold/materialcraft/releases/download/v0.4.1/materialcraft-0.4.1-freebsd-x86_64.tar.gz"
+                    url: "https://github.com/storytold/materialcraft/releases/download/v0.5.0/materialcraft-0.5.0-freebsd-x86_64.tar.gz"
                 }
             ],
             docs: "https://craft.wiki/apps/materialcraft/overview/",
@@ -6128,35 +6028,35 @@ const sitesData = {
         {
             title: "FilmCraft",
             titleEn: "FilmCraft",
-            description: "视频剪辑工具｜专业级开源视频剪辑软件，从零用 Rust 重写。 v0.20.1",
-            descriptionEn: "Video Editor | A professional-grade open-source video editor rewritten from scratch in Rust. v0.20.1 - Free & open source",
+            description: "视频剪辑工具｜专业级开源视频剪辑软件，从零用 Rust 重写。 v0.21.1",
+            descriptionEn: "Video Editor | A professional-grade open-source video editor rewritten from scratch in Rust. v0.21.1 - Free & open source",
             tags: ["免费开源", "视频剪辑", "跨平台"],
             tagsEn: ["Free & Open Source", "Video", "Cross-platform"],
             url: "https://github.com/storytold/filmcraft/releases/latest",
             subcategory: "craft_video",
             visitLabel: "查看发布页",
             visitLabelEn: "View Releases",
-            version: "v0.20.1",
+            version: "v0.21.1",
             downloads: [
                 {
                     label: "macOS",
                     labelEn: "macOS",
-                    url: "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-macos-universal.dmg"
+                    url: "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-macos-universal.dmg"
                 },
                 {
                     label: "Windows",
                     labelEn: "Windows",
-                    url: "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-windows-x64.msi"
+                    url: "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-windows-x64.msi"
                 },
                 {
                     label: "Linux",
                     labelEn: "Linux",
-                    url: "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-x86_64.flatpak"
+                    url: "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-linux-x86_64.flatpak"
                 },
                 {
                     label: "FreeBSD",
                     labelEn: "FreeBSD",
-                    url: "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-freebsd-x86_64.tar.gz"
+                    url: "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-freebsd-x86_64.tar.gz"
                 }
             ],
             docs: "https://craft.wiki/apps/filmcraft/overview/",
@@ -6166,35 +6066,35 @@ const sitesData = {
         {
             title: "EffectCraft",
             titleEn: "EffectCraft",
-            description: "动态图形与视觉特效工具｜开源动态图形与视觉特效制作软件。 v0.24.1",
-            descriptionEn: "Motion Graphics & VFX | Open-source motion graphics and visual effects software. v0.24.1 - Free & open source",
+            description: "动态图形与视觉特效工具｜开源动态图形与视觉特效制作软件。 v0.26.0",
+            descriptionEn: "Motion Graphics & VFX | Open-source motion graphics and visual effects software. v0.26.0 - Free & open source",
             tags: ["免费开源", "视频剪辑", "跨平台"],
             tagsEn: ["Free & Open Source", "Video", "Cross-platform"],
             url: "https://github.com/storytold/effectcraft/releases/latest",
             subcategory: "craft_video",
             visitLabel: "查看发布页",
             visitLabelEn: "View Releases",
-            version: "v0.24.1",
+            version: "v0.26.0",
             downloads: [
                 {
                     label: "macOS",
                     labelEn: "macOS",
-                    url: "https://github.com/storytold/effectcraft/releases/download/v0.24.1/effectcraft-0.24.1-macos-universal.dmg"
+                    url: "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-macos-universal.dmg"
                 },
                 {
                     label: "Windows",
                     labelEn: "Windows",
-                    url: "https://github.com/storytold/effectcraft/releases/download/v0.24.1/effectcraft-0.24.1-windows-x64.msi"
+                    url: "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-windows-x64.msi"
                 },
                 {
                     label: "Linux",
                     labelEn: "Linux",
-                    url: "https://github.com/storytold/effectcraft/releases/download/v0.24.1/effectcraft-0.24.1-linux-x86_64.flatpak"
+                    url: "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.flatpak"
                 },
                 {
                     label: "FreeBSD",
                     labelEn: "FreeBSD",
-                    url: "https://github.com/storytold/effectcraft/releases/download/v0.24.1/effectcraft-0.24.1-freebsd-x86_64.tar.gz"
+                    url: "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-freebsd-x86_64.tar.gz"
                 }
             ],
             docs: "https://craft.wiki/apps/effectcraft/overview/",
@@ -6204,35 +6104,35 @@ const sitesData = {
         {
             title: "AniCraft",
             titleEn: "AniCraft",
-            description: "2D 矢量动画制作工具｜纯 Rust 打造的开源 2D 矢量动画软件。 v0.2.1",
-            descriptionEn: "2D Vector Animation | An open-source 2D vector animation tool built in pure Rust. v0.2.1 - Free & open source",
+            description: "2D 矢量动画制作工具｜纯 Rust 打造的开源 2D 矢量动画软件。 v0.3.0",
+            descriptionEn: "2D Vector Animation | An open-source 2D vector animation tool built in pure Rust. v0.3.0 - Free & open source",
             tags: ["免费开源", "视频剪辑", "跨平台"],
             tagsEn: ["Free & Open Source", "Video", "Cross-platform"],
             url: "https://github.com/storytold/anicraft/releases/latest",
             subcategory: "craft_video",
             visitLabel: "查看发布页",
             visitLabelEn: "View Releases",
-            version: "v0.2.1",
+            version: "v0.3.0",
             downloads: [
                 {
                     label: "macOS",
                     labelEn: "macOS",
-                    url: "https://github.com/storytold/anicraft/releases/download/v0.2.1/anicraft-0.2.1-macos-universal.dmg"
+                    url: "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-macos-universal.dmg"
                 },
                 {
                     label: "Windows",
                     labelEn: "Windows",
-                    url: "https://github.com/storytold/anicraft/releases/download/v0.2.1/anicraft-0.2.1-windows-x64.msi"
+                    url: "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-windows-x64.msi"
                 },
                 {
                     label: "Linux",
                     labelEn: "Linux",
-                    url: "https://github.com/storytold/anicraft/releases/download/v0.2.1/anicraft-0.2.1-linux-x86_64.flatpak"
+                    url: "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-x86_64.flatpak"
                 },
                 {
                     label: "FreeBSD",
                     labelEn: "FreeBSD",
-                    url: "https://github.com/storytold/anicraft/releases/download/v0.2.1/anicraft-0.2.1-freebsd-x86_64.tar.gz"
+                    url: "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-freebsd-x86_64.tar.gz"
                 }
             ],
             docs: "https://craft.wiki/apps/anicraft/overview/",
@@ -6242,35 +6142,35 @@ const sitesData = {
         {
             title: "SoundCraft",
             titleEn: "SoundCraft",
-            description: "数字音频工作站｜专业录音、剪辑与混音，纯 Rust 实现。 v0.20.1 · 免费开源",
-            descriptionEn: "Digital Audio Workstation | Professional recording, editing and mixing, implemented in pure Rust. v0.20.1 - Free & open source",
+            description: "数字音频工作站｜专业录音、剪辑与混音，纯 Rust 实现。 v0.21.0 · 免费开源",
+            descriptionEn: "Digital Audio Workstation | Professional recording, editing and mixing, implemented in pure Rust. v0.21.0 - Free & open source",
             tags: ["免费开源", "音频", "跨平台"],
             tagsEn: ["Free & Open Source", "Audio", "Cross-platform"],
             url: "https://github.com/storytold/soundcraft/releases/latest",
             subcategory: "craft_audio",
             visitLabel: "查看发布页",
             visitLabelEn: "View Releases",
-            version: "v0.20.1",
+            version: "v0.21.0",
             downloads: [
                 {
                     label: "macOS",
                     labelEn: "macOS",
-                    url: "https://github.com/storytold/soundcraft/releases/download/v0.20.1/soundcraft-0.20.1-macos-universal.dmg"
+                    url: "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-macos-universal.dmg"
                 },
                 {
                     label: "Windows",
                     labelEn: "Windows",
-                    url: "https://github.com/storytold/soundcraft/releases/download/v0.20.1/soundcraft-0.20.1-windows-x64.msi"
+                    url: "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-windows-x64.msi"
                 },
                 {
                     label: "Linux",
                     labelEn: "Linux",
-                    url: "https://github.com/storytold/soundcraft/releases/download/v0.20.1/soundcraft-0.20.1-linux-x86_64.flatpak"
+                    url: "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-linux-x86_64.flatpak"
                 },
                 {
                     label: "FreeBSD",
                     labelEn: "FreeBSD",
-                    url: "https://github.com/storytold/soundcraft/releases/download/v0.20.1/soundcraft-0.20.1-freebsd-x86_64.tar.gz"
+                    url: "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-freebsd-x86_64.tar.gz"
                 }
             ],
             docs: "https://craft.wiki/apps/soundcraft/overview/",
@@ -6280,35 +6180,35 @@ const sitesData = {
         {
             title: "CADCraft",
             titleEn: "CADCraft",
-            description: "计算机辅助设计与制图工具｜快速、开源的计算机辅助设计与工程制图软件。 v0.20.1",
-            descriptionEn: "CAD & Drafting | A fast, open-source computer-aided design and engineering drafting tool. v0.20.1 - Free & open source",
+            description: "计算机辅助设计与制图工具｜快速、开源的计算机辅助设计与工程制图软件。 v0.21.0",
+            descriptionEn: "CAD & Drafting | A fast, open-source computer-aided design and engineering drafting tool. v0.21.0 - Free & open source",
             tags: ["免费开源", "CAD", "跨平台"],
             tagsEn: ["Free & Open Source", "CAD", "Cross-platform"],
             url: "https://github.com/storytold/cadcraft/releases/latest",
             subcategory: "craft_cad",
             visitLabel: "查看发布页",
             visitLabelEn: "View Releases",
-            version: "v0.20.1",
+            version: "v0.21.0",
             downloads: [
                 {
                     label: "macOS",
                     labelEn: "macOS",
-                    url: "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-macos-universal.dmg"
+                    url: "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-macos-universal.dmg"
                 },
                 {
                     label: "Windows",
                     labelEn: "Windows",
-                    url: "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-windows-x64.msi"
+                    url: "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-windows-x64.msi"
                 },
                 {
                     label: "Linux",
                     labelEn: "Linux",
-                    url: "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-x86_64.flatpak"
+                    url: "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.flatpak"
                 },
                 {
                     label: "FreeBSD",
                     labelEn: "FreeBSD",
-                    url: "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-freebsd-x86_64.tar.gz"
+                    url: "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-freebsd-x86_64.tar.gz"
                 }
             ],
             docs: "https://craft.wiki/apps/cadcraft/overview/",
@@ -6318,35 +6218,35 @@ const sitesData = {
         {
             title: "WordCraft",
             titleEn: "WordCraft",
-            description: "文字处理工具｜快速、开源的文档写作与排版软件。 v0.18.1",
-            descriptionEn: "Word Processor | A fast, open-source document writing and layout tool. v0.18.1 - Free & open source",
+            description: "文字处理工具｜快速、开源的文档写作与排版软件。 v0.21.0",
+            descriptionEn: "Word Processor | A fast, open-source document writing and layout tool. v0.21.0 - Free & open source",
             tags: ["免费开源", "办公", "跨平台"],
             tagsEn: ["Free & Open Source", "Office", "Cross-platform"],
             url: "https://github.com/storytold/wordcraft/releases/latest",
             subcategory: "craft_office",
             visitLabel: "查看发布页",
             visitLabelEn: "View Releases",
-            version: "v0.18.1",
+            version: "v0.21.0",
             downloads: [
                 {
                     label: "macOS",
                     labelEn: "macOS",
-                    url: "https://github.com/storytold/wordcraft/releases/download/v0.18.1/wordcraft-0.18.1-macos-universal.dmg"
+                    url: "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-macos-universal.dmg"
                 },
                 {
                     label: "Windows",
                     labelEn: "Windows",
-                    url: "https://github.com/storytold/wordcraft/releases/download/v0.18.1/wordcraft-0.18.1-windows-x64.msi"
+                    url: "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-windows-x64.msi"
                 },
                 {
                     label: "Linux",
                     labelEn: "Linux",
-                    url: "https://github.com/storytold/wordcraft/releases/download/v0.18.1/wordcraft-0.18.1-linux-x86_64.flatpak"
+                    url: "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-linux-x86_64.flatpak"
                 },
                 {
                     label: "FreeBSD",
                     labelEn: "FreeBSD",
-                    url: "https://github.com/storytold/wordcraft/releases/download/v0.18.1/wordcraft-0.18.1-freebsd-x86_64.tar.gz"
+                    url: "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-freebsd-x86_64.tar.gz"
                 }
             ],
             docs: "https://craft.wiki/apps/wordcraft/overview/",
@@ -6356,35 +6256,35 @@ const sitesData = {
         {
             title: "GridCraft",
             titleEn: "GridCraft",
-            description: "电子表格与数据分析工具｜开源电子表格与数据分析工具。 v0.19.1",
-            descriptionEn: "Spreadsheet & Data Analysis | An open-source spreadsheet and data analysis tool. v0.19.1 - Free & open source",
+            description: "电子表格与数据分析工具｜开源电子表格与数据分析工具。 v0.20.0",
+            descriptionEn: "Spreadsheet & Data Analysis | An open-source spreadsheet and data analysis tool. v0.20.0 - Free & open source",
             tags: ["免费开源", "办公", "跨平台"],
             tagsEn: ["Free & Open Source", "Office", "Cross-platform"],
             url: "https://github.com/storytold/gridcraft/releases/latest",
             subcategory: "craft_office",
             visitLabel: "查看发布页",
             visitLabelEn: "View Releases",
-            version: "v0.19.1",
+            version: "v0.20.0",
             downloads: [
                 {
                     label: "macOS",
                     labelEn: "macOS",
-                    url: "https://github.com/storytold/gridcraft/releases/download/v0.19.1/gridcraft-0.19.1-macos-universal.dmg"
+                    url: "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-macos-universal.dmg"
                 },
                 {
                     label: "Windows",
                     labelEn: "Windows",
-                    url: "https://github.com/storytold/gridcraft/releases/download/v0.19.1/gridcraft-0.19.1-windows-x64.msi"
+                    url: "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-windows-x64.msi"
                 },
                 {
                     label: "Linux",
                     labelEn: "Linux",
-                    url: "https://github.com/storytold/gridcraft/releases/download/v0.19.1/gridcraft-0.19.1-linux-x86_64.flatpak"
+                    url: "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-linux-x86_64.flatpak"
                 },
                 {
                     label: "FreeBSD",
                     labelEn: "FreeBSD",
-                    url: "https://github.com/storytold/gridcraft/releases/download/v0.19.1/gridcraft-0.19.1-freebsd-x86_64.tar.gz"
+                    url: "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-freebsd-x86_64.tar.gz"
                 }
             ],
             docs: "https://craft.wiki/apps/gridcraft/overview/",
@@ -6394,35 +6294,35 @@ const sitesData = {
         {
             title: "DeckCraft",
             titleEn: "DeckCraft",
-            description: "演示文稿与幻灯片工具｜制作并演示动态幻灯片演示文稿。 v0.18.1 · 免费开源",
-            descriptionEn: "Presentations & Slides | Create and present dynamic slide decks. v0.18.1 - Free & open source",
+            description: "演示文稿与幻灯片工具｜制作并演示动态幻灯片演示文稿。 v0.20.0 · 免费开源",
+            descriptionEn: "Presentations & Slides | Create and present dynamic slide decks. v0.20.0 - Free & open source",
             tags: ["免费开源", "办公", "跨平台"],
             tagsEn: ["Free & Open Source", "Office", "Cross-platform"],
             url: "https://github.com/storytold/deckcraft/releases/latest",
             subcategory: "craft_office",
             visitLabel: "查看发布页",
             visitLabelEn: "View Releases",
-            version: "v0.18.1",
+            version: "v0.20.0",
             downloads: [
                 {
                     label: "macOS",
                     labelEn: "macOS",
-                    url: "https://github.com/storytold/deckcraft/releases/download/v0.18.1/deckcraft-0.18.1-macos-universal.dmg"
+                    url: "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-macos-universal.dmg"
                 },
                 {
                     label: "Windows",
                     labelEn: "Windows",
-                    url: "https://github.com/storytold/deckcraft/releases/download/v0.18.1/deckcraft-0.18.1-windows-x64.msi"
+                    url: "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-windows-x64.msi"
                 },
                 {
                     label: "Linux",
                     labelEn: "Linux",
-                    url: "https://github.com/storytold/deckcraft/releases/download/v0.18.1/deckcraft-0.18.1-linux-x86_64.flatpak"
+                    url: "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.flatpak"
                 },
                 {
                     label: "FreeBSD",
                     labelEn: "FreeBSD",
-                    url: "https://github.com/storytold/deckcraft/releases/download/v0.18.1/deckcraft-0.18.1-freebsd-x86_64.tar.gz"
+                    url: "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-freebsd-x86_64.tar.gz"
                 }
             ],
             docs: "https://craft.wiki/apps/deckcraft/overview/",
@@ -6432,35 +6332,35 @@ const sitesData = {
         {
             title: "PdfCraft",
             titleEn: "PdfCraft",
-            description: "PDF 工作台｜阅读、整理、合并、拆分与加密 PDF 的开源工作台。 v0.21.1",
-            descriptionEn: "PDF Workbench | An open-source workbench to read, organize, merge, split and encrypt PDFs. v0.21.1 - Free & open source",
+            description: "PDF 工作台｜阅读、整理、合并、拆分与加密 PDF 的开源工作台。 v0.23.2",
+            descriptionEn: "PDF Workbench | An open-source workbench to read, organize, merge, split and encrypt PDFs. v0.23.2 - Free & open source",
             tags: ["免费开源", "办公", "跨平台"],
             tagsEn: ["Free & Open Source", "Office", "Cross-platform"],
             url: "https://github.com/storytold/pdfcraft/releases/latest",
             subcategory: "craft_office",
             visitLabel: "查看发布页",
             visitLabelEn: "View Releases",
-            version: "v0.21.1",
+            version: "v0.23.2",
             downloads: [
                 {
                     label: "macOS",
                     labelEn: "macOS",
-                    url: "https://github.com/storytold/pdfcraft/releases/download/v0.21.1/pdfcraft-0.21.1-macos-universal.dmg"
+                    url: "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-macos-universal.dmg"
                 },
                 {
                     label: "Windows",
                     labelEn: "Windows",
-                    url: "https://github.com/storytold/pdfcraft/releases/download/v0.21.1/pdfcraft-0.21.1-windows-x64.msi"
+                    url: "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-windows-x64.msi"
                 },
                 {
                     label: "Linux",
                     labelEn: "Linux",
-                    url: "https://github.com/storytold/pdfcraft/releases/download/v0.21.1/pdfcraft-0.21.1-linux-x86_64.flatpak"
+                    url: "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.flatpak"
                 },
                 {
                     label: "FreeBSD",
                     labelEn: "FreeBSD",
-                    url: "https://github.com/storytold/pdfcraft/releases/download/v0.21.1/pdfcraft-0.21.1-freebsd-x86_64.tar.gz"
+                    url: "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-freebsd-x86_64.tar.gz"
                 }
             ],
             docs: "https://craft.wiki/apps/pdfcraft/overview/",
@@ -6470,35 +6370,35 @@ const sitesData = {
         {
             title: "Craft Anything",
             titleEn: "Craft Anything",
-            description: "软件探索与创作工具｜探索软件是怎么运作的，并动手做出属于自己的版本。 v0.6.1 · 免费开源",
-            descriptionEn: "Software Exploration & Creation | See how software works, then build your own version. v0.6.1 - Free & open source",
+            description: "软件探索与创作工具｜探索软件是怎么运作的，并动手做出属于自己的版本。 v0.7.0 · 免费开源",
+            descriptionEn: "Software Exploration & Creation | See how software works, then build your own version. v0.7.0 - Free & open source",
             tags: ["免费开源", "开发工具", "跨平台"],
             tagsEn: ["Free & Open Source", "Developer", "Cross-platform"],
             url: "https://github.com/storytold/craft-anything/releases/latest",
             subcategory: "craft_dev",
             visitLabel: "查看发布页",
             visitLabelEn: "View Releases",
-            version: "v0.6.1",
+            version: "v0.7.0",
             downloads: [
                 {
                     label: "macOS",
                     labelEn: "macOS",
-                    url: "https://github.com/storytold/craft-anything/releases/download/v0.6.1/craft-anything-0.6.1-macos-universal.dmg"
+                    url: "https://github.com/storytold/craft-anything/releases/download/v0.7.0/craft-anything-0.7.0-macos-universal.dmg"
                 },
                 {
                     label: "Windows",
                     labelEn: "Windows",
-                    url: "https://github.com/storytold/craft-anything/releases/download/v0.6.1/craft-anything-0.6.1-windows-x64.msi"
+                    url: "https://github.com/storytold/craft-anything/releases/download/v0.7.0/craft-anything-0.7.0-windows-x64.msi"
                 },
                 {
                     label: "Linux",
                     labelEn: "Linux",
-                    url: "https://github.com/storytold/craft-anything/releases/download/v0.6.1/craft-anything-0.6.1-linux-x86_64.flatpak"
+                    url: "https://github.com/storytold/craft-anything/releases/download/v0.7.0/craft-anything-0.7.0-linux-x86_64.flatpak"
                 },
                 {
                     label: "FreeBSD",
                     labelEn: "FreeBSD",
-                    url: "https://github.com/storytold/craft-anything/releases/download/v0.6.1/craft-anything-0.6.1-freebsd-x86_64.tar.gz"
+                    url: "https://github.com/storytold/craft-anything/releases/download/v0.7.0/craft-anything-0.7.0-freebsd-x86_64.tar.gz"
                 }
             ],
             docs: "https://craft.wiki/apps/craft-anything/overview/",
@@ -6699,17 +6599,6 @@ const aiSearchData = [
         tagsEn: ["Academic", "Scholars", "Chinese"],
         subcategory: "academic_search",
         needsMagic: false
-    },
-    {
-        name: "Phind",
-        nameEn: "Phind",
-        description: "面向开发者的 AI 搜索，用来查编程问题。",
-        descriptionEn: "Developer AI search for programming questions.",
-        url: "https://www.phind.com/",
-        tags: ["编程", "开发者", "搜索"],
-        tagsEn: ["Programming", "Developers", "Search"],
-        subcategory: "programming_search",
-        needsMagic: true
     },
     {
         name: "Exa",
