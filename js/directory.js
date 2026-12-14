@@ -514,6 +514,12 @@
         craft_third: '社区',
       };
   Object.assign(sub, {
+    media_cn: tr('国内社媒', 'China social'),
+    media_tiktok: tr('TikTok 电商', 'TikTok Shop'),
+    media_api: tr('社媒数据 API', 'Social data APIs'),
+    media_voice: tr('达人与舆情', 'Creators & listening'),
+    instagram_download: tr('Instagram 下载', 'Instagram downloads'),
+    seller_skills: tr('跨境电商 Skills', 'Ecommerce skills'),
     email_archive: tr('营销邮件库', 'Email archives'),
     collections: tr('开放馆藏', 'Museum collections'),
     crowdfunding: tr('众筹新品', 'Crowdfunding'),
@@ -765,15 +771,38 @@
     });
   }
   const latestDate = data.reduce((date, a) => (a.item.added > date ? a.item.added : date), '');
+  // Include existing cards in the social data view without duplicating their destinations.
+  const mediaGroups = {
+    new_chan: 'media_cn',
+    new_same: 'media_cn',
+    new_kalo: 'media_tiktok',
+    shop_fastmoss: 'media_tiktok',
+    shop_modash: 'media_voice',
+    shop_upfluence: 'media_voice',
+    shop_grin: 'media_voice',
+    shop_creatoriq: 'media_voice',
+    shop_oxylabs: 'media_api',
+    'www.qian-gua.com': 'media_cn',
+    'www.feigua.cn': 'media_cn',
+  };
+  const mediaCards = data.flatMap((a) => {
+    const s =
+      mediaGroups[a.item.id] ||
+      (a.s === 'resource_social_data'
+        ? mediaGroups[new URL(a.u).hostname] || 'media_api'
+        : ['media_cn', 'media_tiktok', 'media_api', 'media_voice'].includes(a.s)
+          ? a.s
+          : '');
+    return s ? [{ ...a, s }] : [];
+  });
   const inCat = (c) =>
-    unique(
-      data.filter(
-        (a) =>
-          c === 'all' ||
-          (c === 'latest' && latestDate && a.item.added === latestDate) ||
-          (c === 'media' ? a.s === 'resource_social_data' : a.c === c),
-      ),
-    );
+    c === 'media'
+      ? unique(mediaCards)
+      : unique(
+          data.filter(
+            (a) => c === 'all' || (c === 'latest' && latestDate && a.item.added === latestDate) || a.c === c,
+          ),
+        );
   const byKey = (key) => data.find((a) => a.item.id === key || a.u === key);
   const sellerPicks = [
     'https://www.1688.com/',
@@ -1133,7 +1162,12 @@
       ) +
       block(
         'github_repos',
-        ['find-skills', 'frontend-design', 'stop-slop', 'dbskill']
+        [
+          tr('亚马逊选品', 'amazon-product-research'),
+          tr('跨境市场分析', 'cross-border-ecommerce'),
+          tr('Shopify 开店与开发', 'shopify'),
+          tr('落地页转化优化', 'cro'),
+        ]
           .map((n) => find('github_repos', n))
           .slice(0, width),
       ) +
