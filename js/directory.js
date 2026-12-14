@@ -514,6 +514,14 @@
         craft_third: '社区',
       };
   Object.assign(sub, {
+    profiles: tr('品牌与商家档案', 'Business profiles'),
+    media_pr: tr('记者采访与公关', 'Digital PR'),
+    press: tr('新闻稿分发', 'Press releases'),
+    publishing: tr('内容专栏', 'Publishing'),
+    guest_posts: tr('客座投稿与外链', 'Guest posts & outreach'),
+    freelance: tr('海外自由职业', 'Freelance services'),
+    virtual_assistant: tr('远程助理', 'Virtual assistants'),
+    local_freelance: tr('国内兼职与外包', 'Freelance in China'),
     performance: tr('性能与无障碍', 'Performance & accessibility'),
     privacy: tr('隐私与同意管理', 'Privacy & consent'),
     geo: tr('GEO 与 AI 搜索', 'GEO & AI search'),
