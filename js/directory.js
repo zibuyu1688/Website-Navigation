@@ -226,17 +226,39 @@
     recent: ['最近使用', 'history'],
     latest: [tr('近期收录', 'New arrivals'), 'spark'],
     seller_hubs: [tr('商家后台', 'Seller centers'), 'store'],
+    ecommerce: [tr('平台前台与入驻', 'Marketplaces'), 'bag'],
     sourcing: [tr('选品与货源', 'Sourcing'), 'trend'],
     ip: [tr('专利与商标', 'Patents & marks'), 'shield'],
+    compliance: [tr('关税、条码与合规', 'Trade compliance'), 'file'],
+    website: [tr('独立站搭建', 'Store builders'), 'globe'],
+    hosting: [tr('域名与服务器', 'Domains & hosting'), 'code'],
+    traffic: [tr('SEO 与 GEO', 'SEO & GEO'), 'search'],
+    insights: [tr('网站分析与转化', 'Web analytics'), 'trend'],
     ecommerce_zone: [tr('商品图与文案', 'Product content'), 'picture'],
-    marketing: [tr('广告与推广', 'Advertising'), 'megaphone'],
-    customer: [tr('客服与复购', 'CRM & loyalty'), 'chat'],
-    fulfillment: [tr('订单与物流', 'Orders & shipping'), 'truck'],
-    finance: [tr('收款与利润', 'Payments & profit'), 'wallet'],
-    compliance: [tr('关税与合规', 'Trade compliance'), 'file'],
-    ecommerce: [tr('电商平台', 'Marketplaces'), 'bag'],
-    website: [tr('独立站与 SEO', 'Stores & SEO'), 'globe'],
+    assets: [tr('设计素材与样机', 'Creative assets'), 'design'],
     media: [tr('社媒数据', 'Social data'), 'social'],
+    marketing: [tr('广告与营销日历', 'Ads & calendars'), 'megaphone'],
+    partners: [tr('达人与联盟分销', 'Creators & affiliates'), 'social'],
+    publicity: [tr('品牌公关与外链', 'PR & outreach'), 'file'],
+    social: [tr('社交平台与问答', 'Social & forums'), 'chat'],
+    customer: [tr('客服与复购', 'CRM & retention'), 'chat'],
+    fulfillment: [tr('订单、ERP 与物流', 'ERP & shipping'), 'truck'],
+    finance: [tr('收款、利润与风控', 'Payments & profit'), 'wallet'],
+    accounts: [tr('店铺浏览器与网络', 'Browsers & proxies'), 'globe'],
+    contact: [tr('邮箱与通信', 'Email & phone'), 'chat'],
+    hiring: [tr('团队与外包', 'Teams & hiring'), 'social'],
+    resources: [tr('电商学习与资讯', 'Seller education'), 'book'],
+    discovery: [tr('搜索与在线工具', 'Search & utilities'), 'search'],
+    video_downloads: [tr('视频与图片下载', 'Media downloads'), 'download'],
+    agents: [tr('AI 办公助手', 'AI assistants'), 'spark'],
+    notes: [tr('云笔记与知识库', 'Notes & wikis'), 'book'],
+    documents: [tr('协作文档与表格', 'Docs & tables'), 'file'],
+    drives: [tr('云盘与同步', 'Cloud storage'), 'box'],
+    diagrams: [tr('白板、原型与导图', 'Boards & diagrams'), 'design'],
+    desktop: [tr('截图、PDF 与效率', 'Desktop & PDF'), 'box'],
+    translate: [tr('翻译与本地化', 'Translation'), 'globe'],
+    meetings: [tr('会议与转写', 'Meetings'), 'audio'],
+    models: [tr('模型、评测与订阅', 'AI models & plans'), 'spark'],
     ai_chat: ['AI 语言与对话', 'chat'],
     ai_writing: ['AI 写作工具', 'pen'],
     ai_image: ['AI 视觉创作', 'picture'],
@@ -246,12 +268,9 @@
     ai_coding: ['AI 编程与自动化', 'code'],
     ai_prompts: ['AI 提示词', 'idea'],
     ai_search: ['AI 搜索', 'search'],
-    social: ['社交平台', 'social'],
-    resources: ['资源导引', 'book'],
     tech_blog: ['技术实战', 'code'],
     craft_apps: ['开源创作软件', 'box'],
     github_repos: ['GitHub 开源精选', 'code'],
-    video_downloads: ['视频下载', 'download'],
     saved: ['我的收藏', 'star'],
     results: ['搜索结果', 'search'],
   };
@@ -269,12 +288,9 @@
       ai_coding: 'AI coding',
       ai_prompts: 'AI prompts',
       ai_search: 'AI search',
-      social: 'Social media',
-      resources: 'Resources',
       tech_blog: 'Technical guides',
       craft_apps: 'Open-source apps',
       github_repos: 'GitHub Picks',
-      video_downloads: 'Video downloads',
       saved: 'Favorites',
       results: 'Search results',
     }))
@@ -514,6 +530,39 @@
         craft_third: '社区',
       };
   Object.assign(sub, {
+    cn_agents: tr('国内办公助手', 'China assistants'),
+    global_agents: tr('海外办公助手', 'Global assistants'),
+    agent_build: tr('智能体搭建', 'Agent builders'),
+    wiki: tr('知识库', 'Team wikis'),
+    local_notes: tr('本地与双链', 'Local notes'),
+    quick_notes: tr('随手记', 'Quick notes'),
+    cloud_notes: tr('云笔记', 'Cloud notes'),
+    shared_docs: tr('在线文档', 'Online docs'),
+    tables: tr('多维表格', 'Databases'),
+    cn_drives: tr('国内云盘', 'China storage'),
+    global_drives: tr('海外云盘', 'Global storage'),
+    prototype: tr('原型设计', 'Prototypes'),
+    board: tr('协作白板', 'Whiteboards'),
+    flow: tr('流程与导图', 'Diagrams'),
+    screenshots: tr('截图与贴图', 'Screenshots'),
+    launcher: tr('效率启动器', 'Launchers'),
+    pdf_tools: tr('PDF 处理', 'PDF tools'),
+    bilingual: tr('网页与 PDF 双语', 'Bilingual reading'),
+    text_translate: tr('文本与文档', 'Text & documents'),
+    dictionary: tr('划词与词典', 'Dictionaries'),
+    localization: tr('文案本地化', 'Localization'),
+    schedule: tr('会议预约', 'Scheduling'),
+    transcript: tr('转写与字幕', 'Transcription'),
+    conference: tr('视频会议', 'Video meetings'),
+    site_builder: tr('建站系统', 'Store platforms'),
+    registration: tr('域名注册', 'Registrars'),
+    resale: tr('域名交易', 'Domain marketplaces'),
+    lookup: tr('域名查询', 'Domain lookup'),
+    registries: tr('注册局', 'Registries'),
+    benchmarks: tr('模型评测', 'Benchmarks'),
+    resource_product_research: tr('产品与营收研究', 'Product research'),
+    misc_download: tr('视频工具', 'Video tools'),
+    backlink_submit: tr('站长与收录', 'Webmaster tools'),
     media_cn: tr('国内社媒', 'China social'),
     media_tiktok: tr('TikTok 电商', 'TikTok Shop'),
     media_api: tr('社媒数据 API', 'Social data APIs'),
@@ -725,6 +774,134 @@
     'leonardo.ai': 'favicon/Leonardo.AI.svg',
   };
   const localIcons = typeof siteIcons === 'undefined' ? {} : siteIcons;
+  // Include existing cards in the social data view without duplicating their destinations.
+  const mediaGroups = {
+    new_chan: 'media_cn',
+    new_same: 'media_cn',
+    new_kalo: 'media_tiktok',
+    shop_fastmoss: 'media_tiktok',
+    shop_modash: 'media_voice',
+    shop_upfluence: 'media_voice',
+    shop_grin: 'media_voice',
+    shop_creatoriq: 'media_voice',
+    shop_oxylabs: 'media_api',
+    'www.qian-gua.com': 'media_cn',
+    'www.feigua.cn': 'media_cn',
+  };
+  const sections = [
+    [tr('开店与选品', 'Selling & sourcing'), ['seller_hubs', 'ecommerce', 'sourcing', 'ip', 'compliance']],
+    [tr('独立站与增长', 'Online stores'), ['website', 'hosting', 'traffic', 'insights']],
+    [
+      tr('商品与营销', 'Content & marketing'),
+      ['ecommerce_zone', 'assets', 'media', 'marketing', 'partners', 'publicity', 'social'],
+    ],
+    [tr('交易与履约', 'Sales & fulfillment'), ['customer', 'fulfillment', 'finance']],
+    [
+      tr('运营与协作', 'Operations'),
+      ['accounts', 'contact', 'hiring', 'resources', 'discovery', 'video_downloads'],
+    ],
+    [
+      tr('办公与知识管理', 'Office & knowledge'),
+      ['agents', 'notes', 'documents', 'drives', 'diagrams', 'desktop', 'translate', 'meetings'],
+    ],
+    [
+      tr('AI 创作与效率', 'AI tools'),
+      [
+        'models',
+        'ai_chat',
+        'ai_writing',
+        'ai_image',
+        'ai_video',
+        'ai_audio',
+        'ai_design',
+        'ai_coding',
+        'ai_prompts',
+        'ai_search',
+      ],
+    ],
+    [tr('开发与开源', 'Development'), ['github_repos', 'tech_blog', 'craft_apps']],
+  ];
+  const categories = sections.flatMap(([, keys]) => keys);
+  const byTopic = {
+    website: {
+      traffic: ['seo', 'geo', 'backlink', 'backlink_submit', 'keyword'],
+      hosting: ['domain', 'server', 'network'],
+      insights: ['analytics', 'cro', 'performance', 'diagnostics'],
+      accounts: ['browser', 'ip-proxy'],
+      contact: ['phone', 'sms', 'public_sms', 'aliases', 'temp-mail', 'business_mail'],
+      hiring: ['teamwork'],
+      discovery: ['testdata'],
+      resources: ['learning'],
+      ecommerce_zone: ['content'],
+    },
+    marketing: {
+      partners: ['creator_ads', 'affiliate', 'ugc'],
+      publicity: ['profiles', 'media_pr', 'press', 'guest_posts'],
+    },
+    ecommerce_zone: {
+      assets: ['fonts', 'collections', 'stock', 'footage', 'vectors', 'mockups', 'soundtrack', 'materials'],
+    },
+    resources: {
+      media: ['media_cn', 'media_tiktok', 'media_api', 'media_voice'],
+      models: ['subscriptions', 'resource_model_community', 'resource_learning_news'],
+      hiring: ['local_freelance', 'freelance', 'virtual_assistant'],
+      discovery: ['websearch', 'regional', 'utility'],
+    },
+  };
+  const builders = new Set([
+    'www.shoplazza.com',
+    'www.shopline.com',
+    'www.shopify.com',
+    'woocommerce.com',
+    'wordpress.org',
+    'webflow.com',
+    'www.wix.com',
+    'www.bigcommerce.com',
+  ]);
+  const benchmarks = new Set([
+    'livecodebench.github.io',
+    'www.swebench.com',
+    'arcprize.org',
+    'lastexam.ai',
+    'evalplus.github.io',
+    'aider.chat',
+    'labs.scale.com',
+  ]);
+  const domainTopics = {
+    lookup: [
+      'instantdomainsearch.com',
+      'namechk.com',
+      'securitytrails.com',
+      'viewdns.info',
+      'who.is',
+      'lookup.icann.org',
+      'domainr.com',
+    ],
+    resale: ['sedo.com', 'www.juming.com', 'www.afternic.com', 'www.domcop.com', 'park.io'],
+    registries: ['www.registry.in', 'jprs.jp', 'pir.org', 'identity.digital'],
+  };
+  function classify(c, item, host) {
+    const s = (item.subcategory || '').split('/').pop();
+    if (c === 'ecommerce' && builders.has(host)) return { c: 'website', s: 'site_builder' };
+    if (c === 'resources' && s === 'resource_social_data')
+      return { c: 'media', s: mediaGroups[item.id] || mediaGroups[host] || 'media_api' };
+    if (c === 'resources' && s === 'resource_product_research') {
+      if (benchmarks.has(host) || item.url.includes('/idavidrein/gpqa'))
+        return { c: 'models', s: 'benchmarks' };
+      if (['www.similarweb.com', 'www.crunchbase.com', 'explodingtopics.com'].includes(host))
+        return { c: 'sourcing', s: 'trends' };
+    }
+    if (c === 'website' && s === 'domain') {
+      if (host === 'transparencyreport.google.com') return { c: 'insights', s: 'diagnostics' };
+      return {
+        c: 'hosting',
+        s: Object.keys(domainTopics).find((key) => domainTopics[key].includes(host)) || 'registration',
+      };
+    }
+    if (c === 'video_downloads' && !s) return { c, s: 'misc_download' };
+    const target = Object.entries(byTopic[c] || {}).find(([, topics]) => topics.includes(s));
+    return { c: target?.[0] || c, s };
+  }
   const data = Object.entries(catalog)
     .flatMap(([c, items]) =>
       items
@@ -747,12 +924,11 @@
                 ? key
                 : '';
           return {
-            c,
+            ...classify(c, item, host),
             n,
             u: item.url,
             d: item.description || '',
             t: item.tags || [],
-            s: (item.subcategory || '').split('/').pop(),
             icon,
             l,
             item,
@@ -771,38 +947,38 @@
     });
   }
   const latestDate = data.reduce((date, a) => (a.item.added > date ? a.item.added : date), '');
-  // Include existing cards in the social data view without duplicating their destinations.
-  const mediaGroups = {
-    new_chan: 'media_cn',
-    new_same: 'media_cn',
-    new_kalo: 'media_tiktok',
-    shop_fastmoss: 'media_tiktok',
-    shop_modash: 'media_voice',
-    shop_upfluence: 'media_voice',
-    shop_grin: 'media_voice',
-    shop_creatoriq: 'media_voice',
-    shop_oxylabs: 'media_api',
-    'www.qian-gua.com': 'media_cn',
-    'www.feigua.cn': 'media_cn',
+  // Reuse canonical cards across workflows, while keeping a single URL in All.
+  const related = {
+    agents: {
+      'https://claude.com/product/cowork': 'global_agents',
+      'https://manus.im/': 'global_agents',
+      'https://www.coze.com/': 'agent_build',
+      'https://openclaw.ai/': 'agent_build',
+    },
+    documents: { 'https://www.feishu.cn/product/base': 'tables' },
+    diagrams: { 'https://www.figma.com/figjam/': 'board' },
+    translate: {
+      'https://www.deepl.com/': 'text_translate',
+      'https://www.deepl.com/write': 'localization',
+      'https://www.grammarly.com/': 'localization',
+      'https://chatgpt.com/': 'localization',
+      'https://claude.ai/': 'localization',
+      'https://www.qianwen.com/': 'localization',
+      'https://kimi.com/': 'localization',
+    },
+    meetings: { 'https://www.iflyrec.com/': 'transcript' },
   };
-  const mediaCards = data.flatMap((a) => {
-    const s =
-      mediaGroups[a.item.id] ||
-      (a.s === 'resource_social_data'
-        ? mediaGroups[new URL(a.u).hostname] || 'media_api'
-        : ['media_cn', 'media_tiktok', 'media_api', 'media_voice'].includes(a.s)
-          ? a.s
-          : '');
-    return s ? [{ ...a, s }] : [];
-  });
-  const inCat = (c) =>
-    c === 'media'
-      ? unique(mediaCards)
-      : unique(
-          data.filter(
-            (a) => c === 'all' || (c === 'latest' && latestDate && a.item.added === latestDate) || a.c === c,
-          ),
-        );
+  const browseOrder = categories.flatMap((key) => data.filter((a) => a.c === key));
+  function inCat(c) {
+    if (c === 'all') return unique(browseOrder);
+    if (c === 'latest') return unique(data.filter((a) => latestDate && a.item.added === latestDate));
+    const primary = data.filter((a) => a.c === c);
+    const shared = data.flatMap((a) => {
+      const s = c === 'media' ? mediaGroups[a.item.id] : related[c]?.[a.u];
+      return s ? [{ ...a, s }] : [];
+    });
+    return unique([...primary, ...shared]);
+  }
   const byKey = (key) => data.find((a) => a.item.id === key || a.u === key);
   const sellerPicks = [
     'https://www.1688.com/',
@@ -891,7 +1067,7 @@
     home: tr('卖家导航', 'Seller tools'),
     ip: tr('专利与商标', 'Patents & marks'),
     github_repos: tr('GitHub 开源精选', 'GitHub Picks'),
-    video_downloads: tr('视频下载', 'Downloads'),
+    video_downloads: tr('素材下载', 'Downloads'),
     media: tr('社媒数据', 'Social data'),
   };
   $('#top').innerHTML = Object.entries(topKeys)
@@ -905,24 +1081,32 @@
         '</a>',
     )
     .join('');
-  $('aside').innerHTML = Object.keys(cats)
-    .filter((k) => !['results', 'saved'].includes(k))
-    .map(
-      (k) =>
-        (({
-          ai_chat: '<h3>' + tr('AI 创作与效率', 'AI tools') + '</h3>',
-          social: '<h3>' + tr('更多资源', 'Resources') + '</h3>',
-          seller_hubs: '<h3>' + tr('卖家工作台', 'Seller tools') + '</h3>',
-        })[k] || '') +
-        '<a href="#' +
-        k +
-        '">' +
-        ic(cats[k][1]) +
-        cats[k][0] +
-        (k === 'latest' ? '<small>' + inCat('latest').length + '</small>' : '') +
-        '</a>',
-    )
-    .join('');
+  function navLink(k) {
+    return (
+      '<a href="#' +
+      k +
+      '">' +
+      ic(cats[k][1]) +
+      esc(cats[k][0]) +
+      (k === 'latest' ? '<small>' + inCat(k).length + '</small>' : '') +
+      '</a>'
+    );
+  }
+  $('aside').innerHTML =
+    ['home', 'all', 'recent', 'latest'].map(navLink).join('') +
+    sections
+      .map(
+        ([label, keys], i) =>
+          '<details ' +
+          (i === 0 ? 'open' : '') +
+          '><summary>' +
+          esc(label) +
+          ic('down') +
+          '</summary>' +
+          keys.map(navLink).join('') +
+          '</details>',
+      )
+      .join('');
   $('#menu').innerHTML = ic('menu');
   $('#saved').innerHTML = ic('star') + tr('我的收藏', 'Favorites');
   $('#clear').innerHTML = ic('x');
@@ -962,7 +1146,23 @@
   }
   const closeMenu = () => document.body.classList.remove('draw');
   matchMedia('(max-width:1000px)').addEventListener('change', closeMenu);
-  $('#menu').onclick = () => document.body.classList.toggle(innerWidth <= 1000 ? 'draw' : 'fold');
+  function revealCategory() {
+    const current = $('aside a[href="#' + route + '"]');
+    if (!current) return;
+    const parent = current.closest('details');
+    if (parent) parent.open = true;
+    const sidebar = $('aside');
+    if (
+      current.offsetTop < sidebar.scrollTop ||
+      current.offsetTop + current.offsetHeight > sidebar.scrollTop + sidebar.clientHeight
+    ) {
+      sidebar.scrollTop = Math.max(0, current.offsetTop - 120);
+    }
+  }
+  $('#menu').onclick = () => {
+    document.body.classList.toggle(innerWidth <= 1000 ? 'draw' : 'fold');
+    revealCategory();
+  };
   $('#shade').onclick = closeMenu;
 
   function extras(item) {
@@ -1078,6 +1278,37 @@
     esc(t) +
     (count === undefined ? '' : '<small>' + count + '</small>') +
     '</h2>';
+  function categoryPicker(keys) {
+    const option = (k, label) =>
+      '<option value="' + esc(k) + '" ' + (k === filter ? 'selected' : '') + '>' + esc(label) + '</option>';
+    return (
+      '<label class="category-picker">' +
+      ic('grid') +
+      tr('按分类筛选', 'Filter by category') +
+      '<select id="category-filter">' +
+      option('', tr('全部分类', 'All categories')) +
+      sections
+        .map(([name, list]) => {
+          const matches = list.filter((k) => keys.includes(k));
+          return matches.length
+            ? '<optgroup label="' +
+                esc(name) +
+                '">' +
+                matches.map((k) => option(k, cats[k][0])).join('') +
+                '</optgroup>'
+            : '';
+        })
+        .join('') +
+      '</select></label>'
+    );
+  }
+  content.addEventListener('change', (ev) => {
+    if (ev.target.id !== 'category-filter') return;
+    filter = ev.target.value;
+    limit = 32;
+    render();
+    $('#category-filter')?.focus({ preventScroll: true });
+  });
   const tabs = (keys, full = false) =>
     '<div class="tabs ' +
     (full ? 'full' : '') +
@@ -1140,10 +1371,26 @@
       '</div></div>' +
       grid(featured) +
       '</section>' +
+      '<div role="navigation" class="seller-shortcuts" aria-label="' +
+      tr('常用分类', 'Seller shortcuts') +
+      '">' +
+      ['seller_hubs', 'sourcing', 'website', 'media', 'marketing', 'fulfillment', 'finance', 'agents']
+        .map((k) => '<a href="#' + k + '">' + ic(cats[k][1]) + esc(cats[k][0]) + '</a>')
+        .join('') +
+      '</div>' +
       block('ip', ipCards.slice(0, 4), tabs(['patent_search', 'patent_apply', 'mark_search', 'mark_apply'])) +
       block(
         'sourcing',
         showcase(['https://keepa.com/', 'https://www.helium10.com/', 'ywg', 'https://www.alibaba.com/']),
+      ) +
+      block(
+        'marketing',
+        showcase([
+          'https://www.facebook.com/ads/library/',
+          'https://library.tiktok.com/ads',
+          'https://adstransparency.google.com/',
+          'https://milled.com/',
+        ]),
       ) +
       block('latest', latestPicks) +
       block(
@@ -1185,6 +1432,41 @@
     const key = normalize(q);
     if (!key) return [];
     const alias = {
+      云盘: 'drives',
+      网盘: 'drives',
+      云笔记: 'notes',
+      笔记: 'notes',
+      翻译: 'translate',
+      办公: 'agents',
+      白板: 'diagrams',
+      多维表格: 'tables',
+      会议: 'meetings',
+      ai办公: 'agents',
+      ai办公助手: 'agents',
+      云笔记与知识库: 'notes',
+      办公助手: 'agents',
+      translation: 'translate',
+      socialdata: 'media',
+      云文档: 'documents',
+      文档协作: 'documents',
+      思维导图: 'flow',
+      字幕: 'transcript',
+      建站: 'website',
+      独立站: 'website',
+      站长工具: 'backlink_submit',
+      素材: 'assets',
+      素材库: 'assets',
+      外包: 'hiring',
+      电商教程: 'tutorials',
+      社媒数据: 'media',
+      联盟: 'affiliate',
+      邮件: 'contact',
+      邮箱: 'contact',
+      代理: 'ip-proxy',
+      域名: 'hosting',
+      红人: 'creator_ads',
+      独立站与seo: 'website',
+      广告投放: 'marketing',
       客服: 'customer',
       复购: 'retention',
       商品评价: 'reviews',
@@ -1224,6 +1506,7 @@
       技能: 'github_repos',
       skills: 'github_repos',
     }[key];
+    const matchingURLs = new Set(categories.includes(alias) ? inCat(alias).map((a) => a.u) : []);
     return unique(
       data
         .map((a) => {
@@ -1231,7 +1514,10 @@
             score = title.includes(key)
               ? 5
               : alias &&
-                  (a.c === alias || a.s === alias || (alias === 'latest' && a.item.added === latestDate))
+                  (matchingURLs.has(a.u) ||
+                    a.c === alias ||
+                    a.s === alias ||
+                    (alias === 'latest' && a.item.added === latestDate))
                 ? 4
                 : normalize([a.t, cats[a.c][0], sub[a.s], briefs[a.n], a.d, a.u].join(' ')).includes(key)
                   ? 1
@@ -1263,9 +1549,7 @@
           : inCat(route);
     const grouped = route === 'all' || route === 'latest' || results || favs || recent;
     const groups =
-      route === 'all'
-        ? Object.keys(cats).filter((k) => catalog[k])
-        : [...new Set(arr.map((a) => (grouped ? a.c : a.s)))].filter(Boolean);
+      route === 'all' ? categories : [...new Set(arr.map((a) => (grouped ? a.c : a.s)))].filter(Boolean);
     if (filter) arr = route === 'all' ? inCat(filter) : arr.filter((a) => filter === (grouped ? a.c : a.s));
     const empty = favs
       ? tr('点击工具卡片右上角的星标，就能收藏常用工具。', 'Select the star on a tool to save it here.')
@@ -1305,7 +1589,7 @@
       sw() +
       '</div></div>' +
       note +
-      (groups.length > 1 ? tabs(groups, true) : '') +
+      (grouped && groups.length > 10 ? categoryPicker(groups) : groups.length > 1 ? tabs(groups, true) : '') +
       (arr.length
         ? grid(arr.slice(0, limit))
         : '<div class="empty">' +
@@ -1325,6 +1609,7 @@
       .replaceAll('-', '_');
     route = Object.hasOwn(cats, key) && key !== 'results' ? key : 'home';
     languageLink.hash = location.hash;
+    revealCategory();
     filter = '';
     limit = 32;
     field.value = '';
