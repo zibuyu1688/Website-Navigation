@@ -514,6 +514,31 @@
         craft_third: '社区',
       };
   Object.assign(sub, {
+    performance: tr('性能与无障碍', 'Performance & accessibility'),
+    privacy: tr('隐私与同意管理', 'Privacy & consent'),
+    geo: tr('GEO 与 AI 搜索', 'GEO & AI search'),
+    affiliate: tr('联盟分销', 'Affiliate marketing'),
+    ugc: tr('UGC 素材', 'UGC production'),
+    cro: tr('转化率优化', 'CRO'),
+    bnpl: tr('先买后付', 'BNPL'),
+    risk: tr('风控与拒付', 'Fraud & disputes'),
+    dropship: tr('一件代发', 'Dropshipping'),
+    pod: tr('POD 按需打印', 'Print on demand'),
+    accounting: tr('对账与会计', 'Accounting'),
+    business_mail: tr('企业邮箱与诊断', 'Business email'),
+    teamwork: tr('团队协作', 'Teamwork'),
+    aliases: tr('邮箱别名与转发', 'Email forwarding'),
+    testdata: tr('测试数据', 'Test data'),
+    public_sms: tr('公开短信', 'Public SMS'),
+    sms: tr('短期短信', 'Temporary SMS'),
+    phone: tr('网络电话与 SIM 卡', 'Phone & SIM'),
+    fonts: tr('字体与授权', 'Fonts & licensing'),
+    devices: tr('医疗器械列名', 'Device listings'),
+    subscriptions: tr('AI 账号与订阅', 'AI subscriptions'),
+    records: tr('法院与企业查询', 'Courts & companies'),
+    barcode: tr('商品条码', 'Barcodes'),
+    packing: tr('装柜与体积重', 'Load planning'),
+    calendar: tr('营销日历', 'Marketing calendar'),
     support: tr('客服与工单', 'Support'),
     reviews: tr('商品评价', 'Reviews'),
     retention: tr('会员与复购', 'Retention'),
@@ -661,6 +686,8 @@
   };
   // Keep product-specific artwork when a portal returns the parent brand.
   const productIcons = {
+    'https://wordpress.org/plugins/wordpress-seo/': 'assets/site-icons/5f5c4bb80d11698a.png',
+    'https://apps.shopify.com/plug-in-seo': 'assets/site-icons/8c6d36fc5616affb.png',
     'www.tmall.com': 'favicon/天猫.svg',
     'leonardo.ai': 'favicon/Leonardo.AI.svg',
   };
@@ -676,7 +703,10 @@
             (item.url === 'https://sellercentral.amazon.com/' ? 'amazon' : brandIcons[n]) ||
             n.toLowerCase();
           const host = new URL(item.url).hostname;
-          const icon = productIcons[host] || (localIcons[host] && 'assets/site-icons/' + localIcons[host]);
+          const icon =
+            productIcons[item.url] ||
+            productIcons[host] ||
+            (localIcons[host] && 'assets/site-icons/' + localIcons[host]);
           const l =
             host === 'github.com' && key !== 'githubcopilot'
               ? 'github'
@@ -1033,6 +1063,12 @@
       (_, i) => picks[(offset + i) % picks.length],
     );
     const ipCards = filter ? inCat('ip').filter((a) => a.s === filter) : inCat('ip').slice(0, 4);
+    const latestPicks = unique([
+      ...['shop_importyeti', 'shop_peec_ai', 'shop_modash', 'shop_printful']
+        .map(byKey)
+        .filter((a) => a && a.item.added === latestDate),
+      ...inCat('latest'),
+    ]).slice(0, width);
     const showcase = (keys) => keys.map(byKey).filter(Boolean).slice(0, width);
 
     return (
@@ -1053,7 +1089,7 @@
         'sourcing',
         showcase(['https://keepa.com/', 'https://www.helium10.com/', 'ywg', 'https://www.alibaba.com/']),
       ) +
-      block('latest', showcase(['new_sycm', 'new_luopan', 'new_pomelli', 'new_shopai'])) +
+      block('latest', latestPicks) +
       block(
         'ecommerce_zone',
         showcase([
