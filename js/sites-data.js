@@ -3417,7 +3417,7 @@ const sitesData = {
             title: "Morph Studio",
             description: "专注于将静态图像转换为流畅动画的AI平台，支持多种动画风格",
             tags: ["图像动画", "风格多样", "创意工具"],
-            url: "https://www.morphstudio.io/",
+            url: "https://www.morphstudio.com/",
             subcategory: "image_to_video",
             needsMagic: true
         },

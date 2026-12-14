@@ -543,6 +543,11 @@ form.has kbd {
   max-height: 44px;
   max-width: 44px;
 }
+/* China Money supplies a white mark on a transparent background. */
+.card a[href^="https://www.chinamoney.com.cn/"] .logo.ico-site {
+  background: #163f75;
+  padding: 4px;
+}
 .logo.openai {
   background: #121315;
   padding: 7px;

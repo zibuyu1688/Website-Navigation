@@ -659,6 +659,12 @@
     xhs: '小红书',
     shopcalc: 'si-shopify',
   };
+  // Keep product-specific artwork when a portal returns the parent brand.
+  const productIcons = {
+    'www.tmall.com': 'favicon/天猫.svg',
+    'leonardo.ai': 'favicon/Leonardo.AI.svg',
+  };
+  const localIcons = typeof siteIcons === 'undefined' ? {} : siteIcons;
   const data = Object.entries(catalog)
     .flatMap(([c, items]) =>
       items
@@ -669,11 +675,14 @@
             sellerLogos[item.id] ||
             (item.url === 'https://sellercentral.amazon.com/' ? 'amazon' : brandIcons[n]) ||
             n.toLowerCase();
-          const l = Object.hasOwn(logos, key)
-            ? key
-            : item.url.startsWith('https://github.com/')
+          const host = new URL(item.url).hostname;
+          const icon = productIcons[host] || (localIcons[host] && 'assets/site-icons/' + localIcons[host]);
+          const l =
+            host === 'github.com' && key !== 'githubcopilot'
               ? 'github'
-              : '';
+              : Object.hasOwn(logos, key)
+                ? key
+                : '';
           return {
             c,
             n,
@@ -681,6 +690,7 @@
             d: item.description || '',
             t: item.tags || [],
             s: (item.subcategory || '').split('/').pop(),
+            icon,
             l,
             item,
           };
@@ -914,8 +924,10 @@
         design_apply: 'pen',
         profit: 'calc',
       }[s] || cats[c][1];
-    const logo = l
-      ? '<span class="logo ' + esc(l) + '"><img loading="lazy" alt="" src="' + logos[l] + '"></span>'
+    const src = a.icon || logos[l];
+    const logoClass = a.icon ? 'ico-site' : l;
+    const logo = src
+      ? '<span class="logo ' + esc(logoClass) + '"><img loading="lazy" alt="" src="' + esc(src) + '"></span>'
       : a.item.id
         ? '<span class="logo task-icon ' + s + '">' + ic(glyph) + '</span>'
         : '<span class="logo" style="background:hsl(' +

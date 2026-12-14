@@ -3026,7 +3026,7 @@ const sitesData = {
             title: "Morph Studio",
             description: "An AI platform focusing on converting static images into smooth animations, supporting multiple animation styles",
             tags: ["image animation", "diverse styles", "creative tool"],
-            url: "https://www.morphstudio.io/",
+            url: "https://www.morphstudio.com/",
             subcategory: "image_to_video",
             needsMagic: true
         },
