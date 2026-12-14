@@ -600,6 +600,7 @@
     privacy: tr('隐私与同意管理', 'Privacy & consent'),
     geo: tr('GEO 与 AI 搜索', 'GEO & AI search'),
     affiliate: tr('联盟分销', 'Affiliate marketing'),
+    commission: tr('推广赚佣金', 'Earn commissions'),
     ugc: tr('UGC 素材', 'UGC production'),
     cro: tr('转化率优化', 'CRO'),
     bnpl: tr('先买后付', 'BNPL'),
@@ -835,7 +836,7 @@
       ecommerce_zone: ['content'],
     },
     marketing: {
-      partners: ['creator_ads', 'affiliate', 'ugc'],
+      partners: ['creator_ads', 'affiliate', 'ugc', 'commission'],
       publicity: ['profiles', 'media_pr', 'press', 'guest_posts'],
     },
     ecommerce_zone: {
@@ -1460,6 +1461,9 @@
       电商教程: 'tutorials',
       社媒数据: 'media',
       联盟: 'affiliate',
+      赚佣金: 'commission',
+      推广赚佣金: 'commission',
+      earncommissions: 'commission',
       邮件: 'contact',
       邮箱: 'contact',
       代理: 'ip-proxy',
