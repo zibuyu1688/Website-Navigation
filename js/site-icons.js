@@ -309,6 +309,8 @@ const siteIcons = {
   "opencompass.org.cn": "c37aa1129b9dff6d.png",
   "opencorporates.com": "127ced67c602d657.png",
   "openrouter.ai": "c847a5e96847c2cb.png",
+  "models.litellm.ai": "5a73290a1821798b.png",
+  "benchlm.ai": "6a63d742358b9e9d.png",
   "originality.ai": "d4a1f40a35970907.png",
   "otter.ai": "57857581f95a523f.png",
   "otterly.ai": "aa8c002d600abf3d.png",

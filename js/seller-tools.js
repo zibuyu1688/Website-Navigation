@@ -8276,6 +8276,54 @@ const sellerTools = {
       url: 'https://github.com/QuantumNous/new-api',
       added: '2026-12-17',
     },
+    {
+      id: 'api_artificialanalysis',
+      subcategory: 'api_compare',
+      title: ['Artificial Analysis', 'Artificial Analysis'],
+      description: [
+        '独立评测平台，对比同一模型在各托管商的实时报价、首字延迟、输出速度和错误率',
+        'Independent leaderboard comparing live price, latency, output speed and error rate across model providers',
+      ],
+      tags: ['比价与性能评测', 'Price & speed comparison', 'Artificial Analysis', '价格对比', '延迟', '错误率'],
+      url: 'https://artificialanalysis.ai/leaderboards/providers',
+      added: '2026-12-17',
+    },
+    {
+      id: 'api_litellm_catalog',
+      subcategory: 'api_compare',
+      title: ['LiteLLM Model Catalog', 'LiteLLM Model Catalog'],
+      description: [
+        '开源路由框架维护的公开价格库，120+ 家供应商、2400+ 模型可横向比价并估算月度成本',
+        'Public price catalog from the open-source LiteLLM router: compare 2,400+ models across 120+ providers and estimate monthly cost',
+      ],
+      tags: ['比价与性能评测', 'Price & speed comparison', 'LiteLLM', '模型价格库', '成本计算'],
+      url: 'https://models.litellm.ai/',
+      added: '2026-12-17',
+    },
+    {
+      id: 'api_openrouter_models',
+      subcategory: 'api_compare',
+      title: ['OpenRouter 模型比价', 'OpenRouter Models & Providers'],
+      description: [
+        '点开任意模型切到 Providers 标签，对比同一模型在各家节点的实时单价、吞吐量和可用率',
+        'Open any model and switch to the Providers tab to compare live price, throughput and uptime across hosts',
+      ],
+      tags: ['比价与性能评测', 'Price & speed comparison', 'OpenRouter', '多渠道比价', '吞吐量', '可用率'],
+      url: 'https://openrouter.ai/models',
+      added: '2026-12-17',
+    },
+    {
+      id: 'api_benchlm',
+      subcategory: 'api_compare',
+      title: ['BenchLM LLM Pricing', 'BenchLM LLM Pricing'],
+      description: [
+        '极简 LLM API 比价筛选器，可按输入价或输出价排序，快速筛出最低价的可用接口',
+        'Minimal LLM pricing filter: sort by input or output price to spot the cheapest available API',
+      ],
+      tags: ['比价与性能评测', 'Price & speed comparison', 'BenchLM', '比价筛选', '价格排序'],
+      url: 'https://benchlm.ai/llm-pricing',
+      added: '2026-12-17',
+    },
   ],
 };
 
