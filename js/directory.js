@@ -331,7 +331,7 @@
         portrait_custom: 'Portraits',
         resource_model_community: 'Models & communities',
         resource_product_research: 'Product research',
-        api_cn_pay: 'Alipay & WeChat Pay',
+        api_aggregator: 'All-in-one aggregators',
         api_infra: 'Open-model inference',
         api_gateway: 'Zero-markup gateways',
         api_selfhost: 'Self-hosted gateways',
@@ -448,7 +448,7 @@
         portrait_custom: '人像定制',
         resource_model_community: '模型与社区',
         resource_product_research: '产品研究',
-        api_cn_pay: '支付宝与微信支付',
+        api_aggregator: '综合聚合平台',
         api_infra: '开源模型推理云',
         api_gateway: '零加价路由网关',
         api_selfhost: '自建中转网关',
@@ -1235,6 +1235,15 @@
           ' 65% 36%)">' +
           esc(n[0].toUpperCase()) +
           '</span>';
+    const payList = a.item?.pay || [];
+    const pay = payList.length
+      ? '<em class="pay-mark">' +
+        tr('支持', '') +
+        payList
+          .map((p) => ({ alipay: tr('支付宝', 'Alipay'), wechat: tr('微信支付', 'WeChat Pay') })[p] || p)
+          .join(' / ') +
+        '</em>'
+      : '';
     return (
       '<article class="card"><a class="entry" href="' +
       esc(u) +
@@ -1248,7 +1257,9 @@
       esc(name) +
       '</strong><span>' +
       esc(kind) +
-      '</span></span><span class="desc">' +
+      '</span>' +
+      pay +
+      '</span><span class="desc">' +
       esc(blurb) +
       '</span></a><button class="star ' +
       (saved ? 'saved' : '') +

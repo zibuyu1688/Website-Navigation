@@ -8110,49 +8110,53 @@ const sellerTools = {
   api_relay: [
     {
       id: 'api_openrouter',
-      subcategory: 'api_cn_pay',
+      subcategory: 'api_aggregator',
       title: ['OpenRouter', 'OpenRouter'],
       description: [
         '一个 Key 调遍 GPT、Claude、Gemini、DeepSeek 等模型，支持支付宝充值',
         'One key for GPT, Claude, Gemini and DeepSeek models, with Alipay top-up',
       ],
-      tags: ['支付宝与微信支付', 'Alipay & WeChat Pay', 'OpenRouter', 'API 聚合', '统一接口', '模型路由'],
+      tags: ['综合聚合平台', 'All-in-one aggregators', 'OpenRouter', 'API 聚合', '统一接口', '模型路由', '支付宝', 'Alipay'],
+      pay: ['alipay'],
       url: 'https://openrouter.ai/',
       added: '2026-12-17',
     },
     {
       id: 'api_novita',
-      subcategory: 'api_cn_pay',
+      subcategory: 'api_aggregator',
       title: ['Novita AI', 'Novita AI'],
       description: [
         '一个接口接入大模型、图像、音频与视频生成，支持支付宝和微信充值',
         'One API for LLMs, image, audio and video, with Alipay and WeChat Pay',
       ],
-      tags: ['支付宝与微信支付', 'Alipay & WeChat Pay', 'Novita AI', '多模态', '推理 API'],
+      tags: ['综合聚合平台', 'All-in-one aggregators', 'Novita AI', '多模态', '推理 API', '支付宝', '微信支付', 'Alipay', 'WeChat Pay'],
+      pay: ['alipay', 'wechat'],
       url: 'https://novita.ai/',
       added: '2026-12-17',
     },
     {
       id: 'api_siliconflow_cn',
-      subcategory: 'api_cn_pay',
+      subcategory: 'api_aggregator',
       title: ['硅基流动', 'SiliconFlow'],
       description: [
         '聚合 DeepSeek、Qwen、GLM 等模型，多款轻量模型可免费调用',
         'Aggregates DeepSeek, Qwen and GLM models with free tiers for small ones',
       ],
-      tags: ['支付宝与微信支付', 'Alipay & WeChat Pay', '硅基流动', 'SiliconFlow', 'DeepSeek', 'Qwen'],
+      tags: ['综合聚合平台', 'All-in-one aggregators', '硅基流动', 'SiliconFlow', 'DeepSeek', 'Qwen', '支付宝', '微信支付', 'Alipay', 'WeChat Pay'],
+      pay: ['alipay', 'wechat'],
       url: 'https://www.siliconflow.cn/',
       added: '2026-12-17',
     },
     {
       id: 'api_302ai',
-      subcategory: 'api_cn_pay',
+      subcategory: 'api_aggregator',
       title: ['302.AI', '302.AI'],
       description: [
         '按用量付费的企业级 AI 资源平台，一个 Key 调聊天、生图、视频等接口',
         'Pay-as-you-go enterprise AI platform with one key for chat, image and video APIs',
       ],
-      tags: ['支付宝与微信支付', 'Alipay & WeChat Pay', '302.AI', 'API 聚合', '按量付费'],
+      tags: ['综合聚合平台', 'All-in-one aggregators', '302.AI', 'API 聚合', '按量付费', '支付宝', '微信支付', 'Alipay', 'WeChat Pay'],
+      pay: ['alipay', 'wechat'],
       url: 'https://302.ai/',
       added: '2026-12-17',
     },
@@ -8335,7 +8339,7 @@ function buildSellerCatalog(source, english) {
     (groups[category] ??= []).push({ ...item, subcategory });
   };
   for (const [group, cards] of Object.entries(sellerTools)) {
-    for (const { id, title, description, tags, url, subcategory, added } of cards) {
+    for (const { id, title, description, tags, url, subcategory, added, pay } of cards) {
       put(group, {
         id,
         added,
@@ -8344,6 +8348,7 @@ function buildSellerCatalog(source, english) {
         tags,
         url,
         subcategory,
+        ...(pay ? { pay } : {}),
       });
     }
   }
