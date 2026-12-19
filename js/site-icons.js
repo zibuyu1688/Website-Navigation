@@ -1270,4 +1270,13 @@ const siteIcons = {
   "fireworks.ai": "c6503cd038a5a02c.png",
   "www.together.ai": "946c0262346dd02e.png",
   "groq.com": "eff10990d614086d.png",
+  "cobalt.tools": "c9f3ba38ae5944bf.png",
+  "snapany.com": "5e32bc554e994cb7.png",
+  "www.dlbunny.com": "451a4535aae848d3.png",
+  "greenvideo.cc": "12e94edb799c49d3.png",
+  "ytbdownload.com": "fddba98adf5042b0.png",
+  "anyukit.com": "26dd06e1fcf44c9a.png",
+  "kitsrun.com": "0b1b4dfbdced4350.png",
+  "snapsave.app": "b5f1e91193614740.png",
+  "rapidsave.com": "7040316fd2b34ac9.png",
 };
