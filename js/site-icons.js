@@ -1,5 +1,13 @@
 // Official site icons shared by both languages. See assets/site-icons/sources.tsv.
 const siteIcons = {
+  "www.vecteezy.com": "fallback-vecteezy.svg",
+  "ai-removebg.com": "fallback-ai-removebg.svg",
+  "photoscissors.com": "54d6ce3149886b73.ico",
+  "www.iloveimg.com": "46044e16fa87a692.svg",
+  "www.photogrid.app": "b55cca4934928503.png",
+  "removal.ai": "0405e6cdb29b15bb.png",
+  "www.gaoding.com": "89383f77ff0ee2d3.png",
+  "818ps.com": "a4308f4c1346abfc.ico",
   "10minutemail.com": "9b8ed7a30406bf6d.png",
   "24mail.chacuo.net": "dc02e1110622cc8d.png",
   "5sim.net": "a8d69613588ee4f1.png",
