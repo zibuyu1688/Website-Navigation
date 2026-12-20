@@ -1,0 +1,53 @@
+# AI365 (AITool365)
+
+> A bilingual directory of e-commerce and AI tools for online sellers. Each guide includes a worked example and links to the listed services.
+
+## 中文指南
+
+- [电商导航](https://www.aitool365.com/) — 按卖家日常任务查找工具。
+- [电商平台商家后台入口](https://www.aitool365.com/seller-centers) — 按店铺所在的站点登录。管理美国站订单可从 Amazon Seller Central 进入，处理淘宝店铺订单可打开千牛工作台。
+- [跨境电商选品与货源工具](https://www.aitool365.com/product-sourcing) — 用 Keepa 看亚马逊商品的历史价格，再到 1688 或 Alibaba.com 找同规格货源，比较起订量、打样费和交期。
+- [专利查询与商标检索入口](https://www.aitool365.com/patents-trademarks) — 按产品结构或技术关键词检索专利，可从 Google Patents 开始。查美国商标名称，可打开 USPTO 商标检索。下方按查询、申请和外观设计分组。
+- [独立站建站与店铺装修工具](https://www.aitool365.com/store-builders) — 想在托管平台上开店，可以试用 Shopify 的建店流程。已有 WordPress 网站，可以先评估 WooCommerce 与当前主题和插件的兼容性。
+- [独立站 SEO 与 GEO 工具](https://www.aitool365.com/seo-geo-tools) — 检查网页能否被抓取，可用 Screaming Frog 查看状态码、标题和站内链接。跟踪品牌在生成式搜索回答中的出现情况，可用 Peec AI 记录一组固定问题。
+- [AI 商品图与详情页文案工具](https://www.aitool365.com/product-content) — 用 Photoroom 处理实拍图背景，把已核实的规格交给 ChatGPT 整理成卖点，最后用 Squoosh 对比压缩前后的图片细节。
+- [广告素材库与营销日历](https://www.aitool365.com/ad-research) — 用 Google 广告透明度中心 和 TikTok 广告库 查找品牌投放的素材，用 Milled 对照同一时期的促销邮件。
+- [跨境物流查询与订单管理工具](https://www.aitool365.com/order-tracking) — 查单个包裹可以从 17TRACK 开始，递四方包裹可到 4PX 核对轨迹。需要汇总多个店铺的订单时，可查看店小秘等 ERP 工具。
+- [AI 对话助手与办公工具](https://www.aitool365.com/ai-assistants) — 用同一份商品资料测试 ChatGPT、Claude 和 Gemini，对照原文检查参数是否准确、格式是否符合上架要求。
+- [AI 绘图与图片编辑工具](https://www.aitool365.com/ai-image-tools) — 构思商品海报时，可以用 Midjourney 探索构图，用 Adobe Firefly 尝试背景和局部修改。保留一张实拍图作为核对依据。
+- [AI 视频生成与剪辑工具](https://www.aitool365.com/ai-video-tools) — 把商品图做成动态镜头，可以试用可灵 AI 或 Runway。已有拍摄素材，需要剪辑和字幕时，可以从 CapCut 开始。
+- [AI 搜索与资料检索工具](https://www.aitool365.com/ai-search) — 查公开网页并追溯来源，可以从 Perplexity 开始。要按研究问题找论文，可试用 Consensus 或 Elicit，再打开原文核对。
+- [卖家利润与平台费用工具](https://www.aitool365.com/seller-fees) — 比较亚马逊配送方案时可用亚马逊收入计算器。独立站卖家可用 Shopify 利润计算器 试算定价，再核对实际订单费用。
+- [抖音与 TikTok 选品数据工具](https://www.aitool365.com/tiktok-research) — 在蝉妈妈查找抖音商品和达人，在 Kalodata 查看 TikTok 电商内容。比较时先固定市场、品类和日期。
+- [AI 商品文案与英文润色工具](https://www.aitool365.com/ai-listing-copy) — 用 ChatGPT 从商品参数表起草标题和五点描述，再用 Grammarly 检查英文语法。发布前逐项检查尺寸和数量。
+- [跨境商品翻译与本地化工具](https://www.aitool365.com/product-translation) — 用沉浸式翻译对照阅读外语网页，用 Google 翻译 初译短句。品牌名、型号和单位应单独校对。
+- [电商客服与复购工具](https://www.aitool365.com/customer-support) — 用微信客服承接微信渠道的售前咨询，使用 WhatsApp Business 处理海外客户消息。按咨询类型整理常用答复。
+- [电商单件利润计算器](https://www.aitool365.com/seller-profit-calculator) — 按单件售价、采购成本、运费、平台费率和广告费估算贡献利润。金额请统一币种，未填入的税费、退货及固定开支不计入结果。
+- [1688 采购成本计算器](https://www.aitool365.com/1688-cost-calculator) — 比较供应商报价时，把整批运费、打样费和损耗分摊到可售商品。统一使用同一种货币，不可售件数须小于采购件数。
+- [广告 ROAS 与保本点计算器](https://www.aitool365.com/roas-calculator) — 用同一归因周期的销售额与广告花费计算 ROAS。广告前贡献利润率需先扣除采购、运费和平台费等变动成本。
+- [跨境物流体积重计算器](https://www.aitool365.com/volumetric-weight-calculator) — 输入单箱包装后的外尺寸与重量，比较实重和体积重。示例采用 5000，实际系数、最低计费重和进位方式以承运商报价为准。
+
+## English guides
+
+- [Seller directory](https://www.aitool365.com/en) — Search tools and browse seller workflows.
+- [Marketplace seller logins](https://www.aitool365.com/en-seller-centers) — Choose the market that owns the order. Use Amazon Seller Central for the US store or Qianniu for a Taobao shop.
+- [Product research and sourcing tools](https://www.aitool365.com/en-product-sourcing) — Check Amazon price history in Keepa. Compare matching products on 1688 and Alibaba.com by minimum order, sample cost and lead time.
+- [Patent and trademark search tools](https://www.aitool365.com/en-patents-trademarks) — Start with Google Patents for product features or technical terms. Look up US brand names in USPTO Trademark Search. Browse filing and design resources separately below.
+- [Online store builders and plugins](https://www.aitool365.com/en-store-builders) — Explore Shopify for a hosted storefront. If you already run WordPress, test WooCommerce with your current theme and plugins.
+- [SEO and GEO tools for online stores](https://www.aitool365.com/en-seo-geo-tools) — Audit status codes, titles and internal links with Screaming Frog. Track a consistent set of questions in Peec AI to monitor brand mentions in generative search.
+- [AI product photos and listing copy](https://www.aitool365.com/en-product-content) — Edit the background in Photoroom, turn verified specifications into draft bullets with ChatGPT and compare image compression settings in Squoosh.
+- [Ad libraries and marketing calendars](https://www.aitool365.com/en-ad-research) — Find campaign creatives in the Google Ads Transparency Center and TikTok Ad Library. Compare them with promotional emails from the same period on Milled.
+- [Shipment tracking and order management](https://www.aitool365.com/en-order-tracking) — Look up a parcel on 17TRACK or check a 4PX shipment directly with the carrier. For orders across multiple stores, explore ERP tools such as Dianxiaomi.
+- [AI chat assistants for sellers](https://www.aitool365.com/en-ai-assistants) — Give ChatGPT, Claude and Gemini the same product brief. Compare their answers with the original specifications and listing format.
+- [AI image generators and editors](https://www.aitool365.com/en-ai-image-tools) — Sketch campaign compositions with Midjourney or try background and local edits in Adobe Firefly. Keep an original product photo for comparison.
+- [AI video generators and editors](https://www.aitool365.com/en-ai-video-tools) — Turn a product still into a moving shot with Kling AI or Runway. For existing footage, try CapCut for editing and captions.
+- [AI search engines and research tools](https://www.aitool365.com/en-ai-search) — Start with Perplexity for web sources. For research papers, try Consensus or Elicit and check the original publication.
+- [Seller margins and marketplace fees](https://www.aitool365.com/en-seller-fees) — Compare fulfillment options with the Amazon Revenue Calculator. Try a price in the Shopify margin calculator and reconcile estimates with order fees.
+- [TikTok and Douyin product research](https://www.aitool365.com/en-tiktok-research) — Use Chanmama for Douyin products and creators and Kalodata for TikTok commerce. Keep the market, category and time window consistent.
+- [AI listing copy and editing tools](https://www.aitool365.com/en-ai-listing-copy) — Use ChatGPT to draft listing bullets from specifications, then review English grammar in Grammarly. Verify dimensions and quantities before publishing.
+- [Product translation and localization tools](https://www.aitool365.com/en-product-translation) — Read pages side by side with Immersive Translate and draft short translations in Google Translate. Verify brands, units and models manually.
+- [E-commerce support and retention tools](https://www.aitool365.com/en-customer-support) — Use WeChat Customer Service for WeChat inquiries or WhatsApp Business for customer messages. Group reusable replies by question type.
+- [E-commerce profit calculator](https://www.aitool365.com/en-seller-profit-calculator) — Estimate contribution per item after product, shipping, platform and ad costs. Use one currency. Only costs entered here are included.
+- [1688 sourcing cost calculator](https://www.aitool365.com/en-1688-cost-calculator) — Compare supplier quotes after allocating freight, samples and losses. Use a single currency. Unsellable units must be fewer than units ordered.
+- [ROAS and break-even calculator](https://www.aitool365.com/en-roas-calculator) — Use sales and spend from the same attribution window. Deduct variable costs such as product, shipping and marketplace fees before entering the pre-ad margin.
+- [Volumetric weight calculator](https://www.aitool365.com/en-volumetric-weight-calculator) — Compare actual and dimensional weight for one packed parcel. The example uses 5,000. Check the divisor, minimum and rounding rules with your carrier.
