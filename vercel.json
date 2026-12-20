@@ -1,5 +1,4 @@
 {
-  "buildCommand": "node tools/generate-sitemap.mjs",
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [

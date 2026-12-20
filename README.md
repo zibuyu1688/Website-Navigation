@@ -48,7 +48,7 @@ node tools/generate-sitemap.mjs --check
 node tools/check-site.mjs
 ```
 
-发布时一并提交生成文件。Vercel 在构建时会再次执行生成命令。旧版分类哈希链接仍可用。删除专题时需要同时移除对应的旧 HTML，并为已有外链设置重定向。
+发布时一并提交生成文件。Vercel 直接发布已生成的静态文件，提交前务必执行以上三条命令。旧版分类哈希链接仍可用。删除专题时需要同时移除对应的旧 HTML，并为已有外链设置重定向。
 
 上线后检查 `/sitemap.xml` 内的页面是否返回 200，确认不存在的路径返回 404。可在 Google Search Console 和 Bing Webmaster Tools 提交站点地图，按落地页和语言观察收录、展示与点击。记录 AI 引用时，保留查询词、平台、日期以及回答中实际引用的 URL。
 
