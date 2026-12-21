@@ -5,6 +5,7 @@
 ## 中文指南
 
 - [电商导航](https://www.aitool365.com/) — 按卖家日常任务查找工具。
+- [浏览器插件精选](https://www.aitool365.com/browser-plugins) — 装在 Chrome 或 Edge 里就能直接用。需要批量处理 1688 评价可安装好评插件，做选品关键词挖掘可以用下拉框关键词采集大师，采集 X 平台内容用 x copy，做前端和网页排版时用一根线，刚开始学网页采集可以先读猎人笔记。
 - [电商平台商家后台入口](https://www.aitool365.com/seller-centers) — 按店铺所在的站点登录。管理美国站订单可从 Amazon Seller Central 进入，处理淘宝店铺订单可打开千牛工作台。
 - [跨境电商选品与货源工具](https://www.aitool365.com/product-sourcing) — 用 Keepa 看亚马逊商品的历史价格，再到 1688 或 Alibaba.com 找同规格货源，比较起订量、打样费和交期。
 - [专利查询与商标检索入口](https://www.aitool365.com/patents-trademarks) — 按产品结构或技术关键词检索专利，可从 Google Patents 开始。查美国商标名称，可打开 USPTO 商标检索。下方按查询、申请和外观设计分组。
@@ -30,6 +31,7 @@
 ## English guides
 
 - [Seller directory](https://www.aitool365.com/en) — Search tools and browse seller workflows.
+- [Browser extensions for sellers](https://www.aitool365.com/en-browser-plugins) — Install them in Chrome or Edge and they run inside your browser. Use Haoping to handle 1688 reviews in batches, Dropdown Keyword Collector for product research, x copy to collect X posts, Page Ruler for front-end layout, and read Hunter Note if you are new to web scraping.
 - [Marketplace seller logins](https://www.aitool365.com/en-seller-centers) — Choose the market that owns the order. Use Amazon Seller Central for the US store or Qianniu for a Taobao shop.
 - [Product research and sourcing tools](https://www.aitool365.com/en-product-sourcing) — Check Amazon price history in Keepa. Compare matching products on 1688 and Alibaba.com by minimum order, sample cost and lead time.
 - [Patent and trademark search tools](https://www.aitool365.com/en-patents-trademarks) — Start with Google Patents for product features or technical terms. Look up US brand names in USPTO Trademark Search. Browse filing and design resources separately below.

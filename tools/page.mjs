@@ -24,7 +24,8 @@ export function pageHTML(d, key, en, origin, asset) {
   let index = 0;
   const summary = esc(answer).replace(/\[(.+?)\]/g, (_, name) => {
     const host = topic.hosts[index++];
-    const item = catalog.find(a => new URL(a.u).hostname === host);
+    // Hosts may be a bare hostname or a full URL, so several tools on one domain stay distinct.
+    const item = catalog.find(a => (host.includes('/') ? a.u === host : new URL(a.u).hostname === host));
     if (!item) throw Error('Missing ' + host + ' in ' + key);
     return `<a href="${esc(item.u)}" target="_blank" rel="noopener noreferrer" data-id="${item.id}">${name}</a>`;
   });

@@ -1,0 +1,32 @@
+<svg width="640" height="400" viewBox="0 0 640 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="76" y1="44" x2="566" y2="358" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F3E77"/>
+      <stop offset="1" stop-color="#2D8BBA"/>
+    </linearGradient>
+    <linearGradient id="card" x1="180" y1="100" x2="484" y2="312" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FDFEFF"/>
+      <stop offset="1" stop-color="#E6F0FA"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="208" y1="132" x2="418" y2="280" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#56E0FF"/>
+      <stop offset="1" stop-color="#2DBE88"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" rx="40" fill="url(#bg)"/>
+  <circle cx="108" cy="92" r="84" fill="#6DD7FF" fill-opacity="0.12"/>
+  <circle cx="548" cy="324" r="116" fill="#73F1B4" fill-opacity="0.12"/>
+  <rect x="156" y="76" width="328" height="248" rx="28" fill="url(#card)"/>
+  <rect x="186" y="110" width="268" height="160" rx="20" fill="#DCEAF8"/>
+  <rect x="206" y="130" width="110" height="120" rx="16" fill="url(#accent)"/>
+  <rect x="332" y="132" width="102" height="18" rx="9" fill="#2F5C85" fill-opacity="0.9"/>
+  <rect x="332" y="164" width="86" height="12" rx="6" fill="#7A95B0"/>
+  <rect x="332" y="188" width="92" height="12" rx="6" fill="#7A95B0"/>
+  <rect x="332" y="212" width="74" height="12" rx="6" fill="#7A95B0"/>
+  <rect x="206" y="286" width="228" height="10" rx="5" fill="#AEC2D7"/>
+  <rect x="492" y="108" width="50" height="50" rx="16" fill="#B8EEFF" fill-opacity="0.24"/>
+  <path d="M507 122H527C531.418 122 535 125.582 535 130V150" stroke="#D9FBFF" stroke-width="10" stroke-linecap="round"/>
+  <path d="M503 148L519 164L545 138" stroke="#73F1B4" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="72" y="316" fill="#FFFFFF" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="38" font-weight="700">产品目录生成器</text>
+  <text x="72" y="352" fill="#D8EEFF" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="500">A4 图册排版 / 分类页 / PDF 与 Excel 导出</text>
+</svg>

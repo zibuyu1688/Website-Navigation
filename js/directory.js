@@ -22,6 +22,7 @@
     ai_image: 'ai-image-tools',
     ai_video: 'ai-video-tools',
     ai_search: 'ai-search',
+    browser_plugins: 'browser-plugins',
   };
   function href(key, english = en) {
     const slug = slugs[key];
@@ -277,6 +278,7 @@
     hiring: [tr('团队与外包', 'Teams & hiring'), 'social'],
     resources: [tr('电商学习与资讯', 'Seller education'), 'book'],
     discovery: [tr('搜索与在线工具', 'Search & utilities'), 'search'],
+    browser_plugins: [tr('浏览器插件', 'Browser extensions'), 'globe'],
     video_downloads: [tr('视频与图片下载', 'Media downloads'), 'download'],
     agents: [tr('AI 办公助手', 'AI assistants'), 'spark'],
     notes: [tr('云笔记与知识库', 'Notes & wikis'), 'book'],
@@ -450,6 +452,9 @@
         craft_office: 'Office',
         craft_dev: 'Development',
         craft_third: 'Community',
+        seller_plugin: 'Seller tools',
+        scraping_plugin: 'Scraping & data',
+        design_plugin: 'Design & front-end',
       }
     : {
         workflow: '通用流程',
@@ -567,6 +572,9 @@
         craft_office: '办公',
         craft_dev: '开发',
         craft_third: '社区',
+        seller_plugin: '卖家工具',
+        scraping_plugin: '采集与数据',
+        design_plugin: '设计与前端',
       };
   Object.assign(sub, {
     cn_agents: tr('国内办公助手', 'China assistants'),
@@ -817,6 +825,31 @@
     'https://apps.shopify.com/plug-in-seo': 'assets/site-icons/8c6d36fc5616affb.png',
     'www.tmall.com': 'favicon/天猫.svg',
     'leonardo.ai': 'favicon/Leonardo.AI.svg',
+    // Code Ready tools share one domain, so each page is mapped by its full URL.
+    'https://www.codeready.cn/PVAD.html': 'assets/site-icons/5d8987da243cb7db.png',
+    'https://www.codeready.cn/calculator.html': 'assets/site-icons/0db11c90b2ed36d0.png',
+    'https://www.codeready.cn/certificate.html': 'assets/site-icons/a63df0245ae5e6b0.svg',
+    'https://www.codeready.cn/chequewriting.html': 'assets/site-icons/0eed1dc382ec183d.png',
+    'https://www.codeready.cn/converter.html': 'assets/site-icons/f712b2c87462a8b5.png',
+    'https://www.codeready.cn/delivery-note.html': 'assets/site-icons/19baf695f44118ec.svg',
+    'https://www.codeready.cn/gradient-generator.html': 'assets/site-icons/3b59e96602f6e0bd.svg',
+    'https://www.codeready.cn/hanghai.html': 'assets/site-icons/079dee1c081f2500.jpg',
+    'https://www.codeready.cn/haoping-plugin.html': 'assets/site-icons/ca6ace86cadfe724.svg',
+    'https://www.codeready.cn/hunternote.html': 'assets/site-icons/868dad6c145bffbb.jpg',
+    'https://www.codeready.cn/image-resizer.html': 'assets/site-icons/2c8b78981357e9dc.svg',
+    'https://www.codeready.cn/keyword-collector.html': 'assets/site-icons/2e87538eb8d1a472.svg',
+    'https://www.codeready.cn/markdown-converter.html': 'assets/site-icons/b02d13c4cb10861b.png',
+    'https://www.codeready.cn/marketing-grid.html': 'assets/site-icons/6f71cf6b601f3d57.png',
+    'https://www.codeready.cn/product-catalog-generator.html': 'assets/site-icons/8e624b789faacb0d.svg',
+    'https://www.codeready.cn/social-media-icons.html': 'assets/site-icons/ca7db64aaa263d4c.svg',
+    'https://www.codeready.cn/special-symbols.html': 'assets/site-icons/1bee48e38c7fd025.png',
+    'https://www.codeready.cn/svg-converter.html': 'assets/site-icons/87d5277234fbbbaa.png',
+    'https://www.codeready.cn/texttoinvoice.html': 'assets/site-icons/eefb668e6d0fabd7.svg',
+    'https://www.codeready.cn/white-pic.html': 'assets/site-icons/059e84c1920957bc.svg',
+    'https://www.codeready.cn/whiteboard.html': 'assets/site-icons/d54f879dd96488d0.svg',
+    'https://www.codeready.cn/word-counter.html': 'assets/site-icons/1a660504ac042bac.svg',
+    'https://www.codeready.cn/xcopy.html': 'assets/site-icons/8ec3d8323fc61803.png',
+    'https://www.codeready.cn/yi-gen-xian.html': 'assets/site-icons/41c8540136107c3f.svg',
   };
   const localIcons = typeof siteIcons === 'undefined' ? {} : siteIcons;
   // Include existing cards in the social data view without duplicating their destinations.
@@ -843,7 +876,7 @@
     [tr('交易与履约', 'Sales & fulfillment'), ['customer', 'fulfillment', 'finance']],
     [
       tr('运营与协作', 'Operations'),
-      ['accounts', 'contact', 'hiring', 'resources', 'discovery', 'video_downloads'],
+      ['accounts', 'contact', 'hiring', 'resources', 'discovery', 'video_downloads', 'browser_plugins'],
     ],
     [
       tr('办公与知识管理', 'Office & knowledge'),
