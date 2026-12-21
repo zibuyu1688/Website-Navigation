@@ -1,5 +1,10 @@
 // Official site icons shared by both languages. See assets/site-icons/sources.tsv.
 const siteIcons = {
+  "affiliates.walmart.com": "22a7caf11a409a3c.png",
+  "affitor.com": "9f9c812075ab78d4.png",
+  "business.tiktokshop.com": "14fef9d5678fa638.png",
+  "partners.target.com": "0d2c39e2ec1b999e.png",
+  "www.hubspot.com": "95eedccb2e9d8085.png",
   "www.vecteezy.com": "fallback-vecteezy.svg",
   "ai-removebg.com": "fallback-ai-removebg.svg",
   "photoscissors.com": "54d6ce3149886b73.ico",
