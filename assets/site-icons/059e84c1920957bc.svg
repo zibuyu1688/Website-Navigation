@@ -1,0 +1,63 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="800" height="600" fill="#f5f5f7"/>
+  
+  <!-- Main container -->
+  <rect x="50" y="80" width="700" height="440" fill="white" rx="12" filter="url(#shadow)"/>
+  
+  <!-- Left sidebar -->
+  <rect x="70" y="100" width="180" height="400" fill="#fafafa" rx="8"/>
+  
+  <!-- Color presets title -->
+  <text x="160" y="130" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333" text-anchor="middle">颜色预设</text>
+  
+  <!-- Color preset circles -->
+  <circle cx="100" cy="170" r="20" fill="white" stroke="#ddd" stroke-width="2"/>
+  <circle cx="160" cy="170" r="20" fill="#000000"/>
+  <circle cx="220" cy="170" r="20" fill="#007aff"/>
+  
+  <circle cx="100" cy="230" r="20" fill="#ff3b30"/>
+  <circle cx="160" cy="230" r="20" fill="#34c759"/>
+  <circle cx="220" cy="230" r="20" fill="#ffcc00"/>
+  
+  <circle cx="130" cy="290" r="20" fill="#ff2d55"/>
+  <circle cx="190" cy="290" r="20" fill="#00d4ff"/>
+  
+  <!-- Custom color picker -->
+  <rect x="90" y="340" width="140" height="40" fill="white" stroke="#007aff" stroke-width="2" rx="6"/>
+  <text x="160" y="365" font-family="Arial, sans-serif" font-size="12" fill="#007aff" text-anchor="middle">自定义颜色</text>
+  
+  <!-- Center preview area -->
+  <rect x="280" y="100" width="330" height="400" fill="#ffffff" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+  
+  <!-- Gradient background in preview -->
+  <defs>
+    <linearGradient id="previewGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#007aff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00d4ff;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+  <rect x="295" y="115" width="300" height="370" fill="url(#previewGrad)" rx="6"/>
+  
+  <!-- Fullscreen icon -->
+  <rect x="565" y="455" width="20" height="20" fill="rgba(0,0,0,0.6)" rx="3"/>
+  <path d="M 570 460 L 575 460 L 575 465 M 575 470 L 575 475 L 570 475 M 580 460 L 575 460 M 570 475 L 575 475" stroke="white" stroke-width="1.5" fill="none"/>
+  
+  <!-- Right sidebar -->
+  <rect x="640" y="100" width="90" height="400" fill="#fafafa" rx="8"/>
+  
+  <!-- Resolution dropdown -->
+  <rect x="650" y="130" width="70" height="30" fill="white" stroke="#ddd" stroke-width="1" rx="4"/>
+  <text x="685" y="150" font-family="Arial, sans-serif" font-size="10" fill="#666" text-anchor="middle">1920×1080</text>
+  
+  <!-- Download button -->
+  <rect x="650" y="440" width="70" height="36" fill="#007aff" rx="6"/>
+  <text x="685" y="463" font-family="Arial, sans-serif" font-size="12" fill="white" font-weight="bold" text-anchor="middle">下载</text>
+  
+  <!-- Title -->
+  <text x="400" y="50" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#333" text-anchor="middle">White Pic</text>
+  <text x="400" y="75" font-family="Arial, sans-serif" font-size="14" fill="#666" text-anchor="middle">纯色背景图生成器</text>
+</svg>

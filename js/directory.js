@@ -1,7 +1,36 @@
-// Render both languages from the existing site catalogs. No build step is required.
+// The static build and browser share the same catalog, navigation and card renderer.
 (() => {
   'use strict';
+  const building = typeof module !== 'undefined' && !!module.exports;
   const en = document.documentElement.lang === 'en';
+  const page = document.documentElement.dataset.page || 'home';
+  const slugs = {
+    finance: 'seller-fees',
+    media: 'tiktok-research',
+    ai_writing: 'ai-listing-copy',
+    translate: 'product-translation',
+    customer: 'customer-support',
+    seller_hubs: 'seller-centers',
+    sourcing: 'product-sourcing',
+    ip: 'patents-trademarks',
+    website: 'store-builders',
+    traffic: 'seo-geo-tools',
+    ecommerce_zone: 'product-content',
+    marketing: 'ad-research',
+    fulfillment: 'order-tracking',
+    ai_chat: 'ai-assistants',
+    ai_image: 'ai-image-tools',
+    ai_video: 'ai-video-tools',
+    ai_search: 'ai-search',
+    browser_plugins: 'browser-plugins',
+  };
+  function href(key, english = en) {
+    const slug = slugs[key];
+    const path = slug ? (english ? 'en-' : '') + slug : english ? 'en' : '';
+    const url = !building && location.protocol === 'file:' ? (path || 'index') + '.html' : '/' + path;
+    return url + (!slug && key !== 'home' ? '#' + key : '');
+  }
+  const routeLink = (key) => '<a data-route="' + key + '" href="' + href(key) + '">';
   const tr = (zh, english) => (en ? english : zh);
   const logos = {
     google: 'favicon/google.svg',
@@ -249,6 +278,7 @@
     hiring: [tr('团队与外包', 'Teams & hiring'), 'social'],
     resources: [tr('电商学习与资讯', 'Seller education'), 'book'],
     discovery: [tr('搜索与在线工具', 'Search & utilities'), 'search'],
+    browser_plugins: [tr('浏览器插件', 'Browser extensions'), 'globe'],
     video_downloads: [tr('视频与图片下载', 'Media downloads'), 'download'],
     agents: [tr('AI 办公助手', 'AI assistants'), 'spark'],
     notes: [tr('云笔记与知识库', 'Notes & wikis'), 'book'],
@@ -259,6 +289,7 @@
     translate: [tr('翻译与本地化', 'Translation'), 'globe'],
     meetings: [tr('会议与转写', 'Meetings'), 'audio'],
     models: [tr('模型、评测与订阅', 'AI models & plans'), 'spark'],
+    api_relay: [tr('AI 中转与接口', 'AI relays & APIs'), 'code'],
     ai_chat: ['AI 语言与对话', 'chat'],
     ai_writing: ['AI 写作工具', 'pen'],
     ai_image: ['AI 视觉创作', 'picture'],
@@ -330,6 +361,11 @@
         portrait_custom: 'Portraits',
         resource_model_community: 'Models & communities',
         resource_product_research: 'Product research',
+        api_aggregator: 'One-stop API aggregators',
+        api_infra: 'Low-cost open-model compute',
+        api_gateway: 'No-markup routing gateways',
+        api_selfhost: 'Open-source self-hosted relays',
+        api_compare: 'Live API pricing & speed tests',
         resource_social_data: 'Social data',
         resource_learning_news: 'Learning & news',
         text_to_video: 'Text to video',
@@ -416,6 +452,9 @@
         craft_office: 'Office',
         craft_dev: 'Development',
         craft_third: 'Community',
+        seller_plugin: 'Seller tools',
+        scraping_plugin: 'Scraping & data',
+        design_plugin: 'Design & front-end',
       }
     : {
         workflow: '通用流程',
@@ -442,6 +481,11 @@
         portrait_custom: '人像定制',
         resource_model_community: '模型与社区',
         resource_product_research: '产品研究',
+        api_aggregator: '一站式 API 聚合',
+        api_infra: '低价开源算力云',
+        api_gateway: '官方原价路由网关',
+        api_selfhost: '开源自建中转工具',
+        api_compare: 'API 实时比价与测速',
         resource_social_data: '社媒数据',
         resource_learning_news: '学习与资讯',
         text_to_video: '文生视频',
@@ -528,6 +572,9 @@
         craft_office: '办公',
         craft_dev: '开发',
         craft_third: '社区',
+        seller_plugin: '卖家工具',
+        scraping_plugin: '采集与数据',
+        design_plugin: '设计与前端',
       };
   Object.assign(sub, {
     cn_agents: tr('国内办公助手', 'China assistants'),
@@ -599,8 +646,13 @@
     performance: tr('性能与无障碍', 'Performance & accessibility'),
     privacy: tr('隐私与同意管理', 'Privacy & consent'),
     geo: tr('GEO 与 AI 搜索', 'GEO & AI search'),
+    seo_data: tr('SEO 数据分析', 'SEO analytics'),
+    cashback: tr('返利与优惠', 'Cashback & deals'),
+    domain_hosting: tr('域名与主机', 'Domains & hosting'),
+    payment_gateway: tr('支付网关', 'Payment gateways'),
+    phone_sms: tr('电话与短信', 'Phone & SMS'),
+    creative_tools: tr('创作工具', 'Creative tools'),
     affiliate: tr('联盟分销', 'Affiliate marketing'),
-    commission: tr('推广赚佣金', 'Earn commissions'),
     ugc: tr('UGC 素材', 'UGC production'),
     cro: tr('转化率优化', 'CRO'),
     bnpl: tr('先买后付', 'BNPL'),
@@ -773,6 +825,31 @@
     'https://apps.shopify.com/plug-in-seo': 'assets/site-icons/8c6d36fc5616affb.png',
     'www.tmall.com': 'favicon/天猫.svg',
     'leonardo.ai': 'favicon/Leonardo.AI.svg',
+    // Code Ready tools share one domain, so each page is mapped by its full URL.
+    'https://www.codeready.cn/PVAD.html': 'assets/site-icons/5d8987da243cb7db.png',
+    'https://www.codeready.cn/calculator.html': 'assets/site-icons/0db11c90b2ed36d0.png',
+    'https://www.codeready.cn/certificate.html': 'assets/site-icons/a63df0245ae5e6b0.svg',
+    'https://www.codeready.cn/chequewriting.html': 'assets/site-icons/0eed1dc382ec183d.png',
+    'https://www.codeready.cn/converter.html': 'assets/site-icons/f712b2c87462a8b5.png',
+    'https://www.codeready.cn/delivery-note.html': 'assets/site-icons/19baf695f44118ec.svg',
+    'https://www.codeready.cn/gradient-generator.html': 'assets/site-icons/3b59e96602f6e0bd.svg',
+    'https://www.codeready.cn/hanghai.html': 'assets/site-icons/079dee1c081f2500.jpg',
+    'https://www.codeready.cn/haoping-plugin.html': 'assets/site-icons/ca6ace86cadfe724.svg',
+    'https://www.codeready.cn/hunternote.html': 'assets/site-icons/868dad6c145bffbb.jpg',
+    'https://www.codeready.cn/image-resizer.html': 'assets/site-icons/2c8b78981357e9dc.svg',
+    'https://www.codeready.cn/keyword-collector.html': 'assets/site-icons/2e87538eb8d1a472.svg',
+    'https://www.codeready.cn/markdown-converter.html': 'assets/site-icons/b02d13c4cb10861b.png',
+    'https://www.codeready.cn/marketing-grid.html': 'assets/site-icons/6f71cf6b601f3d57.png',
+    'https://www.codeready.cn/product-catalog-generator.html': 'assets/site-icons/8e624b789faacb0d.svg',
+    'https://www.codeready.cn/social-media-icons.html': 'assets/site-icons/ca7db64aaa263d4c.svg',
+    'https://www.codeready.cn/special-symbols.html': 'assets/site-icons/1bee48e38c7fd025.png',
+    'https://www.codeready.cn/svg-converter.html': 'assets/site-icons/87d5277234fbbbaa.png',
+    'https://www.codeready.cn/texttoinvoice.html': 'assets/site-icons/eefb668e6d0fabd7.svg',
+    'https://www.codeready.cn/white-pic.html': 'assets/site-icons/059e84c1920957bc.svg',
+    'https://www.codeready.cn/whiteboard.html': 'assets/site-icons/d54f879dd96488d0.svg',
+    'https://www.codeready.cn/word-counter.html': 'assets/site-icons/1a660504ac042bac.svg',
+    'https://www.codeready.cn/xcopy.html': 'assets/site-icons/8ec3d8323fc61803.png',
+    'https://www.codeready.cn/yi-gen-xian.html': 'assets/site-icons/41c8540136107c3f.svg',
   };
   const localIcons = typeof siteIcons === 'undefined' ? {} : siteIcons;
   // Include existing cards in the social data view without duplicating their destinations.
@@ -799,7 +876,7 @@
     [tr('交易与履约', 'Sales & fulfillment'), ['customer', 'fulfillment', 'finance']],
     [
       tr('运营与协作', 'Operations'),
-      ['accounts', 'contact', 'hiring', 'resources', 'discovery', 'video_downloads'],
+      ['accounts', 'contact', 'hiring', 'resources', 'discovery', 'video_downloads', 'browser_plugins'],
     ],
     [
       tr('办公与知识管理', 'Office & knowledge'),
@@ -809,6 +886,7 @@
       tr('AI 创作与效率', 'AI tools'),
       [
         'models',
+        'api_relay',
         'ai_chat',
         'ai_writing',
         'ai_image',
@@ -836,7 +914,7 @@
       ecommerce_zone: ['content'],
     },
     marketing: {
-      partners: ['creator_ads', 'affiliate', 'ugc', 'commission'],
+      partners: ['creator_ads', 'affiliate', 'ugc'],
       publicity: ['profiles', 'media_pr', 'press', 'guest_posts'],
     },
     ecommerce_zone: {
@@ -1013,12 +1091,8 @@
       'Microsoft Copilot',
     ].map((n) => data.find((a) => a.n === n)),
   ]);
-  const field = $('#q'),
-    content = $('#content'),
-    root = document.documentElement,
-    select = $('select'),
-    form = $('form');
   function read(k, f) {
+    if (building) return f;
     try {
       return JSON.parse(localStorage.getItem('ai365-' + k)) ?? f;
     } catch {
@@ -1071,12 +1145,10 @@
     video_downloads: tr('素材下载', 'Downloads'),
     media: tr('社媒数据', 'Social data'),
   };
-  $('#top').innerHTML = Object.entries(topKeys)
+  const top = Object.entries(topKeys)
     .map(
       ([k, n]) =>
-        '<a href="#' +
-        k +
-        '">' +
+        routeLink(k) +
         (k === 'github_repos' ? '<img alt="" src="' + logos.github + '">' : '') +
         n +
         '</a>',
@@ -1084,16 +1156,14 @@
     .join('');
   function navLink(k) {
     return (
-      '<a href="#' +
-      k +
-      '">' +
+      routeLink(k) +
       ic(cats[k][1]) +
       esc(cats[k][0]) +
       (k === 'latest' ? '<small>' + inCat(k).length + '</small>' : '') +
       '</a>'
     );
   }
-  $('aside').innerHTML =
+  const sidebarLinks =
     ['home', 'all', 'recent', 'latest'].map(navLink).join('') +
     sections
       .map(
@@ -1108,64 +1178,6 @@
           '</details>',
       )
       .join('');
-  $('#menu').innerHTML = ic('menu');
-  $('#saved').innerHTML = ic('star') + tr('我的收藏', 'Favorites');
-  $('#clear').innerHTML = ic('x');
-  $('#down').innerHTML = ic('down');
-  $('.submit').innerHTML = ic('search') + '<span>' + tr('搜索', 'Search') + '</span>';
-  function theme() {
-    root.classList.toggle('dark', dark);
-    $('#theme').innerHTML = ic(dark ? 'sun' : 'moon');
-  }
-  theme();
-  $('#theme').onclick = () => {
-    dark = !dark;
-    theme();
-    write('dark', dark);
-  };
-  const languageLink = $('#language');
-  languageLink.addEventListener('click', () => {
-    try {
-      localStorage.setItem('preferredLanguage', en ? 'zh' : 'en');
-      sessionStorage.setItem('ipLanguageResolved', '1');
-    } catch {}
-  });
-  // Retain first-visit language detection, preserving shared category links.
-  async function resolveLanguage() {
-    try {
-      const preferred = localStorage.getItem('preferredLanguage');
-      let target = preferred;
-      if (!target && !sessionStorage.getItem('ipLanguageResolved')) {
-        target = await detectLanguageByIP();
-        sessionStorage.setItem('ipLanguageResolved', '1');
-        if (localStorage.getItem('preferredLanguage') || field.value) return;
-      }
-      if (target === (en ? 'zh' : 'en')) location.replace(languageLink.href);
-    } catch {
-      /* Storage or IP lookup unavailable. Keep the current language. */
-    }
-  }
-  const closeMenu = () => document.body.classList.remove('draw');
-  matchMedia('(max-width:1000px)').addEventListener('change', closeMenu);
-  function revealCategory() {
-    const current = $('aside a[href="#' + route + '"]');
-    if (!current) return;
-    const parent = current.closest('details');
-    if (parent) parent.open = true;
-    const sidebar = $('aside');
-    if (
-      current.offsetTop < sidebar.scrollTop ||
-      current.offsetTop + current.offsetHeight > sidebar.scrollTop + sidebar.clientHeight
-    ) {
-      sidebar.scrollTop = Math.max(0, current.offsetTop - 120);
-    }
-  }
-  $('#menu').onclick = () => {
-    document.body.classList.toggle(innerWidth <= 1000 ? 'draw' : 'fold');
-    revealCategory();
-  };
-  $('#shade').onclick = closeMenu;
-
   function extras(item) {
     const links = [
       ...(item.downloads || []),
@@ -1194,11 +1206,13 @@
     'https://www.lingxing.com/': tr('管理库存与跨境订单', 'Manage stock and orders'),
     'https://www.deepl.com/': tr('翻译商品标题和详情', 'Translate product listings'),
   };
+  function cardName({ u, n }) {
+    return u === 'https://sellercentral.amazon.com/' ? tr('亚马逊美国站', 'Amazon US Seller') : names[n] || n;
+  }
   function card(a) {
     const { c, n, u, d, s, l, id } = a,
       saved = fav.includes(u),
-      name =
-        u === 'https://sellercentral.amazon.com/' ? tr('亚马逊美国站', 'Amazon US Seller') : names[n] || n,
+      name = cardName(a),
       kind = c === 'ecommerce_zone' ? sub[s] || cats[c][0] : briefs[n]?.[0] || sub[s] || cats[c][0],
       blurb = sellerText[u] || briefs[n]?.[1] || d;
     const glyph =
@@ -1224,6 +1238,15 @@
           ' 65% 36%)">' +
           esc(n[0].toUpperCase()) +
           '</span>';
+    const payList = a.item?.pay || [];
+    const pay = payList.length
+      ? '<em class="pay-mark">' +
+        tr('支持', '') +
+        payList
+          .map((p) => ({ alipay: tr('支付宝', 'Alipay'), wechat: tr('微信支付', 'WeChat Pay') })[p] || p)
+          .join(' / ') +
+        '</em>'
+      : '';
     return (
       '<article class="card"><a class="entry" href="' +
       esc(u) +
@@ -1237,7 +1260,9 @@
       esc(name) +
       '</strong><span>' +
       esc(kind) +
-      '</span></span><span class="desc">' +
+      '</span>' +
+      pay +
+      '</span><span class="desc">' +
       esc(blurb) +
       '</span></a><button class="star ' +
       (saved ? 'saved' : '') +
@@ -1303,13 +1328,6 @@
       '</select></label>'
     );
   }
-  content.addEventListener('change', (ev) => {
-    if (ev.target.id !== 'category-filter') return;
-    filter = ev.target.value;
-    limit = 32;
-    render();
-    $('#category-filter')?.focus({ preventScroll: true });
-  });
   const tabs = (keys, full = false) =>
     '<div class="tabs ' +
     (full ? 'full' : '') +
@@ -1332,8 +1350,8 @@
       '<section class="section"><div class="heading">' +
       title(cats[c][1], cats[c][0]) +
       tab +
-      '<div class="tools"><a href="#' +
-      c +
+      '<div class="tools"><a aria-label="' + esc(tr('查看全部', 'View all ') + cats[c][0]) + '" href="' +
+      href(c) +
       '" class="secondary">' +
       tr('查看全部', 'View all') +
       '' +
@@ -1376,7 +1394,7 @@
       tr('常用分类', 'Seller shortcuts') +
       '">' +
       ['seller_hubs', 'sourcing', 'website', 'media', 'marketing', 'fulfillment', 'finance', 'agents']
-        .map((k) => '<a href="#' + k + '">' + ic(cats[k][1]) + esc(cats[k][0]) + '</a>')
+        .map((k) => routeLink(k) + ic(cats[k][1]) + esc(cats[k][0]) + '</a>')
         .join('') +
       '</div>' +
       block('ip', ipCards.slice(0, 4), tabs(['patent_search', 'patent_apply', 'mark_search', 'mark_apply'])) +
@@ -1421,7 +1439,7 @@
       ) +
       block('video_downloads', inCat('video_downloads')) +
       block('media', inCat('media').slice(0, width)) +
-      '<a href="#all" class="more">' +
+      '<a href="' + href('all') + '" class="more">' +
       tr('浏览全部工具', 'Browse all tools') +
       ' ' +
       ic('right') +
@@ -1461,9 +1479,6 @@
       电商教程: 'tutorials',
       社媒数据: 'media',
       联盟: 'affiliate',
-      赚佣金: 'commission',
-      推广赚佣金: 'commission',
-      earncommissions: 'commission',
       邮件: 'contact',
       邮箱: 'contact',
       代理: 'ip-proxy',
@@ -1537,11 +1552,18 @@
     content.classList.toggle('list', list);
     $('.cover').classList.toggle('compact', route !== 'home');
     form.classList.toggle('has', !!field.value);
-    for (const a of $$('header a,aside a')) a.classList.toggle('on', a.hash === '#' + route);
-    if (route === 'home') {
-      content.innerHTML = home();
+    for (const a of $$('[data-route]')) a.classList.toggle('on', a.dataset.route === route);
+    for (const el of $$('[data-page-only]')) el.hidden = route !== page;
+    if (useStaticMarkup && page === route && !fav.length && !list &&
+        (route !== 'home' || innerWidth <= 800 || innerWidth > 1110)) {
+      useStaticMarkup = false;
       return;
     }
+    useStaticMarkup = false;
+    content.innerHTML = listing();
+  }
+  function listing() {
+    if (route === 'home') return home();
     const favs = route === 'saved',
       recent = route === 'recent',
       results = route === 'results';
@@ -1585,7 +1607,7 @@
       recent && arr.length
         ? '<button class="secondary" id="wipe">' + tr('清空记录', 'Clear history') + '</button>'
         : '';
-    content.innerHTML =
+    return (
       '<section class="section"><div class="heading">' +
       title(cats[route][1], cats[route][0], arr.length) +
       '<div class="tools">' +
@@ -1598,24 +1620,91 @@
         ? grid(arr.slice(0, limit))
         : '<div class="empty">' +
           empty +
-          '<br><a href="#home">' +
+          '<br><a href="' + href('home') + '">' +
           tr('返回首页', 'Back home') +
           '</a></div>') +
       (arr.length > limit
         ? '<button class="more" id="more">' + tr('加载更多', 'Load more') + '' + ic('down') + '</button>'
         : '') +
-      '</section>';
+      '</section>'
+    );
   }
+
+  if (building) {
+    module.exports = {
+      cats, slugs, href, ic, esc, top, sidebarLinks, inCat, cardName,
+      renderPage(key) {
+        route = key;
+        limit = Infinity;
+        return listing();
+      },
+    };
+    return;
+  }
+  const field = $('#q'),
+    content = $('#content'),
+    root = document.documentElement,
+    select = $('select'),
+    form = $('form');
+  function theme() {
+    root.classList.toggle('dark', dark);
+    $('#theme').innerHTML = ic(dark ? 'sun' : 'moon');
+  }
+  theme();
+  $('#theme').onclick = () => {
+    dark = !dark;
+    theme();
+    write('dark', dark);
+  };
+  const languageLink = $('#language');
+  languageLink.addEventListener('click', () => {
+    try {
+      localStorage.setItem('preferredLanguage', en ? 'zh' : 'en');
+    } catch {}
+  });
+  const closeMenu = () => document.body.classList.remove('draw');
+  matchMedia('(max-width:1000px)').addEventListener('change', closeMenu);
+  function revealCategory() {
+    const current = $('aside a[data-route="' + route + '"]');
+    if (!current) return;
+    const parent = current.closest('details');
+    if (parent) parent.open = true;
+    const sidebar = $('aside');
+    if (
+      current.offsetTop < sidebar.scrollTop ||
+      current.offsetTop + current.offsetHeight > sidebar.scrollTop + sidebar.clientHeight
+    ) {
+      sidebar.scrollTop = Math.max(0, current.offsetTop - 120);
+    }
+  }
+  $('#menu').onclick = () => {
+    document.body.classList.toggle(innerWidth <= 1000 ? 'draw' : 'fold');
+    revealCategory();
+  };
+  $('#shade').onclick = closeMenu;
+
+  content.addEventListener('change', (ev) => {
+    if (ev.target.id !== 'category-filter') return;
+    filter = ev.target.value;
+    limit = 32;
+    render();
+    $('#category-filter')?.focus({ preventScroll: true });
+  });
   function go() {
     const key = location.hash
       .slice(1)
       .replace(/-section$/, '')
       .replaceAll('-', '_');
-    route = Object.hasOwn(cats, key) && key !== 'results' ? key : 'home';
+    // Old shared hash URLs still resolve to their permanent topic pages.
+    if (Object.hasOwn(slugs, key) && key !== page) {
+      location.replace(href(key));
+      return;
+    }
+    route = Object.hasOwn(cats, key) && key !== 'results' ? key : page;
     languageLink.hash = location.hash;
     revealCategory();
     filter = '';
-    limit = 32;
+    limit = slugs[route] ? Infinity : 32;
     field.value = '';
     closeMenu();
     render();
@@ -1629,7 +1718,10 @@
         const dest = data[a.dataset.id].u;
         historyIds = [dest, ...historyIds.filter((u) => u !== dest)].slice(0, 50);
         write('recent', historyIds);
-      } else if (a.getAttribute('href')?.startsWith('#') && a.hash === location.hash) go();
+      } else if (a.href === location.href) {
+        ev.preventDefault();
+        go();
+      }
       return;
     }
     const btn = ev.target.closest('button');
@@ -1665,7 +1757,7 @@
     } else if (t.filter !== undefined) {
       const x = btn.parentNode.scrollLeft;
       filter = t.filter;
-      limit = 32;
+      limit = slugs[route] ? Infinity : 32;
       render();
       if ($('.tabs')) $('.tabs').scrollLeft = x;
     } else if (btn.id === 'more') {
@@ -1746,6 +1838,12 @@
     matchMedia('(max-width:' + breakpoint + 'px)').onchange = () => {
       if (route === 'home') render();
     };
+  let useStaticMarkup = location.protocol !== 'file:';
+  if (location.protocol === 'file:') {
+    for (const a of $$('a[href^="/"]')) {
+      const [slug, hash] = a.getAttribute('href').slice(1).split('#');
+      a.href = (slug || 'index') + '.html' + (hash ? '#' + hash : '');
+    }
+  }
   go();
-  resolveLanguage();
 })();

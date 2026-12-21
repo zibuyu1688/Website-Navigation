@@ -9,7 +9,7 @@
   --surface: #fff;
   --ink: #17243e;
   --text: #44526a;
-  --muted: #738199;
+  --muted: #586b86;
   --hair: #e6ebf2;
   --primary: #2965ed;
   --soft: #ecf3ff;
@@ -118,7 +118,7 @@ header {
   color: var(--primary);
   font-weight: 800;
 }
-.brand svg {
+.brand img {
   width: 37px;
   height: 37px;
 }
@@ -415,7 +415,7 @@ form.has kbd {
   align-items: center;
 }
 .hot span {
-  color: #687f9e;
+  color: #475f80;
 }
 .dark .hot,
 .dark .hot span {
@@ -585,6 +585,23 @@ form.has kbd {
   color: var(--muted);
   font-size: 12px;
   margin-top: 2px;
+}
+.info .pay-mark {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 5px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: var(--soft);
+  color: var(--primary);
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 550;
+  line-height: 18px;
+  white-space: nowrap;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 .desc {
   grid-column: 1/-1;
@@ -842,7 +859,7 @@ form.has kbd {
     gap: 6px;
     font-size: 22px;
   }
-  .brand svg {
+  .brand img {
     width: 32px;
     height: 32px;
   }
@@ -1261,8 +1278,8 @@ form.has kbd {
   color: var(--muted);
   font-size: 13px;
 }
-.site-footer-info h3,
-.site-footer-info h4 {
+.site-footer-info h2 {
+  font-size: 15px;
   margin: 0;
   color: var(--text);
   font-weight: 600;
@@ -1534,3 +1551,106 @@ aside details a {height:38px;padding:0 11px;gap:10px}
 .category-picker{font-size:13px}
 aside details a {height:42px}
 }
+
+/* The short introduction stays to the left of the paper plane. */
+.cover h1 { margin-bottom: 6px; }
+.intro {
+  margin: 0 0 18px;
+  max-width: 62%;
+  color: #39537a;
+  font-size: 14px;
+  text-wrap: pretty;
+}
+.dark .intro { color: #d7e7ff; }
+.compact .intro { display: none; }
+.topic { margin: 24px 0 0; }
+.crumbs {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--text);
+}
+.crumbs .i { width: 14px; height: 14px; }
+.topic h1 {
+  font-size: clamp(22px, 2vw, 30px);
+  white-space: normal;
+  margin: 12px 0 8px;
+  text-wrap: balance;
+}
+.topic p {
+  margin: 0;
+  max-width: 84ch;
+  color: var(--text);
+  line-height: 1.85;
+  text-wrap: pretty;
+}
+.topic p a {
+  display: inline;
+  color: var(--primary);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
+  text-underline-offset: 3px;
+}
+.topic details { margin-top: 8px; }
+.topic summary {
+  cursor: pointer;
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--primary);
+  padding: 6px 0;
+}
+.topic summary::-webkit-details-marker { display: none; }
+.topic summary .i { width: 16px; height: 16px; }
+.topic details[open] .i { transform: rotate(180deg); }
+.topic details p { border-left: 3px solid var(--primary); margin-top: 5px; padding-left: 14px; }
+.topic + #content .section { margin-top: 20px; }
+.guide-index { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 850px) {
+  .guide-index { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .intro { font-size: 13px; max-width: 67%; }
+}
+@media (max-width: 600px) {
+  .cover h1 { white-space: normal; max-width: 70%; margin-top: 0; text-wrap: balance; }
+  .intro { max-width: 63%; text-wrap: balance; margin-bottom: 13px; font-size: 12px; line-height: 1.5; }
+  .topic { margin-top: 17px; }
+  .topic p { font-size: 14px; }
+  .guide-index { grid-template-columns: 1fr; }
+}
+
+.calc-links:not([hidden]) {
+  display:flex; flex-wrap:wrap; gap:8px 24px; margin:18px 0;
+  font-size:14px; font-weight:550; color:var(--primary);
+}
+.calc-links a:hover,.worksheet main a:hover {text-decoration:underline}
+.worksheet header {padding:0 max(5vw, (100vw - 1000px)/2);gap:22px}
+.worksheet .brand {width:auto;padding:0}
+.worksheet header a:last-child {margin-left:auto}
+.worksheet main {margin:0 auto;padding:40px 0;width:min(90%,1000px)}
+.worksheet h1 {white-space:normal;margin-bottom:12px}
+.worksheet h2 {font-size:19px;margin:26px 0 6px}
+.worksheet p {max-width:75ch;color:var(--text);line-height:1.8;margin:6px 0}
+.worksheet main a,.numbers button {color:var(--primary)}
+.calculator {display:grid;grid-template-columns:3fr 2fr;background:var(--surface);border:1px solid var(--hair);border-radius:18px;overflow:hidden;margin:24px 0}
+.numbers {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-content:center;gap:18px;padding:clamp(16px,3vw,36px)}
+.numbers label {font-size:14px;color:var(--text);display:flex;flex-direction:column;justify-content:space-between}
+.numbers input {width:100%;border:1px solid var(--star);padding:10px 12px;border-radius:8px;margin-top:6px;color:var(--ink);font-size:17px}
+.numbers input:invalid {border-color:#c63826}
+.numbers div {grid-column:1/-1}
+.numbers [role=alert] {color:#b33820;margin-left:8px}
+.calculator dl {background:var(--soft);margin:0;padding:clamp(18px,3vw,36px);display:grid;grid-template-columns:1fr auto;align-content:center;align-items:center;gap:12px;font-variant-numeric:tabular-nums}
+.calculator dd {margin:0;font-weight:650;text-align:right;overflow-wrap:anywhere;max-width:20ch}
+.calculator dt:first-child,.calculator dd:first-of-type {grid-column:1/-1}
+.calculator dd:first-of-type {text-align:left;font-size:clamp(30px,4vw,46px);color:var(--primary);border-bottom:1px solid var(--star);padding-bottom:12px}
+@media(max-width:800px){
+ .worksheet header {height:62px}
+ .worksheet main {padding-top:20px}
+ .calculator {grid-template-columns:minmax(0,1fr)}
+ .calc-links:not([hidden]) {display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:13px}
+ .calc-links a {justify-content:start}
+}
+.numbers input {flex:none}
+.numbers input:focus {border-color:var(--primary);box-shadow:0 0 0 3px var(--soft)}

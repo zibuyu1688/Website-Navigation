@@ -1,34 +1,81 @@
-import fs from 'node:fs';
-import path from 'node:path';
+import { calculatorPage, tools } from './calculators.mjs';
+// Regenerate both language versions and the sitemap together. No browser or network needed.
+import { readFileSync, writeFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { createContext, runInContext } from 'node:vm';
+import { pageHTML } from './page.mjs';
+import { topics } from './topics.mjs';
 
-const root = process.cwd();
-const configPath = path.join(root, 'seo.config.json');
-
-if (!fs.existsSync(configPath)) {
-  throw new Error('Missing seo.config.json');
+const root = new URL('../', import.meta.url);
+const read = file => readFileSync(new URL(file, root), 'utf8');
+const config = JSON.parse(read('seo.config.json'));
+const origin = new URL(process.env.SITE_URL || config.siteUrl).origin;
+if (!/^https?:\/\//.test(origin)) throw Error('Invalid site URL');
+const assets = new Map();
+function asset(file) {
+  if (!assets.has(file)) {
+    const version = createHash('sha256').update(read(file)).digest('hex').slice(0, 12);
+    assets.set(file, file + '?v=' + version);
+  }
+  return assets.get(file);
 }
 
-const config = JSON.parse(fs.readFileSync(configPath, 'utf8'));
-const siteUrl = (process.env.SITE_URL || config.siteUrl || '').trim().replace(/\/$/, '');
-const routes = Array.isArray(config.routes) ? config.routes : ['/'];
-
-if (!siteUrl || !/^https?:\/\//.test(siteUrl)) {
-  throw new Error('Invalid siteUrl. Set seo.config.json.siteUrl or SITE_URL env with absolute URL.');
+const output = new Map();
+const urls = [];
+const guide = [
+  '# AI365 (AITool365)', '',
+  '> A bilingual directory of e-commerce and AI tools for online sellers. Each guide includes a worked example and links to the listed services.',
+];
+for (const en of [false, true]) {
+  // Isolate the two classic scripts' top-level declarations. Legacy catalog files
+  // register a DOMContentLoaded handler which is only needed in the browser.
+  const context = createContext({
+    URL, innerWidth: 1440, module: { exports: {} },
+    document: { documentElement: { lang: en ? 'en' : 'zh-CN', dataset: {} }, addEventListener() {} },
+  });
+  for (const name of [en ? 'sites-data-en' : 'sites-data', 'seller-tools', 'site-icons', 'directory']) {
+    const filename = 'js/' + name + '.js';
+    runInContext(read(filename), context, { filename });
+  }
+  const directory = context.module.exports;
+  if (Object.keys(directory.slugs).length !== Object.keys(topics).length) throw Error('Check topic routes');
+  guide.push('', en ? '## English guides' : '## 中文指南', '');
+  for (const key of ['home', ...Object.keys(topics)]) {
+    const route = directory.href(key);
+    if (route.includes('#') || urls.includes(origin + route)) throw Error('Invalid route ' + key);
+    urls.push(origin + route);
+    const [label, summary] = key === 'home'
+      ? (en ? ['Seller directory', 'Search tools and browse seller workflows.'] : ['电商导航', '按卖家日常任务查找工具。'])
+      : topics[key][en ? 'en' : 'zh'];
+    guide.push(`- [${label}](${origin + route}) — ${summary.replace(/[\[\]]/g, '')}`);
+    const file = (route.slice(1) || 'index') + '.html';
+    output.set(file, pageHTML(directory, key, en, origin, asset));
+  }
+  for (const [key, tool] of Object.entries(tools)) {
+    const slug = (en ? 'en-' : '') + tool.slug;
+    const [title, description] = tool[en ? 'en' : 'zh'];
+    if (output.has(slug + '.html')) throw Error('Duplicate URL ' + slug);
+    urls.push(origin + '/' + slug);
+    output.set(slug + '.html', calculatorPage(key, en, origin, directory, asset));
+    guide.push(`- [${title}](${origin}/${slug}) — ${description}`);
+  }
 }
+output.set('llms.txt', guide.join('\n') + '\n');
+output.set('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${urls.map(url => '  <url><loc>' + url + '</loc></url>').join('\n')}
+</urlset>
+`);
+output.set('robots.txt', `User-agent: *
+Allow: /
 
-const now = new Date().toISOString();
-
-const urlset = routes
-  .map((route) => {
-    const loc = `${siteUrl}${route.startsWith('/') ? route : `/${route}`}`;
-    const priority = route === '/' ? '1.0' : '0.9';
-    const changefreq = route === '/' ? 'daily' : 'weekly';
-
-    return `  <url>\n    <loc>${loc}</loc>\n    <lastmod>${now}</lastmod>\n    <changefreq>${changefreq}</changefreq>\n    <priority>${priority}</priority>\n  </url>`;
-  })
-  .join('\n');
-
-const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urlset}\n</urlset>\n`;
-
-fs.writeFileSync(path.join(root, 'sitemap.xml'), xml, 'utf8');
-process.stdout.write(`sitemap.xml generated for ${siteUrl}\n`);
+Sitemap: ${origin}/sitemap.xml
+`);
+for (const [file, content] of output) {
+  if (process.argv.includes('--check')) {
+    if (read(file) !== content) throw Error('Outdated file: ' + file);
+  } else {
+    writeFileSync(new URL(file, root), content);
+  }
+}
+console.log(urls.length + ' pages, llms.txt, sitemap.xml and robots.txt for ' + origin);

@@ -6,6 +6,21 @@
       "source": "/index.html",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/index_backup",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/index_fixed",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/redirector",
+      "destination": "/",
+      "permanent": true
     }
   ],
   "headers": [
@@ -79,36 +94,6 @@
           "value": "1; mode=block"
         }
       ]
-    }
-  ],
-  "rewrites": [
-    {
-      "source": "/robots.txt",
-      "destination": "/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "destination": "/sitemap.xml"
-    },
-    {
-      "source": "/css/:path*",
-      "destination": "/css/:path*"
-    },
-    {
-      "source": "/js/:path*",
-      "destination": "/js/:path*"
-    },
-    {
-      "source": "/assets/:path*",
-      "destination": "/assets/:path*"
-    },
-    {
-      "source": "/favicon/:path*",
-      "destination": "/favicon/:path*"
-    },
-    {
-      "source": "/((?!api/.*).*)",
-      "destination": "/index.html"
     }
   ]
 }

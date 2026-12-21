@@ -1,0 +1,24 @@
+<svg width="640" height="420" viewBox="0 0 640 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="420" rx="36" fill="url(#bg)"/>
+  <rect x="42" y="54" width="556" height="134" rx="24" fill="rgba(255,255,255,0.14)" stroke="rgba(255,255,255,0.58)" stroke-dasharray="8 8"/>
+  <rect x="42" y="220" width="556" height="152" rx="28" fill="white"/>
+  <rect x="78" y="248" width="150" height="48" rx="14" fill="#ECF7FF"/>
+  <rect x="240" y="248" width="150" height="48" rx="14" fill="#2D9DDB" fill-opacity="0.12"/>
+  <rect x="78" y="322" width="118" height="28" rx="14" fill="#2D9DDB" fill-opacity="0.16"/>
+  <rect x="214" y="322" width="118" height="28" rx="14" fill="#2D9DDB" fill-opacity="0.16"/>
+  <rect x="350" y="322" width="118" height="28" rx="14" fill="#2D9DDB" fill-opacity="0.16"/>
+  <rect x="486" y="322" width="76" height="28" rx="14" fill="#2D9DDB"/>
+  <rect x="78" y="110" width="484" height="18" rx="9" fill="white" fill-opacity="0.88"/>
+  <rect x="78" y="138" width="334" height="10" rx="5" fill="white" fill-opacity="0.65"/>
+  <path d="M320 82L335.588 108.5H304.412L320 82Z" fill="white"/>
+  <path d="M489 263H543" stroke="#2D9DDB" stroke-width="10" stroke-linecap="round"/>
+  <path d="M516 236V290" stroke="#2D9DDB" stroke-width="10" stroke-linecap="round"/>
+  <text x="320" y="272" text-anchor="middle" fill="#1D2A38" font-family="'Noto Sans SC', 'PingFang SC', sans-serif" font-size="26" font-weight="700">在线图片改尺寸</text>
+  <text x="320" y="301" text-anchor="middle" fill="#678196" font-family="'Noto Sans SC', 'PingFang SC', sans-serif" font-size="15" font-weight="500">批量缩放 · 固定尺寸 · 本地处理</text>
+  <defs>
+    <linearGradient id="bg" x1="42" y1="34" x2="592" y2="386" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1E9BDB"/>
+      <stop offset="1" stop-color="#79C8F3"/>
+    </linearGradient>
+  </defs>
+</svg>

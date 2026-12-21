@@ -1,7 +1,3 @@
 {
-  "siteUrl": "https://www.aitool365.com",
-  "routes": [
-    "/",
-    "/en.html"
-  ]
+  "siteUrl": "https://www.aitool365.com"
 }

@@ -1,0 +1,130 @@
+<svg width="960" height="640" viewBox="0 0 960 640" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">合格证生成器封面图</title>
+  <desc id="desc">用于首页卡片的合格证生成器专属封面，包含证书页面与印章元素。</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EDF4FF"/>
+      <stop offset="100%" stop-color="#F5EDFF"/>
+    </linearGradient>
+    <linearGradient id="glowA" x1="0" y1="0" x2="200" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F8EF7" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="glowB" x1="700" y1="400" x2="960" y2="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F87171" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#FBBF24" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="paperGrad" x1="250" y1="80" x2="710" y2="580" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFEFB"/>
+      <stop offset="100%" stop-color="#FFF8F0"/>
+    </linearGradient>
+    <linearGradient id="titleBar" x1="278" y1="130" x2="682" y2="130" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#6D28D9"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-6%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="18" flood-color="#1e3a8a" flood-opacity="0.12"/>
+    </filter>
+    <filter id="stampShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="4" stdDeviation="8" flood-color="#be123c" flood-opacity="0.25"/>
+    </filter>
+    <!-- wave bottom -->
+    <linearGradient id="wave" x1="0" y1="500" x2="960" y2="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#BFDBFE" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#DDD6FE" stop-opacity="0.5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="960" height="640" rx="48" fill="url(#bg)"/>
+  <circle cx="140" cy="110" r="110" fill="url(#glowA)"/>
+  <circle cx="840" cy="530" r="160" fill="url(#glowB)"/>
+  <path d="M0 500C180 450 300 420 480 450C660 480 780 560 960 510V640H0Z" fill="url(#wave)"/>
+
+  <!-- Paper card -->
+  <g filter="url(#shadow)">
+    <rect x="248" y="72" width="464" height="516" rx="24" fill="url(#paperGrad)"/>
+
+    <!-- Title bar -->
+    <rect x="248" y="72" width="464" height="56" rx="24" fill="url(#titleBar)"/>
+    <rect x="248" y="96" width="464" height="32" fill="url(#titleBar)"/>
+    <!-- Title text placeholder bars -->
+    <rect x="320" y="90" width="180" height="16" rx="8" fill="#fff" fill-opacity="0.9"/>
+    <rect x="516" y="90" width="80" height="16" rx="8" fill="#fff" fill-opacity="0.4"/>
+
+    <!-- Divider -->
+    <line x1="280" y1="148" x2="680" y2="148" stroke="#E5E7EB" stroke-width="1.5"/>
+
+    <!-- Field rows -->
+    <rect x="280" y="162" width="100" height="12" rx="6" fill="#374151" fill-opacity="0.2"/>
+    <rect x="400" y="162" width="180" height="12" rx="6" fill="#374151" fill-opacity="0.12"/>
+    <line x1="280" y1="184" x2="680" y2="184" stroke="#F3F4F6" stroke-width="1"/>
+
+    <rect x="280" y="198" width="100" height="12" rx="6" fill="#374151" fill-opacity="0.2"/>
+    <rect x="400" y="198" width="220" height="12" rx="6" fill="#374151" fill-opacity="0.12"/>
+    <line x1="280" y1="220" x2="680" y2="220" stroke="#F3F4F6" stroke-width="1"/>
+
+    <rect x="280" y="234" width="100" height="12" rx="6" fill="#374151" fill-opacity="0.2"/>
+    <rect x="400" y="234" width="150" height="12" rx="6" fill="#374151" fill-opacity="0.12"/>
+    <line x1="280" y1="256" x2="680" y2="256" stroke="#F3F4F6" stroke-width="1"/>
+
+    <rect x="280" y="270" width="100" height="12" rx="6" fill="#374151" fill-opacity="0.2"/>
+    <rect x="400" y="270" width="130" height="12" rx="6" fill="#374151" fill-opacity="0.12"/>
+    <line x1="280" y1="292" x2="680" y2="292" stroke="#F3F4F6" stroke-width="1"/>
+
+    <rect x="280" y="306" width="100" height="12" rx="6" fill="#374151" fill-opacity="0.2"/>
+    <rect x="400" y="306" width="90" height="12" rx="6" fill="#374151" fill-opacity="0.12"/>
+    <line x1="280" y1="328" x2="680" y2="328" stroke="#F3F4F6" stroke-width="1"/>
+
+    <!-- Slogan area -->
+    <rect x="280" y="350" width="400" height="14" rx="7" fill="#3B82F6" fill-opacity="0.18"/>
+    <rect x="316" y="374" width="330" height="10" rx="5" fill="#3B82F6" fill-opacity="0.12"/>
+
+    <!-- Bottom area -->
+    <line x1="280" y1="408" x2="680" y2="408" stroke="#E5E7EB" stroke-width="1.2"/>
+    <rect x="280" y="424" width="130" height="12" rx="6" fill="#374151" fill-opacity="0.15"/>
+  </g>
+
+  <!-- Stamp (red circle) -->
+  <g filter="url(#stampShadow)" transform="translate(574, 400)">
+    <!-- outer circle -->
+    <circle cx="70" cy="70" r="67" stroke="#DC2626" stroke-width="3.5" fill="#fff" fill-opacity="0.92"/>
+    <!-- inner light fill -->
+    <circle cx="70" cy="70" r="64" fill="#FEF2F2" fill-opacity="0.7"/>
+    <!-- QS text -->
+    <text x="70" y="62"
+          text-anchor="middle"
+          font-size="38"
+          font-weight="900"
+          fill="#DC2626"
+          font-family="Arial, sans-serif">QS</text>
+    <!-- company line 1 -->
+    <text x="70" y="84"
+          text-anchor="middle"
+          font-size="11"
+          font-weight="700"
+          fill="#DC2626"
+          font-family="'Noto Sans SC', 'SimHei', sans-serif">义乌市黄丰包装</text>
+    <!-- company line 2 -->
+    <text x="70" y="99"
+          text-anchor="middle"
+          font-size="11"
+          font-weight="700"
+          fill="#DC2626"
+          font-family="'Noto Sans SC', 'SimHei', sans-serif">制品有限公司</text>
+    <!-- inspector -->
+    <text x="70" y="116"
+          text-anchor="middle"
+          font-size="11"
+          fill="#DC2626"
+          font-family="'Noto Sans SC', 'SimHei', sans-serif">检01</text>
+  </g>
+
+  <!-- Decorative dots -->
+  <circle cx="218" cy="300" r="6" fill="#6366F1" fill-opacity="0.3"/>
+  <circle cx="198" cy="340" r="4" fill="#818CF8" fill-opacity="0.25"/>
+  <circle cx="232" cy="355" r="3" fill="#A5B4FC" fill-opacity="0.3"/>
+  <circle cx="758" cy="130" r="8" fill="#F87171" fill-opacity="0.3"/>
+  <circle cx="780" cy="160" r="5" fill="#FCA5A5" fill-opacity="0.25"/>
+</svg>

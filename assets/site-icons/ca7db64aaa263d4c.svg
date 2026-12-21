@@ -1,0 +1,110 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="800" height="600" fill="#1a1a2e"/>
+  
+  <!-- Header -->
+  <defs>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  
+  <rect x="0" y="0" width="800" height="100" fill="url(#headerGrad)"/>
+  <text x="400" y="50" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="white" text-anchor="middle">社交媒体图标生成器</text>
+  <text x="400" y="80" font-family="Arial, sans-serif" font-size="14" fill="rgba(255,255,255,0.9)" text-anchor="middle">为邮件签名创建专业的社交媒体图标</text>
+  
+  <!-- Main Content Area -->
+  <rect x="40" y="120" width="360" height="440" fill="#16213e" rx="12" filter="url(#shadow)"/>
+  <rect x="420" y="120" width="340" height="440" fill="#16213e" rx="12" filter="url(#shadow)"/>
+  
+  <!-- Left Panel - Platform Selection -->
+  <text x="60" y="155" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="white">选择社交媒体平台</text>
+  
+  <!-- Platform Icons Grid (示例) -->
+  <!-- Row 1 -->
+  <rect x="60" y="175" width="80" height="80" fill="#0f1729" rx="8" filter="url(#shadow)"/>
+  <text x="100" y="215" font-family="Arial, sans-serif" font-size="32" text-anchor="middle">📘</text>
+  <text x="100" y="245" font-family="Arial, sans-serif" font-size="11" fill="white" text-anchor="middle">Facebook</text>
+  
+  <rect x="155" y="175" width="80" height="80" fill="#0f1729" rx="8" filter="url(#shadow)"/>
+  <text x="195" y="215" font-family="Arial, sans-serif" font-size="32" text-anchor="middle">📷</text>
+  <text x="195" y="245" font-family="Arial, sans-serif" font-size="11" fill="white" text-anchor="middle">Instagram</text>
+  
+  <rect x="250" y="175" width="80" height="80" fill="#0f1729" rx="8" filter="url(#shadow)"/>
+  <text x="290" y="215" font-family="Arial, sans-serif" font-size="32" text-anchor="middle">💬</text>
+  <text x="290" y="245" font-family="Arial, sans-serif" font-size="11" fill="white" text-anchor="middle">微信</text>
+  
+  <!-- Row 2 -->
+  <rect x="60" y="270" width="80" height="80" fill="rgba(102, 126, 234, 0.2)" rx="8" stroke="#667eea" stroke-width="2" filter="url(#shadow)"/>
+  <text x="100" y="310" font-family="Arial, sans-serif" font-size="32" text-anchor="middle">🔴</text>
+  <text x="100" y="340" font-family="Arial, sans-serif" font-size="11" fill="white" text-anchor="middle">微博</text>
+  
+  <rect x="155" y="270" width="80" height="80" fill="rgba(102, 126, 234, 0.2)" rx="8" stroke="#667eea" stroke-width="2" filter="url(#shadow)"/>
+  <text x="195" y="310" font-family="Arial, sans-serif" font-size="32" text-anchor="middle">🎵</text>
+  <text x="195" y="340" font-family="Arial, sans-serif" font-size="11" fill="white" text-anchor="middle">抖音</text>
+  
+  <rect x="250" y="270" width="80" height="80" fill="#0f1729" rx="8" filter="url(#shadow)"/>
+  <text x="290" y="310" font-family="Arial, sans-serif" font-size="32" text-anchor="middle">📺</text>
+  <text x="290" y="340" font-family="Arial, sans-serif" font-size="11" fill="white" text-anchor="middle">B站</text>
+  
+  <!-- Row 3 -->
+  <rect x="60" y="365" width="80" height="80" fill="#0f1729" rx="8" filter="url(#shadow)"/>
+  <text x="100" y="405" font-family="Arial, sans-serif" font-size="32" text-anchor="middle">💼</text>
+  <text x="100" y="435" font-family="Arial, sans-serif" font-size="11" fill="white" text-anchor="middle">LinkedIn</text>
+  
+  <rect x="155" y="365" width="80" height="80" fill="#0f1729" rx="8" filter="url(#shadow)"/>
+  <text x="195" y="405" font-family="Arial, sans-serif" font-size="32" text-anchor="middle">📖</text>
+  <text x="195" y="435" font-family="Arial, sans-serif" font-size="11" fill="white" text-anchor="middle">小红书</text>
+  
+  <rect x="250" y="365" width="80" height="80" fill="#0f1729" rx="8" filter="url(#shadow)"/>
+  <text x="290" y="405" font-family="Arial, sans-serif" font-size="32" text-anchor="middle">🐙</text>
+  <text x="290" y="435" font-family="Arial, sans-serif" font-size="11" fill="white" text-anchor="middle">GitHub</text>
+  
+  <!-- Generate Button -->
+  <defs>
+    <linearGradient id="btnGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect x="60" y="480" width="270" height="50" fill="url(#btnGrad)" rx="8" filter="url(#shadow)"/>
+  <text x="195" y="512" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="white" text-anchor="middle">生成社交媒体图标</text>
+  
+  <!-- Right Panel - Preview -->
+  <text x="440" y="155" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="white">预览</text>
+  
+  <!-- Preview Box -->
+  <rect x="440" y="175" width="300" height="180" fill="#0f1729" rx="8"/>
+  
+  <!-- Generated Icons in Preview -->
+  <circle cx="510" cy="265" r="28" fill="#E6162D"/>
+  <path d="M 510 250 L 510 280 M 500 265 L 520 265" stroke="white" stroke-width="3"/>
+  
+  <circle cx="590" cy="265" r="28" fill="#FE2C55"/>
+  <text x="590" y="275" font-family="Arial, sans-serif" font-size="24" fill="white" text-anchor="middle">♪</text>
+  
+  <circle cx="670" cy="265" r="28" fill="#00A1D6"/>
+  <text x="670" y="275" font-family="Arial, sans-serif" font-size="24" fill="white" text-anchor="middle">B</text>
+  
+  <!-- Action Buttons -->
+  <rect x="440" y="375" width="145" height="45" fill="#27ae60" rx="8" filter="url(#shadow)"/>
+  <text x="512" y="403" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="white" text-anchor="middle">复制 HTML</text>
+  
+  <rect x="595" y="375" width="145" height="45" fill="#667eea" rx="8" filter="url(#shadow)"/>
+  <text x="667" y="403" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="white" text-anchor="middle">下载图标</text>
+  
+  <!-- HTML Code Section -->
+  <text x="440" y="445" font-family="Arial, sans-serif" font-size="14" fill="white">HTML 代码</text>
+  <rect x="440" y="460" width="300" height="85" fill="#0f1729" rx="8"/>
+  
+  <!-- Code Text -->
+  <text x="450" y="480" font-family="Courier New, monospace" font-size="9" fill="#e0e0e0">&lt;div style="display: flex;"&gt;</text>
+  <text x="450" y="495" font-family="Courier New, monospace" font-size="9" fill="#e0e0e0">  &lt;a href="#" style="..."&gt;</text>
+  <text x="450" y="510" font-family="Courier New, monospace" font-size="9" fill="#e0e0e0">    &lt;svg ...&gt;&lt;/svg&gt;</text>
+  <text x="450" y="525" font-family="Courier New, monospace" font-size="9" fill="#e0e0e0">  &lt;/a&gt;</text>
+  <text x="450" y="540" font-family="Courier New, monospace" font-size="9" fill="#e0e0e0">&lt;/div&gt;</text>
+</svg>

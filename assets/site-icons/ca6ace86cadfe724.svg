@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" role="img" aria-labelledby="title desc">
+  <title id="title">好评插件</title>
+  <desc id="desc">用于 1688 卖家订单自动评价的 Chrome 和 Edge 浏览器插件</desc>
+  <defs>
+    <linearGradient id="bg" x1="60" y1="28" x2="730" y2="392" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF7ED"/>
+      <stop offset="1" stop-color="#FFE1B5"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="190" y1="92" x2="365" y2="302" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF8A1F"/>
+      <stop offset="1" stop-color="#F05A00"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#B94C00" flood-opacity=".18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="420" rx="36" fill="url(#bg)"/>
+  <circle cx="690" cy="68" r="92" fill="#FFB454" opacity=".18"/>
+  <circle cx="92" cy="388" r="122" fill="#FF8A1F" opacity=".10"/>
+  <g filter="url(#shadow)">
+    <rect x="118" y="72" width="232" height="232" rx="52" fill="url(#orange)"/>
+    <path d="M155 120h158a21 21 0 0 1 21 21v91a21 21 0 0 1-21 21h-70l-45 34 11-34h-54a21 21 0 0 1-21-21v-91a21 21 0 0 1 21-21Z" fill="#fff"/>
+    <path d="m234 140 14 28 31 5-23 22 6 31-28-15-28 15 6-31-23-22 31-5 14-28Z" fill="#FFB000"/>
+    <circle cx="313" cy="250" r="44" fill="#087F5B"/>
+    <path d="m291 250 14 14 30-34" fill="none" stroke="#fff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g fill="#542B13">
+    <text x="402" y="164" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Microsoft YaHei',sans-serif" font-size="56" font-weight="800">好评插件</text>
+    <text x="405" y="215" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Microsoft YaHei',sans-serif" font-size="23" font-weight="600" opacity=".72">1688 卖家自动评价助手</text>
+  </g>
+  <g transform="translate(404 254)">
+    <rect width="114" height="42" rx="21" fill="#fff" opacity=".82"/>
+    <rect x="126" width="104" height="42" rx="21" fill="#fff" opacity=".82"/>
+    <text x="57" y="28" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="17" font-weight="700" fill="#8A430D">Chrome</text>
+    <text x="178" y="28" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="17" font-weight="700" fill="#8A430D">Edge</text>
+  </g>
+</svg>
