@@ -21,6 +21,26 @@
       "source": "/redirector",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/1688-cost-calculator",
+      "destination": "/product-sourcing",
+      "permanent": true
+    },
+    {
+      "source": "/roas-calculator",
+      "destination": "/seller-profit-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/en-1688-cost-calculator",
+      "destination": "/en-product-sourcing",
+      "permanent": true
+    },
+    {
+      "source": "/en-roas-calculator",
+      "destination": "/en-seller-profit-calculator",
+      "permanent": true
     }
   ],
   "headers": [

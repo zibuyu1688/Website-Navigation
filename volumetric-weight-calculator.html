@@ -14,23 +14,25 @@
 <meta property="og:url" content="https://www.aitool365.com/volumetric-weight-calculator">
 <meta property="og:image" content="https://www.aitool365.com/assets/directory/share-zh.png">
 <link rel="icon" href="assets/directory/plane.svg">
-<link rel="stylesheet" href="css/directory.css?v=8b15cad6339f">
+<link rel="stylesheet" href="css/directory.css?v=ae373fc1315a">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"跨境物流体积重计算器","url":"https://www.aitool365.com/volumetric-weight-calculator","description":"输入单箱包装后的外尺寸与重量，比较实重和体积重。示例采用 5000，实际系数、最低计费重和进位方式以承运商报价为准。","inLanguage":"zh-CN","applicationCategory":"BusinessApplication","operatingSystem":"Web"}</script>
-<script defer src="js/calculators.js?v=3e1718d3de01"></script>
+<script defer src="js/calculators.js?v=ca2b9ef88dcc"></script>
 </head>
 <body class="worksheet">
 <header><a class="brand" href="/"><img alt="" src="assets/directory/plane.svg"><span>AI<b>365</b></span></a>
 <a href="/">卖家导航</a><a hreflang="en" href="/en-volumetric-weight-calculator">EN</a></header>
 <main><h1>跨境物流体积重计算器</h1><p>输入单箱包装后的外尺寸与重量，比较实重和体积重。示例采用 5000，实际系数、最低计费重和进位方式以承运商报价为准。</p>
 <noscript>请启用 JavaScript 试算其他数值。<style>.calculator{display:none}</style></noscript>
+
 <div class="calculator" data-calc="weight">
 <div class="numbers"><label>长 (cm)<input required type="number" min="0.01" max="1000000000" step="any" value="40"></label><label>宽 (cm)<input required type="number" min="0.01" max="1000000000" step="any" value="30"></label><label>高 (cm)<input required type="number" min="0.01" max="1000000000" step="any" value="25"></label><label>实重 (kg)<input required type="number" min="0.001" max="1000000000" step="any" value="4"></label><label>体积系数 (cm³/kg)<input required type="number" min="1" max="1000000000" step="any" value="5000"></label>
 <div><button type="button">恢复示例</button>
 <span role="alert" hidden>请检查数值范围与数量。</span></div></div>
-<dl aria-live="polite"><dt>预估计费重</dt><dd><output data-unit=" kg" data-precision="3">6.000 kg</output></dd><dt>体积重</dt><dd><output data-unit=" kg" data-precision="3">6.000 kg</output></dd><dt>实重</dt><dd><output data-unit=" kg" data-precision="3">4.000 kg</output></dd></dl>
+<div class="summary" id="results"><dl aria-live="polite"><dt>预估计费重</dt><dd><output data-unit=" kg" data-precision="3">6.000 kg</output></dd><dt>体积重</dt><dd><output data-unit=" kg" data-precision="3">6.000 kg</output></dd><dt>实重</dt><dd><output data-unit=" kg" data-precision="3">4.000 kg</output></dd></dl></div>
 </div>
+
 <h2>计算公式</h2><p>体积重 (kg) = 长 × 宽 × 高 (cm) ÷ 体积系数。预估计费重取实重和体积重中的较大值，未应用承运商进位。</p>
 <h2>计算示例</h2><p>外箱 40 × 30 × 25 厘米，实重 4 千克。按系数 5000 算，体积重为 6 千克。若把箱高降至 20 厘米，体积重降至 4.8 千克。</p>
 <p>参考资料 <a href="https://www.dhl.com/discover/en-gb/ship-with-dhl/products-and-services/weight-and-dimensions">DHL Express ↗</a></p>
 <p><a href="/order-tracking">相关指南 · 订单、ERP 与物流</a></p>
-<div class="calc-links" data-page-only><a href="/seller-profit-calculator">电商单件利润计算器</a><a href="/1688-cost-calculator">1688 采购成本计算器</a><a href="/roas-calculator">广告 ROAS 与保本点计算器</a></div></main></body></html>
+</main></body></html>

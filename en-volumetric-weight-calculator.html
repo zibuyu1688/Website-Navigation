@@ -14,23 +14,25 @@
 <meta property="og:url" content="https://www.aitool365.com/en-volumetric-weight-calculator">
 <meta property="og:image" content="https://www.aitool365.com/assets/directory/share-en.png">
 <link rel="icon" href="assets/directory/plane.svg">
-<link rel="stylesheet" href="css/directory.css?v=8b15cad6339f">
+<link rel="stylesheet" href="css/directory.css?v=ae373fc1315a">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Volumetric weight calculator","url":"https://www.aitool365.com/en-volumetric-weight-calculator","description":"Compare actual and dimensional weight for one packed parcel. The example uses 5,000. Check the divisor, minimum and rounding rules with your carrier.","inLanguage":"en","applicationCategory":"BusinessApplication","operatingSystem":"Web"}</script>
-<script defer src="js/calculators.js?v=3e1718d3de01"></script>
+<script defer src="js/calculators.js?v=ca2b9ef88dcc"></script>
 </head>
 <body class="worksheet">
 <header><a class="brand" href="/en"><img alt="" src="assets/directory/plane.svg"><span>AI<b>365</b></span></a>
 <a href="/en">Seller tools</a><a hreflang="zh-CN" href="/volumetric-weight-calculator">中文</a></header>
 <main><h1>Volumetric weight calculator</h1><p>Compare actual and dimensional weight for one packed parcel. The example uses 5,000. Check the divisor, minimum and rounding rules with your carrier.</p>
 <noscript>Enable JavaScript to change the example values.<style>.calculator{display:none}</style></noscript>
+
 <div class="calculator" data-calc="weight">
 <div class="numbers"><label>Length (cm)<input required type="number" min="0.01" max="1000000000" step="any" value="40"></label><label>Width (cm)<input required type="number" min="0.01" max="1000000000" step="any" value="30"></label><label>Height (cm)<input required type="number" min="0.01" max="1000000000" step="any" value="25"></label><label>Actual weight (kg)<input required type="number" min="0.001" max="1000000000" step="any" value="4"></label><label>Divisor (cm³/kg)<input required type="number" min="1" max="1000000000" step="any" value="5000"></label>
 <div><button type="button">Reset example</button>
 <span role="alert" hidden>Check amounts and quantities.</span></div></div>
-<dl aria-live="polite"><dt>Estimated chargeable weight</dt><dd><output data-unit=" kg" data-precision="3">6.000 kg</output></dd><dt>Volumetric weight</dt><dd><output data-unit=" kg" data-precision="3">6.000 kg</output></dd><dt>Actual weight</dt><dd><output data-unit=" kg" data-precision="3">4.000 kg</output></dd></dl>
+<div class="summary" id="results"><dl aria-live="polite"><dt>Estimated chargeable weight</dt><dd><output data-unit=" kg" data-precision="3">6.000 kg</output></dd><dt>Volumetric weight</dt><dd><output data-unit=" kg" data-precision="3">6.000 kg</output></dd><dt>Actual weight</dt><dd><output data-unit=" kg" data-precision="3">4.000 kg</output></dd></dl></div>
 </div>
+
 <h2>Formula</h2><p>Volumetric weight (kg) = length × width × height in cm ÷ divisor. The estimate takes the greater of actual and volumetric weight before carrier rounding.</p>
 <h2>Worked example</h2><p>A 40 × 30 × 25 cm parcel weighing 4 kg has a dimensional weight of 6 kg at a divisor of 5,000. Reducing height to 20 cm brings it down to 4.8 kg.</p>
 <p>Reference <a href="https://www.dhl.com/discover/en-gb/ship-with-dhl/products-and-services/weight-and-dimensions">DHL Express ↗</a></p>
 <p><a href="/en-order-tracking">Related guide · ERP &amp; shipping</a></p>
-<div class="calc-links" data-page-only><a href="/en-seller-profit-calculator">E-commerce profit calculator</a><a href="/en-1688-cost-calculator">1688 sourcing cost calculator</a><a href="/en-roas-calculator">ROAS and break-even calculator</a></div></main></body></html>
+</main></body></html>

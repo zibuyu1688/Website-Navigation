@@ -1775,6 +1775,8 @@
     const groups =
       route === 'all' ? categories : [...new Set(arr.map((a) => (grouped ? a.c : a.s)))].filter(Boolean);
     if (filter) arr = route === 'all' ? inCat(filter) : arr.filter((a) => filter === (grouped ? a.c : a.s));
+    const localTools = route === 'toolbox' ? calculatorCards('') :
+      results && !filter ? calculatorCards(field.value) : '';
     const empty = favs
       ? tr('点击工具卡片右上角的星标，就能收藏常用工具。', 'Select the star on a tool to save it here.')
       : recent
@@ -1807,17 +1809,17 @@
         : '';
     return (
       '<section class="section"><div class="heading">' +
-      title(cats[route][1], cats[route][0], arr.length) +
+      title(cats[route][1], cats[route][0], arr.length + (localTools.match(/<a href=/g) || []).length) +
       '<div class="tools">' +
       clear +
       sw() +
       '</div></div>' +
-      (route === 'toolbox' ? calculatorLinks : '') +
+      localTools +
       note +
       (grouped && groups.length > 10 ? categoryPicker(groups) : groups.length > 1 ? tabs(groups, true) : '') +
       (arr.length
         ? grid(arr.slice(0, limit))
-        : '<div class="empty">' +
+        : localTools ? '' : '<div class="empty">' +
           empty +
           '<br><a href="' + href('home') + '">' +
           tr('返回首页', 'Back home') +
@@ -1829,7 +1831,23 @@
     );
   }
 
-  const calculatorLinks = building ? '' : ($('.calc-links')?.outerHTML || '');
+  function calculatorCards(query) {
+    const items = [
+      ['seller-profit-calculator', tr('亚马逊利润计算器','Amazon profit calculator'),
+        tr('比较 FBA 与自发货，反推售价与广告保本线','Compare FBA and FBM, target prices and break-even ads'),
+        'amazon 亚马逊 利润计算 定价 保本 acos roas profit pricing'],
+      ['volumetric-weight-calculator', tr('跨境物流体积重计算器','Volumetric weight calculator'),
+        tr('比较实重和体积重，估算计费重量','Compare actual and dimensional shipping weight'),
+        '物流 体积重 计费重量 volumetric dimensional weight'],
+    ].filter(([,name,,tags]) => !query || normalize(name + ' ' + tags).includes(normalize(query)));
+    if (!items.length) return '';
+    return '<div class="calc-cards">' + items.map(([slug, name, desc]) => {
+      const file = !building && location.protocol === 'file:';
+      const url = (file ? '' : '/') + (en ? 'en-' : '') + slug + (file ? '.html' : '');
+      return '<a href="' + url + '">' + ic('calc') + '<span><strong>' + name +
+        '</strong><small>' + desc + '</small></span>' + ic('right') + '</a>';
+    }).join('') + '</div>';
+  }
   if (building) {
     module.exports = {
       cats, slugs, href, ic, esc, top, sidebarLinks, inCat, cardName, search,

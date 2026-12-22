@@ -4,28 +4,27 @@ export const tools = {
   profit: {
     slug: 'seller-profit-calculator', related: 'finance',
     fields: [
-      ['单件售价','Selling price',100,0.01], ['采购成本','Product cost',38],
-      ['单件运费','Shipping',12], ['平台费率 (%)','Platform fee (%)',15,0,100],
-      ['单件广告费','Ad cost per item',10], ['其他单件成本','Other costs per item',4],
+      ['商品售价 ($)','Item price ($)',29.99,0.01], ['买家支付运费 ($)','Shipping collected ($)',0],
+      ['汇率 · 1 美元兑人民币','CNY per USD',7,0.0001,1000], ['采购单价 (¥)','Purchase price (¥)',42],
+      ['包装费 (¥)','Packaging (¥)',2], ['头程运费 (¥)','Inbound freight (¥)',8],
+      ['关税及清关 (¥)','Duty & clearance (¥)',4], ['FBA 配送费 ($)','FBA fulfillment ($)',4.5],
+      ['自发货运费及处理费 ($)','FBM shipping & handling ($)',6], ['FBA 仓储及入库费 ($)','FBA storage & placement ($)',0.5],
+      ['每单广告费 ($)','Ads per order ($)',3], ['退货损失分摊 ($)','Expected return loss ($)',0.5],
+      ['其他费用 ($)','Other expenses ($)',0.5], ['销售佣金率 (%)','Referral fee (%)',15,0,99.99],
+      ['最低佣金 ($)','Minimum referral fee ($)',0.3], ['目标利润率 (%)','Target margin (%)',20,0,99.99],
+      ['广告转化率 (%)','Ad conversion (%)',10,0,100], ['预计月销量 (件)','Monthly units',300,1,1e8,1],
     ],
-    results: [['单件贡献利润','Contribution per item'],['贡献利润率','Contribution margin','%'],['平台费用','Platform fees'],['合计成本','Total cost']],
-    zh: ['电商单件利润计算器','按单件售价、采购成本、运费、平台费率和广告费估算贡献利润。金额请统一币种，未填入的税费、退货及固定开支不计入结果。','单件贡献利润 = 售价 × (1 − 平台费率) − 采购成本 − 运费 − 广告费 − 其他成本。贡献利润率 = 单件贡献利润 ÷ 售价。','售价 100 元，平台费率 15%，采购、物流、广告和其他费用共 64 元。每件剩余 21 元用于覆盖固定开支和产生利润。'],
-    en: ['E-commerce profit calculator','Estimate contribution per item after product, shipping, platform and ad costs. Use one currency. Only costs entered here are included.','Contribution = price × (1 − fee rate) − product cost − shipping − ads − other costs. Divide by price for the contribution margin.','On a sale of 100 with a 15% fee and 64 in other costs, 21 remains to cover overhead and profit.'],
-  },
-  sourcing: {
-    slug: '1688-cost-calculator', related: 'sourcing',
-    fields: [['采购件数','Units ordered',500,1,100000000,1],['采购单价','Unit price',3.2],['整批运费','Batch freight',80],['打样等整批费用','Samples and setup',60],['不可售件数','Unsellable units',10,0,100000000,1]],
-    results: [['每件可售商品成本','Cost per sellable unit'],['整批总成本','Batch total'],['可售件数','Sellable units','',0]],
-    zh: ['1688 采购成本计算器','比较供应商报价时，把整批运费、打样费和损耗分摊到可售商品。统一使用同一种货币，不可售件数须小于采购件数。','每件可售商品成本 =（采购件数 × 单价 + 整批运费 + 打样等费用）÷（采购件数 − 不可售件数）。','订购 500 件，每件 3.2 元，加运费 80 元、打样费 60 元，共 1740 元。若有 10 件无法销售，每件可售商品实际约为 3.55 元。'],
-    en: ['1688 sourcing cost calculator','Compare supplier quotes after allocating freight, samples and losses. Use a single currency. Unsellable units must be fewer than units ordered.','Cost per sellable unit = (quantity × unit price + freight + setup) ÷ (quantity − unsellable units).','500 units at 3.20 plus 80 freight and 60 setup cost 1,740. With 10 rejected units, the cost is about 3.55 per sellable unit.'],
-  },
-  roas: {
-    slug: 'roas-calculator', related: 'marketing',
-    fields: [['广告归因销售额','Attributed revenue',5000],['广告花费','Ad spend',1000,0.01],['广告前贡献利润率 (%)','Pre-ad contribution margin (%)',30,0.01,100]],
-    results: [['广告支出回报率','Return on ad spend','×'],['百分比','As a percentage','%'],['保本 ROAS','Break-even ROAS','×'],['扣广告后贡献利润','Contribution after ads']],
-    source: ['Google Ads','https://support.google.com/google-ads/answer/6268637'],
-    zh: ['广告 ROAS 与保本点计算器','用同一归因周期的销售额与广告花费计算 ROAS。广告前贡献利润率需先扣除采购、运费和平台费等变动成本。','ROAS = 广告归因销售额 ÷ 广告费。保本 ROAS = 1 ÷ 广告前贡献利润率。此处保本只考虑已计入的变动成本和广告费。','广告费 1000 元带来 5000 元销售额，ROAS 为 5 倍。广告前贡献利润率为 30% 时，保本线约 3.33 倍，扣除广告后还剩 500 元。'],
-    en: ['ROAS and break-even calculator','Use sales and spend from the same attribution window. Deduct variable costs such as product, shipping and marketplace fees before entering the pre-ad margin.','ROAS = attributed revenue ÷ ad spend. Break-even ROAS = 1 ÷ pre-ad contribution margin. This threshold excludes fixed overhead.','Spend of 1,000 on sales of 5,000 yields 5× ROAS. A 30% pre-ad margin implies a 3.33× break-even point and 500 in contribution after ads.'],
+    results: [
+      ['单件预估利润','Profit per unit',' USD'],['利润率','Margin','%'],['折合人民币','Profit in CNY',' CNY'],
+      ['预计月利润','Monthly profit',' USD'],['保本售价','Break-even price',' USD'],['目标利润率所需售价','Target selling price',' USD'],
+      ['到岸成本','Landed cost',' USD'],['销售佣金','Referral fee',' USD'],['履约与仓储','Fulfillment & storage',' USD'],
+      ['单件总成本','Total cost',' USD'],['FBA 单件利润','FBA profit',' USD'],['自发货单件利润','FBM profit',' USD'],
+      ['每单广告费上限','Ad budget per sale',' USD'],['保本 ACoS','Break-even ACoS','%'],
+      ['保本 ROAS','Break-even ROAS','×'],['保本点击单价','Break-even CPC',' USD',3],
+    ],
+    source: ['Amazon US · Selling fees','https://sell.amazon.com/pricing'],
+    zh: ['亚马逊利润计算器','美国站 · 比较 FBA 与自发货的单件利润，按目标利润率反推售价。金额按每单一件填写，汇率、费用和销量均为可修改的示例。','利润 = 售价 + 买家支付运费 − 到岸成本 − 佣金 − 履约仓储 − 广告 − 退货损失 − 其他费用。利润率按含运费收入计算。佣金取比例金额与最低佣金中的较高值。反推售价时保持单件成本不变，向上取整到美分。','按示例，采购、包装、头程和关税共 56 元，折合 8 美元。售价 29.99 美元，FBA 配送和仓储共 5 美元，扣除佣金、广告、退货和其他费用后，单件约赚 8.49 美元。'],
+    en: ['Amazon profit calculator','US store · Compare FBA and merchant fulfillment and solve for a target margin. Assume one unit per order. Exchange rates, fees and volumes are editable examples.','Profit is price plus shipping collected less landed cost, the higher of percentage or minimum commission, fulfillment, storage, advertising, returns and other costs. Margin includes shipping revenue. Required prices assume fixed unit costs and round up to cents.','The example converts CNY 56 to USD 8. With a $29.99 price and $5 FBA fulfillment and storage, profit after referral fees, ads, returns and other costs is about $8.49.'],
   },
   weight: {
     slug: 'volumetric-weight-calculator', related: 'fulfillment',
@@ -37,16 +36,32 @@ export const tools = {
   },
 };
 
-export function links(en, current) {
-  return `<div class="calc-links" data-page-only>${Object.entries(tools).filter(([k]) => k !== current).map(([,tool]) =>
-    `<a href="/${en?'en-':''}${tool.slug}">${tool[en?'en':'zh'][0]}</a>`).join('')}</div>`;
-}
 export function calculatorPage(key,en,origin,d,asset) {
   const tool=tools[key], lang=en?'en':'zh-CN', t=(a,b)=>en?b:a;
   const [heading,desc,formula,example]=tool[t('zh','en')];
   const url=english=>origin+'/'+(english?'en-':'')+tool.slug;
   const home=d.href('home'), title=heading+' | AI365';
   const defaults=calculations[key](tool.fields.map(f=>f[2]));
+  const amazon = key === 'profit';
+  const groups = {
+    0: t('售价与汇率','Price & exchange rate'), 3: t('采购与头程','Landed cost'),
+    7: t('履约方案','Fulfillment'), 10: t('运营成本','Operating expenses'),
+    13: t('美国站佣金','US referral fee'), 15: t('销售目标','Sales goals'),
+  };
+  const categories = [
+    ['家居与厨房','Home and Kitchen',15], ['办公用品','Office Products',15],
+    ['玩具与游戏','Toys and Games',15], ['电脑','Computers',8],
+    ['消费电子','Consumer Electronics',8], ['自定义费率','Custom',null],
+  ];
+  function group(i) {
+    if (!amazon || !groups[i]) return '';
+    let html = `<h2>${groups[i]}</h2>`;
+    if (i === 7) html += `<label class="wide">${t('主方案 · 下方两种报价均可填写','Primary method · enter both quotes to compare')}
+      <select id="mode"><option value="fba">FBA · ${t('亚马逊配送','Amazon fulfillment')}</option><option value="fbm">FBM · ${t('卖家自发货','Merchant fulfillment')}</option></select></label>`;
+    if (i === 13) html += `<label class="wide">${t('商品类目 · 仅预设固定费率类目','Category · flat-rate examples only')}
+      <select id="category">${categories.map(([zh,eng,rate])=>`<option value="${rate===null?'custom':eng}" data-rate="${rate}">${t(zh,eng)}${rate===null?'':' · '+rate+'%'}</option>`).join('')}</select></label>`;
+    return html;
+  }
   const schema={'@context':'https://schema.org','@type':'WebApplication',name:heading,url:url(en),description:desc,inLanguage:lang,applicationCategory:'BusinessApplication',operatingSystem:'Web'};
   return `<!doctype html>
 <html lang="${lang}">
@@ -73,16 +88,20 @@ export function calculatorPage(key,en,origin,d,asset) {
 <a href="${home}">${t('卖家导航','Seller tools')}</a><a hreflang="${t('en','zh-CN')}" href="${url(!en).slice(origin.length)}">${t('EN','中文')}</a></header>
 <main><h1>${heading}</h1><p>${desc}</p>
 <noscript>${t('请启用 JavaScript 试算其他数值。','Enable JavaScript to change the example values.')}<style>.calculator{display:none}</style></noscript>
+${amazon?`<a class="jump-results" href="#results">${t('查看单件利润 ↓','View profit ↓')}<b id="quick-profit">${defaults[0].toFixed(2)} USD</b></a>`:''}
 <div class="calculator" data-calc="${key}">
-<div class="numbers">${tool.fields.map(([zh,english,value,min=0,max=1e9,step='any'])=>`<label>${t(zh,english)}<input required type="number" min="${min}" max="${max}" step="${step}" value="${value}"></label>`).join('')}
+<div class="numbers">${tool.fields.map(([zh,english,value,min=0,max=1e9,step='any'],i)=>`${group(i)}<label>${t(zh,english)}<input required type="number" min="${min}" max="${max}" step="${step}" value="${value}"></label>`).join('')}
 <div><button type="button">${t('恢复示例','Reset example')}</button>
 <span role="alert" hidden>${t('请检查数值范围与数量。','Check amounts and quantities.')}</span></div></div>
-<dl aria-live="polite">${tool.results.map(([zh,english,unit='',digits=2],i)=>`<dt>${t(zh,english)}</dt><dd><output data-unit="${unit}" data-precision="${digits}">${defaults[i].toFixed(digits)+unit}</output></dd>`).join('')}</dl>
+<div class="summary" id="results"><dl aria-live="polite">${tool.results.map(([zh,english,unit='',digits=2],i)=>`${amazon && [6,10,12].includes(i)?'<dt class="result-group">'+({6:t('成本明细','Unit costs'),10:t('履约对比','Fulfillment comparison'),12:t('广告保本线','Advertising limits')})[i]+'</dt>':''}<dt>${t(zh,english)}</dt><dd><output data-unit="${unit}" data-precision="${digits}">${defaults[i].toFixed(digits)+unit}</output></dd>`).join('')}</dl>${amazon?'<p id="ad-note" role="status"></p>':''}</div>
 </div>
+${amazon?`<h2>${t('如何使用广告保本线','Reading ad limits')}</h2>
+<p>${t('按一单一件、广告归因销售额不含运费估算。每单可承担的广告费为广告前利润，除以商品售价得到保本 ACoS，倒数为保本 ROAS。保本点击单价等于广告前利润乘以广告转化率。没有正利润空间时，比例显示为破折号。','Assumes one unit per attributed order, excluding shipping from ad revenue. Break-even ACoS is pre-ad profit divided by item price. ROAS is its reciprocal. CPC equals pre-ad profit times conversion rate. A dash means no positive threshold.')}</p>
+<p>${t('两种履约方案共用到岸成本。请按实际账单填写配送与仓储报价，有差异的物流费用计入各方案。未填的税费和固定开支不计入。分段计费类目请另行核对，预设不含优惠或附加费。','Both options share landed cost. Enter actual quotes and include route differences in the respective fulfillment costs. Unentered overhead and taxes are excluded. Verify tiered categories separately. Presets exclude promotions and surcharges.')}</p>`:''}
 <h2>${t('计算公式','Formula')}</h2><p>${formula}</p>
 <h2>${t('计算示例','Worked example')}</h2><p>${example}</p>
 ${tool.source?`<p>${t('参考资料','Reference')} <a href="${tool.source[1]}">${tool.source[0]} ↗</a></p>`:''}
 <p><a href="${d.href(tool.related)}">${t('相关指南','Related guide')} · ${d.esc(d.cats[tool.related][0])}</a></p>
-${links(en,key)}</main></body></html>
+</main></body></html>
 `;
 }

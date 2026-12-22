@@ -3,34 +3,40 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>电商单件利润计算器 | AI365</title>
-<meta name="description" content="按单件售价、采购成本、运费、平台费率和广告费估算贡献利润。金额请统一币种，未填入的税费、退货及固定开支不计入结果。">
+<title>亚马逊利润计算器 | AI365</title>
+<meta name="description" content="美国站 · 比较 FBA 与自发货的单件利润，按目标利润率反推售价。金额按每单一件填写，汇率、费用和销量均为可修改的示例。">
 <link rel="canonical" href="https://www.aitool365.com/seller-profit-calculator">
 <link rel="alternate" hreflang="zh-CN" href="https://www.aitool365.com/seller-profit-calculator">
 <link rel="alternate" hreflang="en" href="https://www.aitool365.com/en-seller-profit-calculator">
 <link rel="alternate" hreflang="x-default" href="https://www.aitool365.com/seller-profit-calculator">
-<meta property="og:title" content="电商单件利润计算器 | AI365">
-<meta property="og:description" content="按单件售价、采购成本、运费、平台费率和广告费估算贡献利润。金额请统一币种，未填入的税费、退货及固定开支不计入结果。">
+<meta property="og:title" content="亚马逊利润计算器 | AI365">
+<meta property="og:description" content="美国站 · 比较 FBA 与自发货的单件利润，按目标利润率反推售价。金额按每单一件填写，汇率、费用和销量均为可修改的示例。">
 <meta property="og:url" content="https://www.aitool365.com/seller-profit-calculator">
 <meta property="og:image" content="https://www.aitool365.com/assets/directory/share-zh.png">
 <link rel="icon" href="assets/directory/plane.svg">
-<link rel="stylesheet" href="css/directory.css?v=8b15cad6339f">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"电商单件利润计算器","url":"https://www.aitool365.com/seller-profit-calculator","description":"按单件售价、采购成本、运费、平台费率和广告费估算贡献利润。金额请统一币种，未填入的税费、退货及固定开支不计入结果。","inLanguage":"zh-CN","applicationCategory":"BusinessApplication","operatingSystem":"Web"}</script>
-<script defer src="js/calculators.js?v=3e1718d3de01"></script>
+<link rel="stylesheet" href="css/directory.css?v=ae373fc1315a">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"亚马逊利润计算器","url":"https://www.aitool365.com/seller-profit-calculator","description":"美国站 · 比较 FBA 与自发货的单件利润，按目标利润率反推售价。金额按每单一件填写，汇率、费用和销量均为可修改的示例。","inLanguage":"zh-CN","applicationCategory":"BusinessApplication","operatingSystem":"Web"}</script>
+<script defer src="js/calculators.js?v=ca2b9ef88dcc"></script>
 </head>
 <body class="worksheet">
 <header><a class="brand" href="/"><img alt="" src="assets/directory/plane.svg"><span>AI<b>365</b></span></a>
 <a href="/">卖家导航</a><a hreflang="en" href="/en-seller-profit-calculator">EN</a></header>
-<main><h1>电商单件利润计算器</h1><p>按单件售价、采购成本、运费、平台费率和广告费估算贡献利润。金额请统一币种，未填入的税费、退货及固定开支不计入结果。</p>
+<main><h1>亚马逊利润计算器</h1><p>美国站 · 比较 FBA 与自发货的单件利润，按目标利润率反推售价。金额按每单一件填写，汇率、费用和销量均为可修改的示例。</p>
 <noscript>请启用 JavaScript 试算其他数值。<style>.calculator{display:none}</style></noscript>
+<a class="jump-results" href="#results">查看单件利润 ↓<b id="quick-profit">8.49 USD</b></a>
 <div class="calculator" data-calc="profit">
-<div class="numbers"><label>单件售价<input required type="number" min="0.01" max="1000000000" step="any" value="100"></label><label>采购成本<input required type="number" min="0" max="1000000000" step="any" value="38"></label><label>单件运费<input required type="number" min="0" max="1000000000" step="any" value="12"></label><label>平台费率 (%)<input required type="number" min="0" max="100" step="any" value="15"></label><label>单件广告费<input required type="number" min="0" max="1000000000" step="any" value="10"></label><label>其他单件成本<input required type="number" min="0" max="1000000000" step="any" value="4"></label>
+<div class="numbers"><h2>售价与汇率</h2><label>商品售价 ($)<input required type="number" min="0.01" max="1000000000" step="any" value="29.99"></label><label>买家支付运费 ($)<input required type="number" min="0" max="1000000000" step="any" value="0"></label><label>汇率 · 1 美元兑人民币<input required type="number" min="0.0001" max="1000" step="any" value="7"></label><h2>采购与头程</h2><label>采购单价 (¥)<input required type="number" min="0" max="1000000000" step="any" value="42"></label><label>包装费 (¥)<input required type="number" min="0" max="1000000000" step="any" value="2"></label><label>头程运费 (¥)<input required type="number" min="0" max="1000000000" step="any" value="8"></label><label>关税及清关 (¥)<input required type="number" min="0" max="1000000000" step="any" value="4"></label><h2>履约方案</h2><label class="wide">主方案 · 下方两种报价均可填写
+      <select id="mode"><option value="fba">FBA · 亚马逊配送</option><option value="fbm">FBM · 卖家自发货</option></select></label><label>FBA 配送费 ($)<input required type="number" min="0" max="1000000000" step="any" value="4.5"></label><label>自发货运费及处理费 ($)<input required type="number" min="0" max="1000000000" step="any" value="6"></label><label>FBA 仓储及入库费 ($)<input required type="number" min="0" max="1000000000" step="any" value="0.5"></label><h2>运营成本</h2><label>每单广告费 ($)<input required type="number" min="0" max="1000000000" step="any" value="3"></label><label>退货损失分摊 ($)<input required type="number" min="0" max="1000000000" step="any" value="0.5"></label><label>其他费用 ($)<input required type="number" min="0" max="1000000000" step="any" value="0.5"></label><h2>美国站佣金</h2><label class="wide">商品类目 · 仅预设固定费率类目
+      <select id="category"><option value="Home and Kitchen" data-rate="15">家居与厨房 · 15%</option><option value="Office Products" data-rate="15">办公用品 · 15%</option><option value="Toys and Games" data-rate="15">玩具与游戏 · 15%</option><option value="Computers" data-rate="8">电脑 · 8%</option><option value="Consumer Electronics" data-rate="8">消费电子 · 8%</option><option value="custom" data-rate="null">自定义费率</option></select></label><label>销售佣金率 (%)<input required type="number" min="0" max="99.99" step="any" value="15"></label><label>最低佣金 ($)<input required type="number" min="0" max="1000000000" step="any" value="0.3"></label><h2>销售目标</h2><label>目标利润率 (%)<input required type="number" min="0" max="99.99" step="any" value="20"></label><label>广告转化率 (%)<input required type="number" min="0" max="100" step="any" value="10"></label><label>预计月销量 (件)<input required type="number" min="1" max="100000000" step="1" value="300"></label>
 <div><button type="button">恢复示例</button>
 <span role="alert" hidden>请检查数值范围与数量。</span></div></div>
-<dl aria-live="polite"><dt>单件贡献利润</dt><dd><output data-unit="" data-precision="2">21.00</output></dd><dt>贡献利润率</dt><dd><output data-unit="%" data-precision="2">21.00%</output></dd><dt>平台费用</dt><dd><output data-unit="" data-precision="2">15.00</output></dd><dt>合计成本</dt><dd><output data-unit="" data-precision="2">79.00</output></dd></dl>
+<div class="summary" id="results"><dl aria-live="polite"><dt>单件预估利润</dt><dd><output data-unit=" USD" data-precision="2">8.49 USD</output></dd><dt>利润率</dt><dd><output data-unit="%" data-precision="2">28.31%</output></dd><dt>折合人民币</dt><dd><output data-unit=" CNY" data-precision="2">59.44 CNY</output></dd><dt>预计月利润</dt><dd><output data-unit=" USD" data-precision="2">2547.45 USD</output></dd><dt>保本售价</dt><dd><output data-unit=" USD" data-precision="2">20.00 USD</output></dd><dt>目标利润率所需售价</dt><dd><output data-unit=" USD" data-precision="2">26.16 USD</output></dd><dt class="result-group">成本明细</dt><dt>到岸成本</dt><dd><output data-unit=" USD" data-precision="2">8.00 USD</output></dd><dt>销售佣金</dt><dd><output data-unit=" USD" data-precision="2">4.50 USD</output></dd><dt>履约与仓储</dt><dd><output data-unit=" USD" data-precision="2">5.00 USD</output></dd><dt>单件总成本</dt><dd><output data-unit=" USD" data-precision="2">21.50 USD</output></dd><dt class="result-group">履约对比</dt><dt>FBA 单件利润</dt><dd><output data-unit=" USD" data-precision="2">8.49 USD</output></dd><dt>自发货单件利润</dt><dd><output data-unit=" USD" data-precision="2">7.49 USD</output></dd><dt class="result-group">广告保本线</dt><dt>每单广告费上限</dt><dd><output data-unit=" USD" data-precision="2">11.49 USD</output></dd><dt>保本 ACoS</dt><dd><output data-unit="%" data-precision="2">38.32%</output></dd><dt>保本 ROAS</dt><dd><output data-unit="×" data-precision="2">2.61×</output></dd><dt>保本点击单价</dt><dd><output data-unit=" USD" data-precision="3">1.149 USD</output></dd></dl><p id="ad-note" role="status"></p></div>
 </div>
-<h2>计算公式</h2><p>单件贡献利润 = 售价 × (1 − 平台费率) − 采购成本 − 运费 − 广告费 − 其他成本。贡献利润率 = 单件贡献利润 ÷ 售价。</p>
-<h2>计算示例</h2><p>售价 100 元，平台费率 15%，采购、物流、广告和其他费用共 64 元。每件剩余 21 元用于覆盖固定开支和产生利润。</p>
-
+<h2>如何使用广告保本线</h2>
+<p>按一单一件、广告归因销售额不含运费估算。每单可承担的广告费为广告前利润，除以商品售价得到保本 ACoS，倒数为保本 ROAS。保本点击单价等于广告前利润乘以广告转化率。没有正利润空间时，比例显示为破折号。</p>
+<p>两种履约方案共用到岸成本。请按实际账单填写配送与仓储报价，有差异的物流费用计入各方案。未填的税费和固定开支不计入。分段计费类目请另行核对，预设不含优惠或附加费。</p>
+<h2>计算公式</h2><p>利润 = 售价 + 买家支付运费 − 到岸成本 − 佣金 − 履约仓储 − 广告 − 退货损失 − 其他费用。利润率按含运费收入计算。佣金取比例金额与最低佣金中的较高值。反推售价时保持单件成本不变，向上取整到美分。</p>
+<h2>计算示例</h2><p>按示例，采购、包装、头程和关税共 56 元，折合 8 美元。售价 29.99 美元，FBA 配送和仓储共 5 美元，扣除佣金、广告、退货和其他费用后，单件约赚 8.49 美元。</p>
+<p>参考资料 <a href="https://sell.amazon.com/pricing">Amazon US · Selling fees ↗</a></p>
 <p><a href="/seller-fees">相关指南 · 收款、利润与风控</a></p>
-<div class="calc-links" data-page-only><a href="/1688-cost-calculator">1688 采购成本计算器</a><a href="/roas-calculator">广告 ROAS 与保本点计算器</a><a href="/volumetric-weight-calculator">跨境物流体积重计算器</a></div></main></body></html>
+</main></body></html>

@@ -24,9 +24,7 @@
 - [AI 商品文案与英文润色工具](https://www.aitool365.com/ai-listing-copy) — 用 ChatGPT 从商品参数表起草标题和五点描述，再用 Grammarly 检查英文语法。发布前逐项检查尺寸和数量。
 - [跨境商品翻译与本地化工具](https://www.aitool365.com/product-translation) — 用沉浸式翻译对照阅读外语网页，用 Google 翻译 初译短句。品牌名、型号和单位应单独校对。
 - [电商客服与复购工具](https://www.aitool365.com/customer-support) — 用微信客服承接微信渠道的售前咨询，使用 WhatsApp Business 处理海外客户消息。按咨询类型整理常用答复。
-- [电商单件利润计算器](https://www.aitool365.com/seller-profit-calculator) — 按单件售价、采购成本、运费、平台费率和广告费估算贡献利润。金额请统一币种，未填入的税费、退货及固定开支不计入结果。
-- [1688 采购成本计算器](https://www.aitool365.com/1688-cost-calculator) — 比较供应商报价时，把整批运费、打样费和损耗分摊到可售商品。统一使用同一种货币，不可售件数须小于采购件数。
-- [广告 ROAS 与保本点计算器](https://www.aitool365.com/roas-calculator) — 用同一归因周期的销售额与广告花费计算 ROAS。广告前贡献利润率需先扣除采购、运费和平台费等变动成本。
+- [亚马逊利润计算器](https://www.aitool365.com/seller-profit-calculator) — 美国站 · 比较 FBA 与自发货的单件利润，按目标利润率反推售价。金额按每单一件填写，汇率、费用和销量均为可修改的示例。
 - [跨境物流体积重计算器](https://www.aitool365.com/volumetric-weight-calculator) — 输入单箱包装后的外尺寸与重量，比较实重和体积重。示例采用 5000，实际系数、最低计费重和进位方式以承运商报价为准。
 
 ## English guides
@@ -51,7 +49,5 @@
 - [AI listing copy and editing tools](https://www.aitool365.com/en-ai-listing-copy) — Use ChatGPT to draft listing bullets from specifications, then review English grammar in Grammarly. Verify dimensions and quantities before publishing.
 - [Product translation and localization tools](https://www.aitool365.com/en-product-translation) — Read pages side by side with Immersive Translate and draft short translations in Google Translate. Verify brands, units and models manually.
 - [E-commerce support and retention tools](https://www.aitool365.com/en-customer-support) — Use WeChat Customer Service for WeChat inquiries or WhatsApp Business for customer messages. Group reusable replies by question type.
-- [E-commerce profit calculator](https://www.aitool365.com/en-seller-profit-calculator) — Estimate contribution per item after product, shipping, platform and ad costs. Use one currency. Only costs entered here are included.
-- [1688 sourcing cost calculator](https://www.aitool365.com/en-1688-cost-calculator) — Compare supplier quotes after allocating freight, samples and losses. Use a single currency. Unsellable units must be fewer than units ordered.
-- [ROAS and break-even calculator](https://www.aitool365.com/en-roas-calculator) — Use sales and spend from the same attribution window. Deduct variable costs such as product, shipping and marketplace fees before entering the pre-ad margin.
+- [Amazon profit calculator](https://www.aitool365.com/en-seller-profit-calculator) — US store · Compare FBA and merchant fulfillment and solve for a target margin. Assume one unit per order. Exchange rates, fees and volumes are editable examples.
 - [Volumetric weight calculator](https://www.aitool365.com/en-volumetric-weight-calculator) — Compare actual and dimensional weight for one packed parcel. The example uses 5,000. Check the divisor, minimum and rounding rules with your carrier.

@@ -1621,11 +1621,7 @@ aside details a {height:42px}
   .guide-index { grid-template-columns: 1fr; }
 }
 
-.calc-links:not([hidden]) {
-  display:flex; flex-wrap:wrap; gap:8px 24px; margin:18px 0;
-  font-size:14px; font-weight:550; color:var(--primary);
-}
-.calc-links a:hover,.worksheet main a:hover {text-decoration:underline}
+.worksheet main a:hover {text-decoration:underline}
 .worksheet header {padding:0 max(5vw, (100vw - 1000px)/2);gap:22px}
 .worksheet .brand {width:auto;padding:0}
 .worksheet header a:last-child {margin-left:auto}
@@ -1649,8 +1645,6 @@ aside details a {height:42px}
  .worksheet header {height:62px}
  .worksheet main {padding-top:20px}
  .calculator {grid-template-columns:minmax(0,1fr)}
- .calc-links:not([hidden]) {display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:13px}
- .calc-links a {justify-content:start}
 }
 .numbers input {flex:none}
 .numbers input:focus {border-color:var(--primary);box-shadow:0 0 0 3px var(--soft)}
@@ -1683,4 +1677,33 @@ aside details a {height:42px}
   .hot button { flex:none }
   .featured .entry { padding:11px; gap:5px }
   .featured .info { width:100%; padding:0 }
+}
+
+.calc-cards {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px;margin:16px 0}
+.calc-cards a {display:flex;gap:12px;align-items:center;padding:18px;background:var(--surface);border:1px solid var(--hair);border-radius:12px}
+.calc-cards a:hover {border-color:var(--primary)}
+.calc-cards .i {color:var(--primary);flex:none;width:22px;height:22px}
+.calc-cards .i:last-child {margin-left:auto;width:16px}
+.calc-cards small {display:block;margin-top:4px;color:var(--muted)}
+.calculator .summary {background:var(--soft);min-width:0}
+.calculator[data-calc=profit] {overflow:visible;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:start}
+.calculator[data-calc=profit] .summary {position:sticky;top:calc(var(--head) + 12px);border-radius:16px;max-height:calc(100vh - var(--head) - 24px);overflow:auto}
+.calculator[data-calc=profit] dl {padding:24px;gap:8px 14px;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+.calculator[data-calc=profit] dd {max-width:none}
+.calculator .result-group,.numbers h2,.numbers .wide {grid-column:1/-1}
+.numbers h2,.calculator .result-group {border-top:1px solid var(--hair);padding-top:14px;font-size:16px;font-weight:650;margin:4px 0 0}
+.numbers h2:first-child {border:0;padding-top:0;margin:0}
+.numbers select {padding:10px 12px;background:var(--subtle);margin-top:6px;border-radius:8px;width:100%;color:var(--ink)}
+.numbers button {background:var(--soft);border-radius:8px;padding:8px 14px}
+.calculator .loss,#ad-note {color:#b33820}
+#ad-note:not(:empty) {padding:0 24px 12px}
+#ad-note:empty {display:none}
+.jump-results {display:none}
+@media(max-width:800px){
+  .calculator[data-calc=profit] {grid-template-columns:minmax(0,1fr)}
+  .calculator[data-calc=profit] .summary {position:static;max-height:none;scroll-margin-top:80px}
+  .calculator[data-calc=profit] .numbers {gap:12px}
+  .calculator[data-calc=profit] dl {font-size:14px;padding:18px}
+  .worksheet .jump-results {display:flex;align-items:center;justify-content:space-between;position:sticky;top:62px;background:#2055c4;color:white;padding:10px 16px;border-radius:10px;z-index:2}
+  .worksheet:has(#results:target) .jump-results {position:static}
 }

@@ -2,11 +2,30 @@ import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import calc from '../js/calculators.js';
 
-assert.deepEqual(calc.profit([100,38,12,15,10,4]),[21,21,15,79]);
-assert.equal(calc.profit([80,90,0,0,0,0])[0],-10);
-assert.equal(calc.sourcing([500,3.2,80,60,10])[0].toFixed(2),'3.55');
-assert.equal(calc.sourcing([10,3,0,0,10]),null);
-assert.deepEqual(calc.roas([5000,1000,30]),[5,500,100/30,500]);
+import { tools } from './calculators.mjs';
+const example = tools.profit.fields.map(f=>f[2]);
+const set = (array,index,value) => array.map((item,i) => i === index ? value : item);
+const estimate = calc.profit(example);
+assert.equal(estimate[0].toFixed(2),'8.49');
+assert.equal(estimate[6],8);
+assert.equal(estimate[5],26.16);
+assert.equal(estimate[4],20);
+assert.equal(estimate[0]-calc.profit(example,'fbm')[0],1);
+assert.equal(estimate[15].toFixed(3),'1.149');
+assert.equal(calc.profit([1,...example.slice(1)])[7],0.30);
+assert.equal(calc.profit([1,...example.slice(1)])[14],null);
+assert.equal(calc.profit(set(example,15,90))[5],null);
+for (const minimum of [0,0.3,8]) for (const shipping of [0,3]) {
+  const args = set(set(example,1,shipping),14,minimum);
+  for (const mode of ['fba','fbm']) {
+    const result = calc.profit(args,mode);
+    for (const [index,margin] of [[4,0],[5,20]]) {
+      const price = result[index];
+      assert(calc.profit(set(args,0,price),mode)[1] >= margin - 1e-8);
+      assert(calc.profit(set(args,0,price-0.01),mode)[1] < margin);
+    }
+  }
+}
 assert.equal(calc.weight([40,30,25,4,5000])[0],6);
 assert.equal(calc.weight([40,30,25,8,6000])[0],8);
 
@@ -19,6 +38,7 @@ const alternates = new Map();
 assert(urls.length > 0);
 for (const url of urls) {
   const html = read((new URL(url).pathname.slice(1) || 'index') + '.html');
+  assert(!/calc-links|1688-cost-calculator|roas-calculator/.test(html), url);
   const title = html.match(/<title>(.*?)<\/title>/)[1];
   assert(!titles.has(title), title);
   titles.add(title);
@@ -63,6 +83,8 @@ for (const lang of ['zh-CN', 'en']) {
   assert.equal(search('做主图')[0].u, inCat('seller_ai')[0].u);
   assert.equal(search('写标题')[0].u, 'https://chatgpt.com/');
   assert.equal(search('去掉图片背景')[0].u, 'https://www.remove.bg/');
+  const toolbox = renderPage('toolbox');
+  assert(toolbox.includes('seller-profit-calculator') && toolbox.includes('volumetric-weight-calculator'));
   const cards = Array.from(renderPage('home').matchAll(/class="entry" href="([^"]+)"/g), m => m[1]);
   assert.equal(cards.length, new Set(cards).size);
 }

@@ -1,4 +1,3 @@
-import { links } from './calculators.mjs';
 import { topics } from './topics.mjs';
 
 export function pageHTML(d, key, en, origin, asset) {
@@ -130,7 +129,6 @@ export function pageHTML(d, key, en, origin, asset) {
           </form>
           ${home ? `<div class="hot"><span>${t('常用搜索','Try')}</span>${hot.map(n=>`<button>${n}</button>`).join('')}</div>` : ''}
         </div>${guide}
-        ${home || ['sourcing','finance','marketing','fulfillment'].includes(key) ? links(en) : ''}
         <div id="content">${renderPage(key).replaceAll('</article>', '</article>\n')}</div>
         ${home ? `<section class="section" data-page-only>
           <h2 class="title">${ic('book')}${t('卖家工具选用指南','Seller tool guides')}</h2>
