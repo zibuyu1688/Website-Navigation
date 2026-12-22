@@ -1654,3 +1654,33 @@ aside details a {height:42px}
 }
 .numbers input {flex:none}
 .numbers input:focus {border-color:var(--primary);box-shadow:0 0 0 3px var(--soft)}
+
+/* Seller channels and compact launch cards */
+#top { min-width:0; overflow-x:auto; scrollbar-width:none; gap:clamp(14px,1.6vw,28px) }
+#top a { display:flex; flex:none; font-size:14px }
+#top a[data-route="seller_ai"] { color:#7444cf; font-weight:700 }
+.dark #top a[data-route="seller_ai"] { color:#c5adff }
+.channels { display:flex; gap:6px; overflow-x:auto; scrollbar-width:none; margin:0 0 14px; padding:2px }
+.channels button { flex:none; font-size:14px; font-weight:550; padding:7px 14px; color:var(--text); border-radius:8px }
+.channels button:hover { color:var(--primary); background:var(--soft) }
+.channels [aria-pressed=true],.channels [aria-pressed=true]:hover { color:white; background:#245fd6 }
+.featured .heading { margin-bottom:8px }
+.card { border-radius:12px }
+.grid { gap:12px }
+.featured .desc,.featured .pay-mark { display:none }
+@media(min-width:801px){
+  .entry { grid-template-columns:36px minmax(0,1fr); gap:10px; padding:15px }
+  .logo { width:36px; height:36px }
+  .info strong { font-size:15px }
+  .featured .entry { padding:13px 12px }
+  .featured .star { top:6px; right:5px }
+}
+@media(max-width:800px){
+  #top { gap:19px }
+  .channels button { padding:6px 10px; font-size:13px }
+  .grid { gap:9px }
+  .hot { overflow:auto; white-space:nowrap; justify-content:flex-start; scrollbar-width:none }
+  .hot button { flex:none }
+  .featured .entry { padding:11px; gap:5px }
+  .featured .info { width:100%; padding:0 }
+}

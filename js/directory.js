@@ -5,6 +5,7 @@
   const en = document.documentElement.lang === 'en';
   const page = document.documentElement.dataset.page || 'home';
   const slugs = {
+    seller_ai: 'ecommerce-ai',
     finance: 'seller-fees',
     media: 'tiktok-research',
     ai_writing: 'ai-listing-copy',
@@ -250,6 +251,12 @@
       .replaceAll('<', '&lt;')
       .replaceAll('>', '&gt;');
   const cats = {
+    local_market: [tr('国内电商', 'China'), 'store'],
+    global_market: [tr('跨境电商', 'Global'), 'globe'],
+    popular_ai: [tr('热门 AI', 'Popular AI'), 'spark'],
+    seller_ai: [tr('电商 AI', 'AI for sellers'), 'spark'],
+    toolbox: [tr('电商工具箱', 'Toolkit'), 'calc'],
+    design_tools: [tr('图片处理与设计', 'Image tools'), 'picture'],
     home: ['首页推荐', 'home'],
     all: ['全部工具', 'grid'],
     recent: ['最近使用', 'history'],
@@ -290,9 +297,9 @@
     meetings: [tr('会议与转写', 'Meetings'), 'audio'],
     models: [tr('模型、评测与订阅', 'AI models & plans'), 'spark'],
     api_relay: [tr('AI 中转与接口', 'AI relays & APIs'), 'code'],
-    ai_chat: ['AI 语言与对话', 'chat'],
+    ai_chat: ['AI 对话', 'chat'],
     ai_writing: ['AI 写作工具', 'pen'],
-    ai_image: ['AI 视觉创作', 'picture'],
+    ai_image: ['AI 绘画与修图', 'picture'],
     ai_video: ['AI 视频生成', 'video'],
     ai_audio: ['AI 音频与配音', 'audio'],
     ai_design: ['AI 设计工具', 'design'],
@@ -756,16 +763,6 @@
         'frontend-design': ['设计', '设计网页界面与交互组件'],
         'find-skills': ['通用流程', '按任务查找适用的 Agent Skills'],
       };
-  const first = [
-    ['ai_chat', 'ChatGPT'],
-    ['ai_chat', 'Claude'],
-    ['ai_chat', 'Gemini'],
-    ['ai_chat', 'DeepSeek'],
-    ['ai_image', 'Midjourney'],
-    ['ai_coding', 'Cursor'],
-    ['ai_search', 'Perplexity'],
-    ['ai_video', 'Kling AI'],
-  ];
   const names = en ? {} : { 'Kling AI': '可灵 AI', '卖家精灵 SellerSprite': '卖家精灵' };
 
   const catalog = buildSellerCatalog({ ...sitesData, ai_search: aiSearchData }, en);
@@ -867,38 +864,17 @@
     'www.feigua.cn': 'media_cn',
   };
   const sections = [
-    [tr('开店与选品', 'Selling & sourcing'), ['seller_hubs', 'ecommerce', 'sourcing', 'ip', 'compliance']],
-    [tr('独立站与增长', 'Online stores'), ['website', 'hosting', 'traffic', 'insights']],
-    [
-      tr('商品与营销', 'Content & marketing'),
-      ['ecommerce_zone', 'assets', 'media', 'marketing', 'partners', 'publicity', 'social'],
-    ],
-    [tr('交易与履约', 'Sales & fulfillment'), ['customer', 'fulfillment', 'finance']],
-    [
-      tr('运营与协作', 'Operations'),
-      ['accounts', 'contact', 'hiring', 'resources', 'discovery', 'video_downloads', 'browser_plugins'],
-    ],
-    [
-      tr('办公与知识管理', 'Office & knowledge'),
-      ['agents', 'notes', 'documents', 'drives', 'diagrams', 'desktop', 'translate', 'meetings'],
-    ],
-    [
-      tr('AI 创作与效率', 'AI tools'),
-      [
-        'models',
-        'api_relay',
-        'ai_chat',
-        'ai_writing',
-        'ai_image',
-        'ai_video',
-        'ai_audio',
-        'ai_design',
-        'ai_coding',
-        'ai_prompts',
-        'ai_search',
-      ],
-    ],
-    [tr('开发与开源', 'Development'), ['github_repos', 'tech_blog', 'craft_apps']],
+    [tr('电商平台', 'Marketplaces'), ['seller_hubs', 'local_market', 'global_market', 'ecommerce']],
+    [tr('AI 工具', 'AI tools'), ['popular_ai','ai_chat','ai_search','ai_writing','ai_image','ai_video','ai_audio','agents','ai_prompts','ai_coding']],
+    [tr('电商 AI 与设计', 'Product creation'), ['seller_ai','ecommerce_zone','ai_design','design_tools','assets','translate']],
+    [tr('选品与数据', 'Sourcing & data'), ['sourcing','media','insights']],
+    [tr('营销推广', 'Marketing'), ['marketing','partners','publicity','social','video_downloads']],
+    [tr('独立站', 'Online stores'), ['website','traffic','hosting']],
+    [tr('订单与客服', 'Store operations'), ['fulfillment','customer','finance']],
+    [tr('知识产权与合规', 'Legal & compliance'), ['ip','compliance']],
+    [tr('实用工具', 'Utilities'), ['toolbox','browser_plugins','discovery','desktop','accounts','contact']],
+    [tr('办公协作', 'Office'), ['documents','drives','notes','diagrams','meetings','hiring']],
+    [tr('学习与开发', 'Learning & development'), ['resources','github_repos','tech_blog','craft_apps','models','api_relay']],
   ];
   const categories = sections.flatMap(([, keys]) => keys);
   const byTopic = {
@@ -959,7 +935,124 @@
     resale: ['sedo.com', 'www.juming.com', 'www.afternic.com', 'www.domcop.com', 'park.io'],
     registries: ['www.registry.in', 'jprs.jp', 'pir.org', 'identity.digital'],
   };
+  Object.assign(sub, {
+    layout_tools: tr('设计辅助','Design aids'), image_tools: tr('图片处理','Image editing'),
+    ai_photos: tr('主图与场景','Product photos'), ai_models: tr('模特换装','Virtual models'),
+    ai_copy: tr('标题与卖点','Listing copy'), ai_clips: tr('带货视频','Product videos'),
+    ai_research: tr('选品分析','Research'), ai_languages: tr('商品翻译','Translation'),
+  });
+  const corrections = {
+    "https://cursor.com/": {
+      "c": "ai_coding",
+      "s": "code_generation"
+    },
+    "https://github.com/features/copilot": {
+      "c": "ai_coding",
+      "s": "code_generation"
+    },
+    "https://codegeex.cn/": {
+      "c": "ai_coding",
+      "s": "code_generation"
+    },
+    "https://mistral.ai/products/vibe/": {
+      "c": "ai_coding",
+      "s": "code_generation"
+    },
+    "https://www.codeready.cn/whiteboard.html": {
+      "c": "diagrams",
+      "s": "board"
+    },
+    "https://www.codeready.cn/PVAD.html": {
+      "c": "design_tools",
+      "s": "layout_tools"
+    },
+    "https://www.codeready.cn/white-pic.html": {
+      "c": "design_tools",
+      "s": "layout_tools"
+    },
+    "https://www.codeready.cn/gradient-generator.html": {
+      "c": "design_tools",
+      "s": "layout_tools"
+    },
+    "https://www.codeready.cn/social-media-icons.html": {
+      "c": "design_tools",
+      "s": "layout_tools"
+    },
+    "https://www.codeready.cn/ai-font-library.html": {
+      "c": "design_tools",
+      "s": "layout_tools"
+    },
+    "https://www.codeready.cn/image-resizer.html": {
+      "c": "design_tools",
+      "s": "image_tools"
+    },
+    "https://www.codeready.cn/svg-converter.html": {
+      "c": "design_tools",
+      "s": "image_tools"
+    },
+    "https://tinypng.com/": {
+      "c": "design_tools",
+      "s": "image_tools"
+    },
+    "https://squoosh.app/": {
+      "c": "design_tools",
+      "s": "image_tools"
+    },
+    "https://www.photopea.com/": {
+      "c": "design_tools",
+      "s": "image_tools"
+    },
+    "https://www.iloveimg.com/remove-background": {
+      "c": "design_tools",
+      "s": "image_tools"
+    },
+    "https://www.remove.bg/": {
+      "c": "design_tools",
+      "s": "image_tools"
+    },
+    "https://www.canva.com/": {
+      "c": "design_tools",
+      "s": "image_tools"
+    },
+    "https://www.codeready.cn/texttoinvoice.html": {
+      "c": "ai_audio",
+      "s": "tts"
+    },
+    "https://www.codeready.cn/invoice.html": {
+      "c": "desktop",
+      "s": "creative_tools"
+    },
+    "https://www.codeready.cn/converter.html": {
+      "c": "desktop",
+      "s": "creative_tools"
+    },
+    "https://www.codeready.cn/calculator.html": {
+      "c": "desktop",
+      "s": "creative_tools"
+    },
+    "https://www.codeready.cn/health-calculator.html": {
+      "c": "desktop",
+      "s": "creative_tools"
+    },
+    "https://www.codeready.cn/word-counter.html": {
+      "c": "desktop",
+      "s": "creative_tools"
+    },
+    "https://www.codeready.cn/markdown-converter.html": {
+      "c": "desktop",
+      "s": "creative_tools"
+    },
+    "https://www.codeready.cn/special-symbols.html": {
+      "c": "desktop",
+      "s": "creative_tools"
+    },
+    "https://www.vecteezy.com/background-removal": {
+      "c": "assets",
+      "s": "stock"
+    }
+  };
   function classify(c, item, host) {
+    if (corrections[item.url]) return corrections[item.url];
     const s = (item.subcategory || '').split('/').pop();
     if (c === 'ecommerce' && builders.has(host)) return { c: 'website', s: 'site_builder' };
     if (c === 'resources' && s === 'resource_social_data')
@@ -1016,7 +1109,6 @@
     )
     .map((item, id) => ({ ...item, id }));
 
-  const find = (c, n) => data.find((a) => a.c === c && a.n === n);
   function unique(arr) {
     const seen = new Set();
     return arr.filter((item) => {
@@ -1028,6 +1120,10 @@
   const latestDate = data.reduce((date, a) => (a.item.added > date ? a.item.added : date), '');
   // Reuse canonical cards across workflows, while keeping a single URL in All.
   const related = {
+    ecommerce_zone: { 'https://squoosh.app/': 'product_photo', 'https://www.remove.bg/': 'product_photo' },
+    ai_video: { 'https://jimeng.jianying.com/ai-tool/home/': 'text_to_video' },
+    media: { 'https://sycm.taobao.com/':'media_cn', 'https://compass.jinritemai.com/':'media_cn',
+      'https://www.fastmoss.com/':'media_tiktok' },
     agents: {
       'https://claude.com/product/cowork': 'global_agents',
       'https://manus.im/': 'global_agents',
@@ -1047,50 +1143,203 @@
     },
     meetings: { 'https://www.iflyrec.com/': 'transcript' },
   };
-  const browseOrder = categories.flatMap((key) => data.filter((a) => a.c === key));
+  // Curated order. URL keys stay valid when the source arrays are reordered.
+  const destinations = {
+    "canva": "https://www.canva.com/",
+    "remove": "https://www.remove.bg/",
+    "translate": "https://translate.google.com/",
+    "patentstar": "https://www.patentstar.com.cn/",
+    "cponline": "https://cponline.cnipa.gov.cn/",
+    "sbj": "https://sbj.cnipa.gov.cn/trademark-query",
+    "trademark_apply": "https://sbj.cnipa.gov.cn/trademark-apply",
+    "patents": "https://patents.google.com/",
+    "tmsearch": "https://tmsearch.uspto.gov/search/",
+    "work": "https://work.1688.com/",
+    "myseller": "https://myseller.taobao.com/",
+    "mms": "https://mms.pinduoduo.com/",
+    "shop": "https://shop.jd.com/",
+    "fxg": "https://fxg.jinritemai.com/",
+    "ark": "https://ark.xiaohongshu.com/",
+    "channels": "https://channels.weixin.qq.com/shop/",
+    "s": "https://s.kwaixiaodian.com/",
+    "seller": "https://seller.alibaba.com/",
+    "sellercentral": "https://sellercentral.amazon.com/",
+    "aliexpress": "https://seller.aliexpress.com/",
+    "shopee": "https://seller.shopee.cn/",
+    "ebay": "https://www.ebay.com/sellercenter",
+    "seller_us": "https://seller-us.tiktok.com/",
+    "temu": "https://seller.temu.com/",
+    "yiwugo": "https://www.yiwugo.com/",
+    "sycm": "https://sycm.taobao.com/",
+    "compass": "https://compass.jinritemai.com/",
+    "fastmoss": "https://www.fastmoss.com/",
+    "wholesale1688": "https://www.1688.com/",
+    "alibaba": "https://www.alibaba.com/",
+    "trends": "https://trends.google.com/trends/?geo=US",
+    "keepa": "https://keepa.com/",
+    "similarweb": "https://www.similarweb.com/corp/",
+    "helium10": "https://www.helium10.com/",
+    "sellersprite": "https://www.sellersprite.com/cn/",
+    "junglescout": "https://www.junglescout.com/",
+    "adstransparency": "https://adstransparency.google.com/",
+    "library": "https://library.tiktok.com/ads",
+    "facebook": "https://www.facebook.com/ads/library/",
+    "track17": "https://www.17track.net/zh-cn",
+    "kuaidi100": "https://www.kuaidi100.com/",
+    "codeready": "https://www.codeready.cn/delivery-note.html",
+    "certificate": "https://www.codeready.cn/certificate.html",
+    "calculator": "https://www.codeready.cn/calculator.html",
+    "dianxiaomi": "https://www.dianxiaomi.com/",
+    "lingxing": "https://www.lingxing.com/",
+    "amazonfees": "https://sellercentral.amazon.com/revcalpublic?lang=en_US",
+    "xe": "https://www.xe.com/currencyconverter/",
+    "lianlianglobal": "https://www.lianlianglobal.com/",
+    "paypal": "https://www.paypal.com/business",
+    "chanmama": "https://www.chanmama.com/",
+    "kalodata": "https://www.kalodata.com/",
+    "kaogujia": "https://www.kaogujia.com/home",
+    "newrank": "https://www.newrank.cn/",
+    "feigua": "https://www.feigua.cn/",
+    "kf": "https://kf.weixin.qq.com/",
+    "wecom": "https://work.weixin.qq.com/",
+    "whatsappbusiness": "https://whatsappbusiness.com/",
+    "apps": "https://apps.shopify.com/inbox",
+    "shoplazza": "https://www.shoplazza.com/",
+    "shopline": "https://www.shopline.com/",
+    "shopify": "https://www.shopify.com/",
+    "woocommerce": "https://woocommerce.com/",
+    "wordpress": "https://wordpress.org/",
+    "tiktok": "https://www.tiktok.com/",
+    "douyin": "https://www.douyin.com/",
+    "xiaohongshu": "https://www.xiaohongshu.com/",
+    "search": "https://search.google.com/search-console",
+    "chatgpt": "https://chatgpt.com/",
+    "claude": "https://claude.ai/",
+    "gemini": "https://gemini.google.com/",
+    "deepseek": "https://www.deepseek.com/",
+    "kimi": "https://kimi.com/",
+    "qianwen": "https://www.qianwen.com/",
+    "hunyuan": "https://hunyuan.tencent.com/",
+    "grok": "https://grok.com/",
+    "perplexity": "https://www.perplexity.ai/",
+    "cursor": "https://cursor.com/",
+    "manus": "https://manus.im/",
+    "github": "https://github.com/features/copilot",
+    "wordcount": "https://www.codeready.cn/word-counter.html",
+    "markdown": "https://www.codeready.cn/markdown-converter.html",
+    "dreamina": "https://dreamina.capcut.com/",
+    "resize": "https://www.codeready.cn/image-resizer.html",
+    "midjourney": "https://www.midjourney.com/",
+    "bfl": "https://bfl.ai/",
+    "ideogram": "https://ideogram.ai/",
+    "firefly": "https://firefly.adobe.com/",
+    "canvaAI": "https://www.canva.com/ai-image-generator/",
+    "tinypng": "https://tinypng.com/",
+    "squoosh": "https://squoosh.app/",
+    "photopea": "https://www.photopea.com/",
+    "iloveimg": "https://www.iloveimg.com/remove-background",
+    "unsplash": "https://unsplash.com/",
+    "freepik": "https://www.freepik.com/",
+    "botika": "https://botika.com/",
+    "photoroom": "https://www.photoroom.com/",
+    "weshop": "https://www.weshop.ai/",
+    "flair": "https://flair.ai/",
+    "pebblely": "https://pebblely.com/",
+    "copy": "https://www.copy.ai/",
+    "deepl": "https://www.deepl.com/",
+    "doubao": "https://www.doubao.com/",
+    "jimeng": "https://jimeng.jianying.com/ai-tool/home/",
+    "gaoding": "https://www.gaoding.art/creation",
+    "chuangkit": "https://www.chuangkit.com/",
+    "gaodingDesign": "https://www.gaoding.com/",
+    "figma": "https://www.figma.com/ai",
+    "designkit": "https://www.designkit.cn/",
+    "flow": "https://flow.google.com/about",
+    "creatify": "https://creatify.ai/",
+    "kling": "https://kling.ai/",
+    "app": "https://app.runwayml.com/",
+    "hailuoai": "https://hailuoai.com/",
+    "vidu": "https://www.vidu.com/",
+    "heygen": "https://www.heygen.com/",
+    "elevenlabs": "https://elevenlabs.io/dubbing-studio",
+    "elevenlabsVoice": "https://elevenlabs.io/",
+    "claudeCode": "https://claude.com/product/claude-code",
+    "codex": "https://chatgpt.com/codex",
+    "n8n": "https://n8n.io/",
+    "dify": "https://dify.ai/",
+    "coze": "https://www.coze.com/",
+    "felo": "https://felo.ai/",
+    "metaso": "https://metaso.cn/",
+    "ahrefs": "https://ahrefs.com/",
+    "analytics": "https://analytics.google.com/",
+    "globalTrends": "https://trends.google.com/",
+    "semrush": "https://www.semrush.com/"
+  };
+  const priorities = {
+    seller_hubs: 'myseller work mms fxg shop ark sellercentral seller_us temu seller aliexpress shopee channels s ebay',
+    sourcing: 'wholesale1688 sellersprite trends keepa yiwugo alibaba sycm compass helium10 fastmoss junglescout similarweb',
+    ai_chat: 'chatgpt doubao deepseek gemini claude kimi qianwen hunyuan grok perplexity',
+    ai_image: 'jimeng midjourney canvaAI firefly dreamina bfl ideogram',
+    ecommerce_zone: 'jimeng photoroom weshop gaoding chatgpt doubao botika deepl flair pebblely',
+    ai_video: 'jimeng kling app hailuoai flow creatify heygen vidu',
+    ai_coding: 'cursor codex claudeCode github n8n dify coze',
+    ai_design: 'gaodingDesign designkit chuangkit figma',
+    ai_audio: 'elevenlabsVoice elevenlabs',
+    ai_search: 'perplexity metaso felo',
+    design_tools: 'canva remove tinypng iloveimg squoosh photopea',
+    website: 'shopify wordpress woocommerce shoplazza shopline',
+    traffic: 'search analytics ahrefs semrush globalTrends',
+    marketing: 'facebook library adstransparency',
+    media: 'sycm compass chanmama fastmoss kalodata feigua newrank kaogujia',
+    fulfillment: 'dianxiaomi lingxing kuaidi100 track17',
+    finance: 'paypal lianlianglobal amazonfees xe',
+    ip: 'patents sbj patentstar tmsearch cponline trademark_apply',
+    customer: 'kf wecom whatsappbusiness apps',
+    assets: 'freepik unsplash',
+    translate: 'translate deepl chatgpt',
+    social: 'douyin xiaohongshu tiktok',
+  };
+  const channels = {
+    hot: 'wholesale1688 myseller mms fxg shop sellercentral seller_us ark chatgpt doubao deepseek gemini jimeng canva sellersprite translate',
+    local_market: 'myseller work mms fxg shop ark channels s wholesale1688 sycm compass chanmama jimeng gaodingDesign kf kuaidi100',
+    global_market: 'sellercentral seller_us temu shopee aliexpress seller ebay shopify sellersprite keepa fastmoss kalodata deepl track17 dianxiaomi paypal',
+    popular_ai: 'chatgpt doubao deepseek gemini claude qianwen kimi hunyuan jimeng kling midjourney perplexity coze n8n elevenlabsVoice manus',
+    toolbox: 'tinypng remove iloveimg squoosh translate deepl kuaidi100 track17 xe amazonfees resize calculator codeready certificate markdown wordcount',
+  };
+  const tasks = {
+    ai_photos: 'jimeng photoroom gaoding weshop flair pebblely',
+    ai_models: 'botika',
+    ai_copy: 'chatgpt doubao claude gemini copy',
+    ai_clips: 'kling creatify app heygen',
+    ai_research: 'sellersprite helium10 junglescout',
+    ai_languages: 'deepl translate',
+  };
+  const byURL = new Map(data.map(a => [a.u, a]));
+  const resolve = line => line.split(' ').map(key => destinations[key]);
+  const selectCards = line => unique(resolve(line).map(url => byURL.get(url)));
+  const catalogCache = new Map();
   function inCat(c) {
-    if (c === 'all') return unique(browseOrder);
-    if (c === 'latest') return unique(data.filter((a) => latestDate && a.item.added === latestDate));
-    const primary = data.filter((a) => a.c === c);
-    const shared = data.flatMap((a) => {
-      const s = c === 'media' ? mediaGroups[a.item.id] : related[c]?.[a.u];
+    if (catalogCache.has(c)) return catalogCache.get(c);
+    const cards = collect(c);
+    catalogCache.set(c, cards);
+    return cards;
+  }
+  function collect(c) {
+    if (c === 'all') return unique([...inCat('hot'), ...categories.flatMap(inCat)]);
+    if (c === 'latest') return unique(data.filter(a => latestDate && a.item.added === latestDate));
+    if (channels[c]) return selectCards(channels[c]);
+    if (c === 'seller_ai') return Object.entries(tasks).flatMap(([s, line]) =>
+      selectCards(line).map(a => ({ ...a, s })));
+    const primary = data.filter(a => a.c === c);
+    const shared = data.flatMap(a => {
+      const s = related[c]?.[a.u] || (c === 'media' && mediaGroups[a.item.id]);
       return s ? [{ ...a, s }] : [];
     });
-    return unique([...primary, ...shared]);
+    const cards = unique([...primary, ...shared]);
+    if (!priorities[c]) return cards;
+    const order = new Map(resolve(priorities[c]).map((url, index) => [url, index]));
+    return cards.sort((a,b) => (order.get(a.u) ?? Infinity) - (order.get(b.u) ?? Infinity));
   }
-  const byKey = (key) => data.find((a) => a.item.id === key || a.u === key);
-  const sellerPicks = [
-    'https://www.1688.com/',
-    'https://sellercentral.amazon.com/',
-    'https://www.sellersprite.com/cn/',
-    'gps',
-    'tb',
-    'https://www.photoroom.com/',
-    'amzcalc',
-    'log',
-  ];
-  const picks = unique([
-    ...sellerPicks.map(byKey),
-    ...first.map((pair) => find(...pair)),
-    ...[
-      tr('即梦AI', 'Jimeng AI'),
-      'Kimi',
-      tr('豆包', 'Doubao'),
-      tr('通义千问', 'Tongyi Qianwen'),
-      'GitHub Copilot',
-      'Figma AI',
-      'Hugging Face',
-      'n8n',
-      'Grok',
-      'Krea',
-      'ElevenLabs',
-      'Lovable',
-      'Dify',
-      'CapCut',
-      'v0',
-      'Microsoft Copilot',
-    ].map((n) => data.find((a) => a.n === n)),
-  ]);
   function read(k, f) {
     if (building) return f;
     try {
@@ -1130,7 +1379,7 @@
     route = 'home',
     filter = '',
     limit = 32,
-    offset = 0,
+    channel = read('channel', 'hot'),
     toastTimer;
   function notify(t) {
     $('#toast').textContent = t;
@@ -1139,17 +1388,14 @@
     toastTimer = setTimeout(() => ($('#toast').hidden = true), 1700);
   }
   const topKeys = {
-    home: tr('卖家导航', 'Seller tools'),
-    ip: tr('专利与商标', 'Patents & marks'),
-    github_repos: tr('GitHub 开源精选', 'GitHub Picks'),
-    video_downloads: tr('素材下载', 'Downloads'),
-    media: tr('社媒数据', 'Social data'),
+    home: tr('首页', 'Home'), local_market: cats.local_market[0], global_market: cats.global_market[0],
+    popular_ai: tr('AI 工具','AI tools'), seller_ai: cats.seller_ai[0], website: tr('独立站','Stores'),
+    marketing: tr('营销推广','Marketing'), toolbox: tr('工具箱','Toolkit'),
   };
   const top = Object.entries(topKeys)
     .map(
       ([k, n]) =>
         routeLink(k) +
-        (k === 'github_repos' ? '<img alt="" src="' + logos.github + '">' : '') +
         n +
         '</a>',
     )
@@ -1361,95 +1607,44 @@
       '</section>'
     );
   }
+  const channelLabels = {
+    hot: tr('综合热门','Top picks'), local_market: cats.local_market[0],
+    global_market: cats.global_market[0], popular_ai: cats.popular_ai[0], saved: cats.saved[0],
+  };
+  if (!Object.hasOwn(channelLabels, channel)) channel = 'hot';
   function home() {
-    const count = innerWidth > 800 && innerWidth <= 1110 ? 6 : 8,
-      width = count / 2;
-    const featured = Array.from(
-      { length: Math.min(count, picks.length) },
-      (_, i) => picks[(offset + i) % picks.length],
-    );
-    const ipCards = filter ? inCat('ip').filter((a) => a.s === filter) : inCat('ip').slice(0, 4);
-    const latestPicks = unique([
-      ...['shop_importyeti', 'shop_peec_ai', 'shop_modash', 'shop_printful']
-        .map(byKey)
-        .filter((a) => a && a.item.added === latestDate),
-      ...inCat('latest'),
-    ]).slice(0, width);
-    const showcase = (keys) => keys.map(byKey).filter(Boolean).slice(0, width);
-
-    return (
-      '<section class="section"><div class="heading">' +
-      title('spark', tr('卖家常用', 'Seller essentials')) +
-      '<div class="tools"><button class="secondary" data-next="' +
-      count +
-      '">' +
-      ic('shuffle') +
-      tr('换一组', 'Shuffle') +
-      '</button>' +
-      sw() +
-      '</div></div>' +
-      grid(featured) +
-      '</section>' +
-      '<div role="navigation" class="seller-shortcuts" aria-label="' +
-      tr('常用分类', 'Seller shortcuts') +
-      '">' +
-      ['seller_hubs', 'sourcing', 'website', 'media', 'marketing', 'fulfillment', 'finance', 'agents']
-        .map((k) => routeLink(k) + ic(cats[k][1]) + esc(cats[k][0]) + '</a>')
-        .join('') +
-      '</div>' +
-      block('ip', ipCards.slice(0, 4), tabs(['patent_search', 'patent_apply', 'mark_search', 'mark_apply'])) +
-      block(
-        'sourcing',
-        showcase(['https://keepa.com/', 'https://www.helium10.com/', 'ywg', 'https://www.alibaba.com/']),
-      ) +
-      block(
-        'marketing',
-        showcase([
-          'https://www.facebook.com/ads/library/',
-          'https://library.tiktok.com/ads',
-          'https://adstransparency.google.com/',
-          'https://milled.com/',
-        ]),
-      ) +
-      block('latest', latestPicks) +
-      block(
-        'ecommerce_zone',
-        showcase([
-          'https://www.weshop.ai/',
-          'https://jimeng.jianying.com/ai-tool/home/',
-          'https://www.doubao.com/',
-          'https://www.deepl.com/',
-        ]),
-      ) +
-      block('customer', showcase(['new_wechat', 'new_whats', 'new_judge', 'new_klav'])) +
-      block(
-        'fulfillment',
-        showcase(['kd', 'fourpx', 'https://www.dianxiaomi.com/', 'https://www.lingxing.com/']),
-      ) +
-      block(
-        'github_repos',
-        [
-          tr('亚马逊选品', 'amazon-product-research'),
-          tr('跨境市场分析', 'cross-border-ecommerce'),
-          tr('Shopify 开店与开发', 'shopify'),
-          tr('落地页转化优化', 'cro'),
-        ]
-          .map((n) => find('github_repos', n))
-          .slice(0, width),
-      ) +
-      block('video_downloads', inCat('video_downloads')) +
-      block('media', inCat('media').slice(0, width)) +
-      '<a href="' + href('all') + '" class="more">' +
-      tr('浏览全部工具', 'Browse all tools') +
-      ' ' +
-      ic('right') +
-      '</a>'
-    );
+    const featured = channel === 'saved' ? unique(fav.map(u => byURL.get(u))).slice(0,16) : inCat(channel);
+    const controls = Object.entries(channelLabels).map(([key,label]) =>
+      '<button data-channel="' + key + '" aria-pressed="' + (key === channel) + '">' + label + '</button>').join('');
+    const seen = new Set(featured.map(a => a.u));
+    const rows = ['popular_ai','seller_hubs','seller_ai','sourcing','media','design_tools','marketing',
+      'website','traffic','fulfillment','ip','customer','latest'];
+    return '<section class="section featured"><div class="heading">' +
+      title('spark', tr('卖家常用','Seller essentials')) + '<div class="tools">' + sw() + '</div></div>' +
+      '<div class="channels">' + controls + '</div>' +
+      (featured.length ? grid(featured) : '<p class="note">' + tr('点击下方卡片的星标，把工具加入常用收藏。','Use the star on a card to save tools here.') + '</p>') +
+      '</section>' + rows.map(c => {
+        const count = ['popular_ai','seller_hubs','seller_ai','sourcing','media'].includes(c) ? 8 : 4;
+        const pool = inCat(c).filter(a => !seen.has(a.u));
+        // Avoid filling the home page with regional logins for the same marketplace.
+        const cards = (c === 'seller_hubs' ? pool.filter(a => resolve(priorities.seller_hubs).includes(a.u)) : pool).slice(0,count);
+        cards.forEach(a => seen.add(a.u));
+        return cards.length ? block(c, cards) : '';
+      }).join('') + '<a href="' + href('all') + '" class="more">' + tr('浏览全部工具','Browse all tools') + ic('right') + '</a>';
   }
   const normalize = (t) => t.toLowerCase().replace(/[\s·.\-_/]+/g, '');
   function search(q) {
     const key = normalize(q);
     if (!key) return [];
+    const intent = [
+      [/去掉背景|去掉图片背景|抠图|去背景|白底图|removebackground/, 'remove photoroom canva'],
+      [/做主图|淘宝主图|商品主图|做商品图|商品图|productphotos/, tasks.ai_photos],
+      [/找工厂|找厂家|找货源|找.*(?:厂家|工厂)|sourcing/, priorities.sourcing],
+      [/写标题|写.*标题|商品卖点|商品文案|listingcopy/, tasks.ai_copy],
+      [/做视频|带货视频|productvideo/, tasks.ai_clips],
+      [/查竞品|竞争对手销量|竞品分析/, priorities.media + ' ' + tasks.ai_research],
+    ].find(([pattern]) => pattern.test(key));
+    const preferred = intent ? resolve(intent[1]) : [];
     const alias = {
       云盘: 'drives',
       网盘: 'drives',
@@ -1526,9 +1721,12 @@
       skills: 'github_repos',
     }[key];
     const matchingURLs = new Set(categories.includes(alias) ? inCat(alias).map((a) => a.u) : []);
+    if (!preferred.length) preferred.push(...Array.from(matchingURLs).slice(0, 16));
     return unique(
       data
         .map((a) => {
+          const index = preferred.indexOf(a.u);
+          if (index >= 0) return { a, score: 100 - index };
           let title = normalize(a.n + (names[a.n] || '')),
             score = title.includes(key)
               ? 5
@@ -1555,7 +1753,7 @@
     for (const a of $$('[data-route]')) a.classList.toggle('on', a.dataset.route === route);
     for (const el of $$('[data-page-only]')) el.hidden = route !== page;
     if (useStaticMarkup && page === route && !fav.length && !list &&
-        (route !== 'home' || innerWidth <= 800 || innerWidth > 1110)) {
+        (route !== 'home' || channel === 'hot')) {
       useStaticMarkup = false;
       return;
     }
@@ -1573,7 +1771,7 @@
         : results
           ? search(field.value)
           : inCat(route);
-    const grouped = route === 'all' || route === 'latest' || results || favs || recent;
+    const grouped = Object.hasOwn(channels, route) || route === 'all' || route === 'latest' || results || favs || recent;
     const groups =
       route === 'all' ? categories : [...new Set(arr.map((a) => (grouped ? a.c : a.s)))].filter(Boolean);
     if (filter) arr = route === 'all' ? inCat(filter) : arr.filter((a) => filter === (grouped ? a.c : a.s));
@@ -1614,6 +1812,7 @@
       clear +
       sw() +
       '</div></div>' +
+      (route === 'toolbox' ? calculatorLinks : '') +
       note +
       (grouped && groups.length > 10 ? categoryPicker(groups) : groups.length > 1 ? tabs(groups, true) : '') +
       (arr.length
@@ -1630,9 +1829,10 @@
     );
   }
 
+  const calculatorLinks = building ? '' : ($('.calc-links')?.outerHTML || '');
   if (building) {
     module.exports = {
-      cats, slugs, href, ic, esc, top, sidebarLinks, inCat, cardName,
+      cats, slugs, href, ic, esc, top, sidebarLinks, inCat, cardName, search,
       renderPage(key) {
         route = key;
         limit = Infinity;
@@ -1733,7 +1933,7 @@
       fav = saved ? fav.filter((u) => u !== item.u) : [item.u, ...fav];
       write('fav', fav);
       notify(saved ? tr('已取消收藏', 'Removed from favorites') : tr('已加入我的收藏', 'Saved to favorites'));
-      if (route === 'saved') {
+      if (route === 'saved' || (route === 'home' && channel === 'saved')) {
         filter = '';
         render();
       } else {
@@ -1747,9 +1947,11 @@
             );
           }
       }
-    } else if (t.next) {
-      offset = (offset + Number(t.next)) % picks.length;
+    } else if (Object.hasOwn(channelLabels, t.channel)) {
+      channel = t.channel;
+      write('channel', channel);
       render();
+      $('[data-channel="' + channel + '"]').focus({ preventScroll: true });
     } else if (t.view) {
       list = t.view === 'list';
       write('list', list);

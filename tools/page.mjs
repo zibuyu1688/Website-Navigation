@@ -8,10 +8,10 @@ export function pageHTML(d, key, en, origin, asset) {
   const home = key === 'home';
   const catalog = inCat(home ? 'all' : key);
   const topic = topics[key];
-  const siteHeading = t('电商卖家的 AI 工具导航', 'AI tools for online sellers');
+  const siteHeading = t('电商人的一站式工作导航', 'AI tools for online sellers');
   const [heading, answer, question, example] = home ? [
     siteHeading,
-    t('从选品找货源到制作商品图、查询物流，按任务查找卖家工具。',
+    t('直达商家后台，找货源、做商品图、用 AI 写卖点。',
       'Find suppliers, create product photos and track orders in one directory.'),
   ] : topic[t('zh', 'en')];
   const title = home
@@ -53,7 +53,7 @@ export function pageHTML(d, key, en, origin, asset) {
   const schema = { '@context': 'https://schema.org', '@graph': [site, collection] };
   const active = html => html.replace(`data-route="${key}"`, `data-route="${key}" class="on"`);
   const engines = [t('站内搜索', 'AI365'), 'Google', t('百度', 'Baidu'), 'Bing', 'GitHub', 'Gemini'];
-  const hot = t(['专利查询', '商标注册', '找货源', '利润计算'], ['Patent search', 'Trademarks', 'Sourcing', 'Profit']);
+  const hot = t(['找货源', '做主图', '写标题', '做视频', '专利查询', '利润计算'], ['Sourcing', 'Product photos', 'Listing copy', 'Product video']);
   const files = [t('sites-data', 'sites-data-en'), 'seller-tools', 'site-icons', 'directory'];
   const iconButton = (id, name, icon) => `<button class="icon" id="${id}" title="${name}" aria-label="${name}">${ic(icon)}</button>`;
   const toolLinks = labels.map(k => `<a href="${href(k)}">${ic(cats[k][1])}${esc(topics[k][t('zh','en')][0])}</a>`).join('\n          ');
