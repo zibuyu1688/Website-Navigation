@@ -98,3 +98,25 @@ for (const lang of ['zh-CN', 'en']) {
   assert.equal(cards.length, new Set(cards).size);
 }
 console.log('Passed bilingual channel, ranking, search and homepage checks.');
+
+// Exercise the actual inline handler without native details grouping or toggle events.
+for (const file of ['store-builders.html','en-store-builders.html']) {
+  const html = read(file);
+  const script = html.match(/<\/aside>\s*<script>([\s\S]*?)<\/script>/)[1];
+  const groups = Array.from(html.matchAll(/<details name="seller-navigation"( open)?><summary>([^<]+)/g),
+    match => ({ open: !!match[1], label: match[2] }));
+  let click;
+  const nav = { querySelectorAll: () => groups, addEventListener: (type, cb) => { if (type === 'click') click = cb; } };
+  runInContext(script, createContext({ document: { querySelector: () => nav }, window: { addEventListener() {} } }));
+  const current = groups.findIndex(group => group.open);
+  assert(current >= 0);
+  for (const index of [current+1,current,current,1,2,6,5,6]) {
+    const group = groups[index];
+    const expected = group.open ? [] : [group.label];
+    let prevented = false;
+    click({ target: { closest: () => ({parentElement: group}) }, preventDefault() { prevented = true; } });
+    assert(prevented);
+    assert.deepEqual(groups.filter(g => g.open).map(g => g.label),expected);
+  }
+}
+console.log('Passed sidebar click sequence in Chinese and English.');

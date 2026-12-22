@@ -114,6 +114,42 @@ export function pageHTML(d, key, en, origin, asset) {
       </div>
     </header>
     <aside aria-label="${t('工具分类','Tool categories')}">${active(d.sidebarLinks(key))}</aside>
+    <script>
+      // Bind before the catalog loads. Cancel the native toggle so the click
+      // and keyboard activation both perform exactly one synchronous change.
+      (() => {
+        const nav = document.querySelector('aside');
+        const groups = Array.from(nav.querySelectorAll('details'));
+        function show(next) {
+          for (const group of groups) if (group !== next) group.open = false;
+          if (next) next.open = true;
+        }
+        nav.addEventListener('click', event => {
+          const title = event.target.closest('summary');
+          if (!title) return;
+          event.preventDefault();
+          const group = title.parentElement;
+          show(group.open ? null : group);
+        });
+        window.addEventListener('pageshow', async event => {
+          if (!event.persisted) return;
+          const opened = groups.filter(group => group.open);
+          if (opened.length > 1) show(opened.find(g => g.querySelector('a.on')) || opened[0]);
+          // Revalidate a restored tab without discarding searches or scroll position.
+          try {
+            const response = await fetch(location.pathname, { cache: 'no-cache' });
+            if (!response.ok) return;
+            const html = await response.text();
+            if (html.includes('js/directory.js?v=') && !html.includes('${asset("js/directory.js")}')) {
+              const refresh = document.getElementById('refresh-directory');
+              refresh.hidden = false;
+              refresh.onclick = () => location.reload();
+            }
+          } catch { /* Keep the restored page usable offline. */ }
+        });
+      })();
+    </script>
+    <button id="refresh-directory" hidden>${t('新版已上线，点击刷新','Update available · Reload')}</button>
     <div id="shade"></div>
     <main>
       <div class="wrap">

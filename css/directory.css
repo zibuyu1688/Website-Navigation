@@ -1508,6 +1508,11 @@ html[lang='en'] .hot {
 }
 
 /* Seller task navigation */
+#refresh-directory:not([hidden]) {
+  position:fixed; bottom:20px; right:20px; z-index:10; padding:10px 16px;
+  background:var(--ink); color:var(--surface); border-radius:10px;
+}
+aside details:not([open]) > a {display:none}
 aside details {margin-top:4px}
 aside summary {
   position:relative;
