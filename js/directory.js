@@ -1409,13 +1409,13 @@
       '</a>'
     );
   }
-  const sidebarLinks =
+  const sidebarLinks = (activeKey) =>
     ['home', 'all', 'recent', 'latest'].map(navLink).join('') +
     sections
       .map(
-        ([label, keys], i) =>
-          '<details ' +
-          (i === 0 ? 'open' : '') +
+        ([label, keys]) =>
+          '<details name="seller-navigation"' +
+          (keys.includes(activeKey) ? ' open' : '') +
           '><summary>' +
           esc(label) +
           ic('down') +
@@ -1882,12 +1882,37 @@
   });
   const closeMenu = () => document.body.classList.remove('draw');
   matchMedia('(max-width:1000px)').addEventListener('change', closeMenu);
+  // Native named details provide keyboard and screen reader behavior. Older
+  // browsers still need to close siblings on both user and route changes.
+  const sidebar = $('aside');
+  function closeOtherGroups(group) {
+    for (const other of sidebar.querySelectorAll('details[open]')) {
+      if (other !== group) other.open = false;
+    }
+  }
+  sidebar.addEventListener('toggle', (event) => {
+    const group = event.target;
+    if (!group.matches('details[open]')) return;
+    closeOtherGroups(group);
+    // Collapsing a long list above the new group can move it out of view.
+    const title = group.querySelector('summary');
+    const top = title.getBoundingClientRect().top - sidebar.getBoundingClientRect().top;
+    // On a deep link keep the current child visible even on short screens.
+    const current = group.querySelector('a.on');
+    if (current && current.offsetTop + current.offsetHeight > title.offsetTop + sidebar.clientHeight) return;
+    const preview = Math.min(group.offsetHeight, title.offsetHeight + 84);
+    if (top < 0 || top + preview > sidebar.clientHeight) {
+      sidebar.scrollTop += top - 12;
+    }
+  }, true);
   function revealCategory() {
     const current = $('aside a[data-route="' + route + '"]');
     if (!current) return;
     const parent = current.closest('details');
-    if (parent) parent.open = true;
-    const sidebar = $('aside');
+    if (parent) {
+      closeOtherGroups(parent);
+      parent.open = true;
+    }
     if (
       current.offsetTop < sidebar.scrollTop ||
       current.offsetTop + current.offsetHeight > sidebar.scrollTop + sidebar.clientHeight

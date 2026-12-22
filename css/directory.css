@@ -1508,24 +1508,59 @@ html[lang='en'] .hot {
 }
 
 /* Seller task navigation */
+aside details {margin-top:4px}
 aside summary {
+  position:relative;
   display:flex;
   align-items:center;
   justify-content:space-between;
-  padding:12px 12px;
-  border-top:1px solid var(--hair);
+  min-height:42px;
+  padding:9px 11px 9px 14px;
+  gap:6px;
+  border-radius:9px;
   color:var(--muted);
-  font-size:13px;
-  font-weight:650;
+  font-size:14px;
+  font-weight:600;
   cursor:pointer;
   list-style:none;
+  transition:background-color .16s,color .16s;
 }
 aside summary::-webkit-details-marker {display:none}
-aside details {margin-top:6px}
-aside summary .i {width:15px; height:15px; transform:rotate(-90deg)}
-aside details[open] summary .i {transform:none}
-aside summary:hover,aside details:has(a.on) summary {color:var(--primary)}
-aside details a {height:38px;padding:0 11px;gap:10px}
+aside summary:hover {background:var(--subtle);color:var(--ink)}
+aside summary:focus-visible {outline:2px solid var(--primary);outline-offset:2px}
+aside summary .i {
+  flex:none;
+  width:16px;
+  height:16px;
+  color:inherit;
+  transform:rotate(-90deg);
+  transition:transform .18s ease-out;
+}
+aside details[open] > summary {
+  color:#174ebd;
+  background:#e5efff;
+  font-weight:750;
+  margin-bottom:4px;
+}
+.dark aside details[open] > summary {color:#b0ceff;background:#243e66}
+aside details[open] > summary::before {
+  content:'';
+  position:absolute;
+  left:0;
+  width:4px;
+  height:20px;
+  border-radius:0 4px 4px 0;
+  background:var(--primary);
+}
+aside details[open] > summary .i {transform:none}
+aside details a {height:38px;padding:0 9px 0 14px;gap:9px}
+aside details a.on {background:var(--subtle);color:var(--primary)}
+@media (prefers-reduced-motion:reduce) {
+  aside summary,aside summary .i {transition:none}
+}
+@media (max-width:800px) {
+  aside summary {min-height:46px}
+}
 .seller-shortcuts {
   display:grid;
   grid-template-columns:repeat(4,minmax(0,1fr));

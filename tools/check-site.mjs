@@ -39,6 +39,15 @@ assert(urls.length > 0);
 for (const url of urls) {
   const html = read((new URL(url).pathname.slice(1) || 'index') + '.html');
   assert(!/calc-links|1688-cost-calculator|roas-calculator/.test(html), url);
+  const sidebar = html.match(/<aside[^>]*>([\s\S]*?)<\/aside>/)?.[1];
+  if (sidebar) {
+    const groups = [...sidebar.matchAll(/<details name="seller-navigation"( open)?>([\s\S]*?)<\/details>/g)];
+    assert(groups.length > 1 && groups.length === sidebar.match(/<details/g).length, url);
+    const opened = groups.filter(group => group[1]);
+    const home = ['/', '/en'].includes(new URL(url).pathname);
+    assert.equal(opened.length, home ? 0 : 1, url);
+    if (!home) assert(opened[0][2].includes('class="on"'), url);
+  }
   const title = html.match(/<title>(.*?)<\/title>/)[1];
   assert(!titles.has(title), title);
   titles.add(title);

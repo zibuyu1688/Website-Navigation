@@ -113,7 +113,7 @@ export function pageHTML(d, key, en, origin, asset) {
         </div>
       </div>
     </header>
-    <aside aria-label="${t('工具分类','Tool categories')}">${active(d.sidebarLinks)}</aside>
+    <aside aria-label="${t('工具分类','Tool categories')}">${active(d.sidebarLinks(key))}</aside>
     <div id="shade"></div>
     <main>
       <div class="wrap">
