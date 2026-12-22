@@ -41,3 +41,29 @@ for (const url of urls) {
 }
 for (const pair of alternates.values()) for (const url of pair) assert.deepEqual(alternates.get(url),pair);
 console.log('Passed calculator examples, metadata, local assets and internal links for',urls.length,'pages.');
+
+// Exercise the same catalog and search used in both static pages and the browser.
+const { createContext, runInContext } = await import('node:vm');
+for (const lang of ['zh-CN', 'en']) {
+  const ctx = createContext({ URL, innerWidth: 1440, module: { exports: {} },
+    document: { documentElement: { lang, dataset: {} }, addEventListener() {} } });
+  for (const file of [lang === 'en' ? 'sites-data-en' : 'sites-data', 'seller-tools', 'site-icons', 'directory']) {
+    runInContext(readFileSync(new URL('../js/' + file + '.js', import.meta.url), 'utf8'), ctx);
+  }
+  const { inCat, search, renderPage } = ctx.module.exports;
+  for (const key of ['hot','local_market','global_market','popular_ai','toolbox']) {
+    assert.equal(new Set(inCat(key).map(a => a.u)).size, 16, key);
+  }
+  for (const [key,host] of Object.entries({ sourcing:'www.1688.com', ai_chat:'chatgpt.com',
+    ecommerce_zone:'jimeng.jianying.com', seller_hubs:'myseller.taobao.com', ai_coding:'cursor.com' })) {
+    assert.equal(new URL(inCat(key)[0].u).host,host);
+  }
+  assert.equal(new Set(inCat('seller_ai').map(a => a.s)).size,6);
+  assert.equal(search('找塑料袋厂家')[0].u, 'https://www.1688.com/');
+  assert.equal(search('做主图')[0].u, inCat('seller_ai')[0].u);
+  assert.equal(search('写标题')[0].u, 'https://chatgpt.com/');
+  assert.equal(search('去掉图片背景')[0].u, 'https://www.remove.bg/');
+  const cards = Array.from(renderPage('home').matchAll(/class="entry" href="([^"]+)"/g), m => m[1]);
+  assert.equal(cards.length, new Set(cards).size);
+}
+console.log('Passed bilingual channel, ranking, search and homepage checks.');

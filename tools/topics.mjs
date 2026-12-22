@@ -1,6 +1,13 @@
 // Each language includes a heading, a short answer, a follow-up question and a worked example.
 // Bracketed names link to catalog entries through the hosts in the same order.
 export const topics = {
+  seller_ai: {
+    hosts: ['www.photoroom.com','chatgpt.com','kling.ai'],
+    zh: ['电商 AI 工具大全', '用 [Photoroom] 处理实拍图背景，让 [ChatGPT] 根据规格整理卖点，再用[可灵 AI]制作商品演示短片。',
+      '怎样让生成的主图和实物一致？','以透明包装袋为例，保留原图中的封口、透明度和比例，只替换背景。发布前核对包装数量、尺寸与材质，删除未经证实的功能描述。'],
+    en: ['AI tools for product listings', 'Clean up a product photo with [Photoroom], draft benefits from verified specifications with [ChatGPT] and make a demo clip with [Kling AI].',
+      'How do I keep a generated photo accurate?', 'For a clear packaging bag, preserve the original seal, transparency and proportions. Change only the background. Check pack size, measurements and materials before publishing.'],
+  },
   browser_plugins: {
     hosts: [
       'https://www.codeready.cn/haoping-plugin.html',
