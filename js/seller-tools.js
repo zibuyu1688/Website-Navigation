@@ -171,6 +171,15 @@ const sellerTools = {
       url: 'https://www.codeready.cn/hunternote.html',
       added: '2026-12-21',
     },
+    {
+      id: 'plugin_redbrief',
+      subcategory: 'scraping_plugin',
+      title: ['RedBrief', 'RedBrief'],
+      description: ['提取 Reddit 主帖和高赞评论，生成中文总结提示词，便于分析买家反馈', 'Collect Reddit posts and top comments for a Chinese summary prompt in ChatGPT or Grok'],
+      tags: ['Reddit', '用户调研', '买家反馈', '评论采集', 'Review research', 'Chrome', '码上有'],
+      url: 'https://www.codeready.cn/redbrief',
+      added: '2026-12-23',
+    },
   ],
   notes: [
     {
@@ -929,6 +938,15 @@ const sellerTools = {
       added: '2026-12-15',
     },
 
+    {
+      id: 'cr_easypaper',
+      subcategory: 'creative_tools',
+      title: ['EasyPaper 打印纸生成器', 'EasyPaper'],
+      description: ['自定义方格纸和横线纸，导出 PDF 或 PNG，方便打印盘点记录用纸', 'Customize grid or lined paper for inventory notes and export PDF or PNG files'],
+      tags: ['打印纸', '方格纸', '横线纸', 'Printable paper', 'EasyPaper'],
+      url: 'https://www.easypaper.me/',
+      added: '2026-12-23',
+    },
   ],
   translate: [
     {
@@ -3472,6 +3490,15 @@ const sellerTools = {
       tags: ['健康计算', 'Health', '计算器', 'Calculator', '生活工具'],
       url: 'https://www.codeready.cn/health-calculator.html',
       added: '2026-12-21',
+    },
+    {
+      id: 'cr_printmark',
+      subcategory: 'packing',
+      title: ['唛头侠', 'Print Mark Generator'],
+      description: ['按外箱尺寸排版文字、表格或图文唛头，打印装箱标签', 'Lay out and print carton shipping marks with text, tables or images'],
+      tags: ['唛头打印', '装箱标签', '物流', 'Shipping marks', 'PrintMark'],
+      url: 'https://www.printmark.top/',
+      added: '2026-12-23',
     },
   ],
   finance: [
@@ -8518,6 +8545,15 @@ const sellerTools = {
       tags: ['接码和海外号', 'Phone & SMS', '付费', '实战分 80'],
       url: 'https://zadarma.com/',
       added: '2026-12-15',
+    },
+    {
+      id: 'cr_email_signature',
+      subcategory: 'business_mail',
+      title: ['邮件签名生成器', 'Email Signature Generator'],
+      description: ['为外贸询盘和报价邮件制作包含公司与联系方式的签名', 'Create a signature with company and contact details for sales emails and quotes'],
+      tags: ['邮件签名', '外贸', '企业邮箱', 'Email signature', '码上有'],
+      url: 'https://www.codeready.cn/email-signature',
+      added: '2026-12-23',
     },
   ],
   api_relay: [

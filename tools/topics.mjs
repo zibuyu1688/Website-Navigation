@@ -12,13 +12,14 @@ export const topics = {
     hosts: [
       'https://www.codeready.cn/haoping-plugin.html',
       'https://www.codeready.cn/keyword-collector.html',
+      'https://www.codeready.cn/redbrief',
       'https://www.codeready.cn/xcopy.html',
       'https://www.codeready.cn/yi-gen-xian.html',
       'https://www.codeready.cn/hunternote.html',
     ],
-    zh: ['浏览器插件精选', '装在 Chrome 或 Edge 里就能直接用。需要批量处理 1688 评价可安装[好评插件]，做选品关键词挖掘可以用[下拉框关键词采集大师]，采集 X 平台内容用 [x copy]，做前端和网页排版时用[一根线]，刚开始学网页采集可以先读[猎人笔记]。',
+    zh: ['浏览器插件精选', '装在 Chrome 或 Edge 里就能直接用。需要批量处理 1688 评价可安装[好评插件]，做选品关键词挖掘可以用[下拉框关键词采集大师]，整理 Reddit 买家讨论用 [RedBrief]，采集 X 平台内容用 [x copy]，做前端和网页排版时用[一根线]，刚开始学网页采集可以先读[猎人笔记]。',
       '插件装上之后，怎么确认它真的在运行？', '先在扩展管理页确认插件已启用，再打开一个真实业务页面做一次最小验证。比如采集插件先在搜索框输一个词，看下拉建议是否被记录；评价插件先用单个订单试跑，确认文案不重复再批量处理。'],
-    en: ['Browser extensions for sellers', 'Install them in Chrome or Edge and they run inside your browser. Use [Haoping] to handle 1688 reviews in batches, [Dropdown Keyword Collector] for product research, [x copy] to collect X posts, [Page Ruler] for front-end layout, and read [Hunter Note] if you are new to web scraping.',
+    en: ['Browser extensions for sellers', 'Install them in Chrome or Edge and they run inside your browser. Use [Haoping] to handle 1688 reviews in batches, [Dropdown Keyword Collector] for product research, [RedBrief] to review Reddit discussions, [x copy] to collect X posts, [Page Ruler] for front-end layout, and read [Hunter Note] if you are new to web scraping.',
       'How do you confirm an extension actually works?', 'Check that it is enabled on the extensions page, then run one small test on a real page. For a scraper, type one keyword and confirm the suggestions are recorded. For the review tool, run a single order first and check that the wording varies before processing a batch.'],
   },
   seller_hubs: {
