@@ -1,3 +1,4 @@
+import { footer } from './footer.mjs';
 import { topics } from './topics.mjs';
 
 export function pageHTML(d, key, en, origin, asset) {
@@ -172,27 +173,7 @@ export function pageHTML(d, key, en, origin, asset) {
           ${toolLinks}
           </div>
         </section>` : ''}
-        <footer class="site-footer-info" aria-label="${t('网站底部信息','Site information')}">
-          <div class="site-footer-panels">
-            <section class="site-footer-panel footer-about-panel">
-              <h2>${t('关于 AI365 电商导航','About AI365')}</h2>
-              <p>${t('AI365（AITool365）按卖家的日常任务整理平台入口、AI 工具和开源项目。目录按网址去重后共收录','AI365 (AITool365) organizes seller platforms, AI tools and open-source projects by task. The directory contains')} ${inCat('all').length.toLocaleString('en-US')} ${t('个链接，同一工具可出现在多个分类。功能、价格和适用地区以服务商页面为准。','distinct URLs. Tools may appear in several categories. Check the provider for current features, pricing and availability.')}</p>
-              <div class="links">
-                <a href="https://virtualbrains.feishu.cn/wiki/SHUPwNzcbi3SkGkV3Vgcptb0nVb?from=from_copylink" rel="noopener noreferrer" target="_blank">${t('小众网址','Niche sites')} ↗</a>
-                <a href="${href('tech_blog')}">${t('技术实战','Technical guides')}</a>
-                <a href="${href('craft_apps')}">${t('开源创作软件','Open-source apps')}</a>
-              </div>
-            </section>
-            <section class="site-footer-panel footer-wechat-panel">
-              <h2>${t('公众号二维码','WeChat QR code')}</h2>
-              <img loading="lazy" width="110" height="110" src="assets/images/WechatIMG410.jpg" alt="${t('AI365 导航公众号二维码','AI365 WeChat official account QR code')}" class="footer-wechat-qr">
-            </section>
-          </div>
-          <section class="site-footer-privacy">
-            <h2>${t('隐私声明','Privacy')}</h2>
-            <p>${t('站内搜索在浏览器中完成。收藏、最近使用、语言和显示偏好保存在当前设备。使用外部搜索或访问第三方网站时，适用对应服务的隐私规则。','Site search runs in your browser. Favorites, recent visits, language and display preferences are stored on this device. External searches and links are subject to the privacy policies of the services you visit.')}</p>
-          </section>
-        </footer>
+        ${footer(t)}
       </div>
     </main>
     <div id="toast" role="status" hidden></div>

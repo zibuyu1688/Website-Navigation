@@ -1,3 +1,4 @@
+import { footer } from './footer.mjs';
 import calculations from '../js/calculators.js';
 
 export const tools = {
@@ -102,6 +103,7 @@ ${amazon?`<h2>${t('如何使用广告保本线','Reading ad limits')}</h2>
 <h2>${t('计算示例','Worked example')}</h2><p>${example}</p>
 ${tool.source?`<p>${t('参考资料','Reference')} <a href="${tool.source[1]}">${tool.source[0]} ↗</a></p>`:''}
 <p><a href="${d.href(tool.related)}">${t('相关指南','Related guide')} · ${d.esc(d.cats[tool.related][0])}</a></p>
+${footer(t)}
 </main></body></html>
 `;
 }

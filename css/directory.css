@@ -1271,44 +1271,6 @@ form.has kbd {
 .actions {
   gap: 11px;
 }
-.site-footer-info {
-  margin-top: 55px;
-  border-top: 1px solid var(--hair);
-  padding-top: 25px;
-  color: var(--muted);
-  font-size: 13px;
-}
-.site-footer-info h2 {
-  font-size: 15px;
-  margin: 0;
-  color: var(--text);
-  font-weight: 600;
-}
-.site-footer-info p {
-  line-height: 1.8;
-  margin: 7px 0;
-}
-.site-footer-panels {
-  display: grid;
-  grid-template-columns: 1fr 136px;
-  gap: 7%;
-  align-items: center;
-}
-.site-footer-eyebrow {
-  display: none;
-}
-.footer-wechat-panel {
-  text-align: center;
-}
-.footer-wechat-qr {
-  border-radius: 8px;
-  width: 110px;
-  margin-top: 6px;
-  height: auto;
-}
-.site-footer-privacy {
-  margin-top: 16px;
-}
 .links {
   display: flex;
   flex-wrap: wrap;
@@ -1396,13 +1358,6 @@ html[lang='en'] .hot {
 @media (max-width: 600px) {
   .actions {
     gap: 5px;
-  }
-  .site-footer-panels {
-    grid-template-columns: 1fr;
-    gap: 10px;
-  }
-  .footer-wechat-panel {
-    text-align: left;
   }
   .wrap {
     padding-bottom: 26px;
@@ -1746,4 +1701,64 @@ aside details a {height:42px}
   .calculator[data-calc=profit] dl {font-size:14px;padding:18px}
   .worksheet .jump-results {display:flex;align-items:center;justify-content:space-between;position:sticky;top:62px;background:#2055c4;color:white;padding:10px 16px;border-radius:10px;z-index:2}
   .worksheet:has(#results:target) .jump-results {position:static}
+}
+.site-footer-info {
+  margin-top: 44px;
+  padding: clamp(22px, 3vw, 44px);
+  background: linear-gradient(115deg, #183477, #174ba9 62%, #125ba7);
+  color: #e3edff;
+  border-radius: 20px;
+  font-size: 14px;
+  container-type: inline-size;
+}
+.site-footer-panels {
+  display: grid;
+  grid-template-columns: 1.8fr .7fr minmax(0, 310px);
+  gap: 6%;
+}
+.site-footer-info h2, .site-footer-info p {
+  margin: 0;
+  color: inherit;
+  line-height: 1.8;
+}
+.site-footer-info h2 {
+  color: white;
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+.site-footer-info a, .worksheet main .site-footer-info a {
+  color: white;
+}
+.site-footer-info a:hover { text-decoration: underline; }
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  margin-top: 16px;
+}
+.footer-partners { flex-direction: column; }
+.footer-wechat-panel {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.footer-wechat-panel img { display: block; max-width: 100%; aspect-ratio: 1; height: auto; border-radius: 10px; object-fit: cover; object-position: 50% 67%; }
+.footer-wechat-panel h2 { margin: 0; }
+.footer-wechat-panel p { font-size: 13px; }
+.footer-notices {
+  margin-top: 26px;
+  padding-top: 18px;
+  border-top: 1px solid #ffffff40;
+  font-size: 13px;
+}
+.footer-notices strong { color: white; margin-right: 8px; }
+.footer-notices p + p { margin-top: 6px; }
+@container (max-width: 900px) {
+  .site-footer-panels { grid-template-columns: 1fr minmax(0, 180px); gap: 24px; }
+  .footer-wechat-panel { flex-direction: column; gap: 8px; text-align: center; grid-area: 1 / 2 / 3; }
+  .footer-partners { flex-direction: row; margin-top: 0; }
+}
+@container (max-width: 550px) {
+  .site-footer-panels { grid-template-columns: 1fr; }
+  .footer-wechat-panel { grid-area: auto; flex-direction: row; flex-wrap: wrap; text-align: left; gap: 15px; }
 }
