@@ -172,6 +172,7 @@ export function pageHTML(d, key, en, origin, asset) {
         ${home ? `<section class="section" data-page-only>
           <h2 class="title">${ic('book')}${t('卖家工具选用指南','Seller tool guides')}</h2>
           <div class="seller-shortcuts guide-index">
+          <a href="/${en?'en-':''}random-us-address-generator">${ic('truck')}${t('美国随机地址生成器','Random US Address Generator')}</a>
           ${toolLinks}
           </div>
         </section>` : ''}

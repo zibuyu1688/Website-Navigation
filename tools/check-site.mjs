@@ -120,3 +120,19 @@ for (const file of ['store-builders.html','en-store-builders.html']) {
   }
 }
 console.log('Passed sidebar click sequence in Chinese and English.');
+
+for (const prefix of ['', 'en-']) {
+  const path = prefix + 'random-us-address-generator';
+  const page = read(path + '.html');
+  const places = JSON.parse(page.match(/id="places">(.+?)<\/script>/)[1]);
+  assert.equal(new Set(places.map(row => row[0])).size, 51);
+  for (const [code, state, city, zip, area] of places) {
+    assert.match(code, /^[A-Z]{2}$/);
+    assert(state && city);
+    assert.match(zip, /^\d{5}$/);
+    assert.match(area, /^\d{3}$/);
+  }
+  for (const file of [prefix ? 'en' : 'index', prefix+'us-address', prefix+'postal-codes']) {
+    assert(read(file+'.html').includes('href="/'+path+'"'), file);
+  }
+}

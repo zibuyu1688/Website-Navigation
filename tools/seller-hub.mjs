@@ -109,7 +109,7 @@ ${['zh-CN', 'en', 'x-default'].map((l) => `<link rel="alternate" hreflang="${l}"
 <script defer src="${asset('js/seller-hub.js')}"></script></head>
 <body class="worksheet hub"><header><a class="brand" href="${home}"><img src="assets/directory/plane.svg" alt=""><span>AI<b>365</b></span></a><a href="${home}">${t('卖家导航', 'Seller tools')}</a><a href="${path(!en)}">${t('EN', '中文')}</a></header>
 <main><div class="overline">AI365　/　${profile ? t('工具指南', 'TOOL GUIDE') : t('跨境实用工具', 'SELLER TOOLS')}</div>
-<h1>${title}</h1><p>${desc}</p>${content}
+<h1>${title}</h1><p>${desc}</p>${key === 'us-address' || key === 'postal-codes' ? `<p><a href="/${en?'en-':''}random-us-address-generator">${t('生成美国随机测试地址 →','Random US Address Generator →')}</a></p>` : ''}${content}
 <div class="hub-related"><h2>${t('跨境实用工具', 'Seller tools')}</h2>${related('tools')}<div class="hub-links"><a href="/${en ? 'en-' : ''}seller-profit-calculator">${t('亚马逊利润计算器', 'Amazon profit calculator')}</a><a href="/${en ? 'en-' : ''}volumetric-weight-calculator">${t('体积重计算器', 'Volumetric weight calculator')}</a></div>
 <h2>${t('工具使用指南', 'Tool guides')}</h2>${related('profiles')}</div>${footer(t)}</main></body></html>`,
     );

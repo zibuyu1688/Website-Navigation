@@ -32,7 +32,7 @@
     <script defer src="js/sites-data-en.js?v=75d4be37263b"></script>
     <script defer src="js/seller-tools.js?v=b2bd2fc2aa79"></script>
     <script defer src="js/site-icons.js?v=35af588eb55e"></script>
-    <script defer src="js/directory.js?v=cbf380352b12"></script>
+    <script defer src="js/directory.js?v=0bacdb4a5bd4"></script>
     <noscript><style>
       button,form,.hot,.switch,.tabs,#saved,a[href*="#"]:not([target]),.cover.compact {display:none!important}
       .cover:not(.compact){min-height:160px}
@@ -78,7 +78,7 @@
             const response = await fetch(location.pathname, { cache: 'no-cache' });
             if (!response.ok) return;
             const html = await response.text();
-            if (html.includes('js/directory.js?v=') && !html.includes('js/directory.js?v=cbf380352b12')) {
+            if (html.includes('js/directory.js?v=') && !html.includes('js/directory.js?v=0bacdb4a5bd4')) {
               const refresh = document.getElementById('refresh-directory');
               refresh.hidden = false;
               refresh.onclick = () => location.reload();
@@ -195,6 +195,7 @@
         <section class="section" data-page-only>
           <h2 class="title"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q8 3 2 5v15q5-2 10 0 5-2 10 0V5q-6-2-10 1Zm0 0v14"/></svg>Seller tool guides</h2>
           <div class="seller-shortcuts guide-index">
+          <a href="/en-random-us-address-generator"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 18V5h13v12M15 9h4l3 4v5h-2M8 18h8M2 18h2m4 0a2 2 0 1 1-4 0 2 2 0 1 1 4 0m12 0a2 2 0 1 1-4 0 2 2 0 1 1 4 0"/></svg>Random US Address Generator</a>
           <a href="/en-overseas-search"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0ZM16 16l5 5"/></svg>Overseas search engines and buyer research</a>
           <a href="/en-ecommerce-ai"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4q1 8 8 9-7 1-8 9-1-8-8-9 7-1 8-9Zm9-2v6m-3-3h6"/></svg>AI tools for product listings</a>
           <a href="/en-browser-plugins"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M3 12h18M12 3Q4 12 12 21Q20 12 12 3"/></svg>Browser extensions for sellers</a>

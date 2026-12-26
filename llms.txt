@@ -27,6 +27,7 @@
 - [电商客服与复购工具](https://www.aitool365.com/customer-support) — 用微信客服承接微信渠道的售前咨询，使用 WhatsApp Business 处理海外客户消息。按咨询类型整理常用答复。
 - [亚马逊利润计算器](https://www.aitool365.com/seller-profit-calculator) — 美国站 · 比较 FBA 与自发货的单件利润，按目标利润率反推售价。金额按每单一件填写，汇率、费用和销量均为可修改的示例。
 - [跨境物流体积重计算器](https://www.aitool365.com/volumetric-weight-calculator) — 输入单箱包装后的外尺寸与重量，比较实重和体积重。示例采用 5000，实际系数、最低计费重和进位方式以承运商报价为准。
+- [美国随机地址生成器](https://www.aitool365.com/random-us-address-generator) — 生成美国 50 州和华盛顿特区的模拟收货地址。按州和城市筛选，复制单个字段或批量导出 CSV、JSON，用于结账和订单导入测试。
 - [LinkFox 电商 AI 作图](https://www.aitool365.com/linkfox) — 用同一张产品白底图制作多组场景图，检查实物细节是否保留。
 - [PagePilot AI 商品页制作](https://www.aitool365.com/pagepilot) — 从商品资料出发，搭建并检查 Shopify 商品详情页。
 - [Sorftime 亚马逊选品](https://www.aitool365.com/sorftime) — 结合价格带、评价分布和季节性判断新品进入机会。
@@ -64,6 +65,7 @@
 - [E-commerce support and retention tools](https://www.aitool365.com/en-customer-support) — Use WeChat Customer Service for WeChat inquiries or WhatsApp Business for customer messages. Group reusable replies by question type.
 - [Amazon profit calculator](https://www.aitool365.com/en-seller-profit-calculator) — US store · Compare FBA and merchant fulfillment and solve for a target margin. Assume one unit per order. Exchange rates, fees and volumes are editable examples.
 - [Volumetric weight calculator](https://www.aitool365.com/en-volumetric-weight-calculator) — Compare actual and dimensional weight for one packed parcel. The example uses 5,000. Check the divisor, minimum and rounding rules with your carrier.
+- [Random US Address Generator](https://www.aitool365.com/en-random-us-address-generator) — Generate US shipping address samples across all 50 states and DC. Filter by city, copy checkout fields or export test orders as CSV or JSON.
 - [LinkFox AI product photography](https://www.aitool365.com/en-linkfox) — Turn a product photo into lifestyle images while checking fidelity.
 - [PagePilot AI for Shopify](https://www.aitool365.com/en-pagepilot) — Build and review a Shopify product page using PagePilot AI.
 - [Sorftime Amazon product research](https://www.aitool365.com/en-sorftime) — Compare price bands, review distribution and seasonal demand on Amazon.

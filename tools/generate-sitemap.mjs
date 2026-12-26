@@ -1,3 +1,4 @@
+import { addressPage, slug as addressSlug } from './address.mjs';
 import { addHub } from './seller-hub.mjs';
 import { calculatorPage, tools } from './calculators.mjs';
 // Regenerate both language versions and the sitemap together. No browser or network needed.
@@ -60,6 +61,10 @@ for (const en of [false, true]) {
     output.set(slug + '.html', calculatorPage(key, en, origin, directory, asset));
     guide.push(`- [${title}](${origin}/${slug}) — ${description}`);
   }
+  const address = addressPage(en,origin,asset,directory);
+  output.set((en?'en-':'') + addressSlug + '.html', address.html);
+  urls.push(address.url);
+  guide.push(`- [${address.name}](${address.url}) — ${address.description}`);
   addHub({en,asset,origin,urls,output,guide});
 }
 output.set('llms.txt', guide.join('\n') + '\n');

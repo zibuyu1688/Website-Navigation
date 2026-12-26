@@ -32,7 +32,7 @@
     <script defer src="js/sites-data.js?v=4b7f72da9e6f"></script>
     <script defer src="js/seller-tools.js?v=b2bd2fc2aa79"></script>
     <script defer src="js/site-icons.js?v=35af588eb55e"></script>
-    <script defer src="js/directory.js?v=cbf380352b12"></script>
+    <script defer src="js/directory.js?v=0bacdb4a5bd4"></script>
     <noscript><style>
       button,form,.hot,.switch,.tabs,#saved,a[href*="#"]:not([target]),.cover.compact {display:none!important}
       .cover:not(.compact){min-height:160px}
@@ -78,7 +78,7 @@
             const response = await fetch(location.pathname, { cache: 'no-cache' });
             if (!response.ok) return;
             const html = await response.text();
-            if (html.includes('js/directory.js?v=') && !html.includes('js/directory.js?v=cbf380352b12')) {
+            if (html.includes('js/directory.js?v=') && !html.includes('js/directory.js?v=0bacdb4a5bd4')) {
               const refresh = document.getElementById('refresh-directory');
               refresh.hidden = false;
               refresh.onclick = () => location.reload();
