@@ -1,3 +1,4 @@
+import {hubLinks} from './seller-hub.mjs';
 import { footer } from './footer.mjs';
 import { topics } from './topics.mjs';
 
@@ -166,6 +167,7 @@ export function pageHTML(d, key, en, origin, asset) {
           </form>
           ${home ? `<div class="hot"><span>${t('常用搜索','Try')}</span>${hot.map(n=>`<button>${n}</button>`).join('')}</div>` : ''}
         </div>${guide}
+        ${home?`<div class="hub-quick" data-page-only>${hubLinks(en,'','tools')}</div>`:''}
         <div id="content">${renderPage(key).replaceAll('</article>', '</article>\n')}</div>
         ${home ? `<section class="section" data-page-only>
           <h2 class="title">${ic('book')}${t('卖家工具选用指南','Seller tool guides')}</h2>
@@ -173,6 +175,7 @@ export function pageHTML(d, key, en, origin, asset) {
           ${toolLinks}
           </div>
         </section>` : ''}
+        <section class="section" data-page-only><h2 class="title">${ic('book')}${t('热门工具详解','Featured tool guides')}</h2><div class="hub-quick">${hubLinks(en,'','profiles')}</div></section>
         ${footer(t)}
       </div>
     </main>

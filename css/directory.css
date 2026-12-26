@@ -1762,3 +1762,4 @@ aside details a {height:42px}
   .site-footer-panels { grid-template-columns: 1fr; }
   .footer-wechat-panel { grid-area: auto; flex-direction: row; flex-wrap: wrap; text-align: left; gap: 15px; }
 }
+.hub-quick {display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin:16px 0;color:var(--primary);font-weight:550;font-size:14px}.hub-quick a:hover{text-decoration:underline}

@@ -27,6 +27,17 @@
 - [电商客服与复购工具](https://www.aitool365.com/customer-support) — 用微信客服承接微信渠道的售前咨询，使用 WhatsApp Business 处理海外客户消息。按咨询类型整理常用答复。
 - [亚马逊利润计算器](https://www.aitool365.com/seller-profit-calculator) — 美国站 · 比较 FBA 与自发货的单件利润，按目标利润率反推售价。金额按每单一件填写，汇率、费用和销量均为可修改的示例。
 - [跨境物流体积重计算器](https://www.aitool365.com/volumetric-weight-calculator) — 输入单箱包装后的外尺寸与重量，比较实重和体积重。示例采用 5000，实际系数、最低计费重和进位方式以承运商报价为准。
+- [LinkFox 电商 AI 作图](https://www.aitool365.com/linkfox) — 用同一张产品白底图制作多组场景图，检查实物细节是否保留。
+- [PagePilot AI 商品页制作](https://www.aitool365.com/pagepilot) — 从商品资料出发，搭建并检查 Shopify 商品详情页。
+- [Sorftime 亚马逊选品](https://www.aitool365.com/sorftime) — 结合价格带、评价分布和季节性判断新品进入机会。
+- [领星 ERP 库存管理](https://www.aitool365.com/lingxing) — 用可售库存和补货周期安排多店铺补货。
+- [Canva 品牌标志设计](https://www.aitool365.com/canva) — 为包装与店铺头像准备不同尺寸的标志。
+- [Pixian AI 商品抠图](https://www.aitool365.com/pixian) — 提取商品主体并检查复杂边缘。
+- [国际电话区号查询](https://www.aitool365.com/country-codes) — 输入国家、地区或号码前缀，查找国际拨号代码。
+- [跨境电商单位换算器](https://www.aitool365.com/unit-converter) — 换算包装尺寸、重量、面积、容积和温度。
+- [全球邮政编码查询](https://www.aitool365.com/postal-codes) — 输入邮编查城市和州省，或按地区查找当地邮政入口。
+- [美国地址填写及示例](https://www.aitool365.com/us-address) — 按字段整理英文收货地址，生成可复制的美国地址格式。
+- [世界时间与时差计算器](https://www.aitool365.com/world-time) — 选择城市和当地时间，查看各地对应日期、时差与跨日情况。
 
 ## English guides
 
@@ -53,3 +64,14 @@
 - [E-commerce support and retention tools](https://www.aitool365.com/en-customer-support) — Use WeChat Customer Service for WeChat inquiries or WhatsApp Business for customer messages. Group reusable replies by question type.
 - [Amazon profit calculator](https://www.aitool365.com/en-seller-profit-calculator) — US store · Compare FBA and merchant fulfillment and solve for a target margin. Assume one unit per order. Exchange rates, fees and volumes are editable examples.
 - [Volumetric weight calculator](https://www.aitool365.com/en-volumetric-weight-calculator) — Compare actual and dimensional weight for one packed parcel. The example uses 5,000. Check the divisor, minimum and rounding rules with your carrier.
+- [LinkFox AI product photography](https://www.aitool365.com/en-linkfox) — Turn a product photo into lifestyle images while checking fidelity.
+- [PagePilot AI for Shopify](https://www.aitool365.com/en-pagepilot) — Build and review a Shopify product page using PagePilot AI.
+- [Sorftime Amazon product research](https://www.aitool365.com/en-sorftime) — Compare price bands, review distribution and seasonal demand on Amazon.
+- [Lingxing ERP inventory planning](https://www.aitool365.com/en-lingxing) — Plan replenishment using available stock and lead time.
+- [Canva logo design](https://www.aitool365.com/en-canva) — Prepare a logo for packaging and storefront avatars.
+- [Pixian AI background removal](https://www.aitool365.com/en-pixian) — Remove backgrounds and inspect fine product edges.
+- [International calling codes](https://www.aitool365.com/en-country-codes) — Find dialing prefixes by country, territory or phone number.
+- [Shipping unit converter](https://www.aitool365.com/en-unit-converter) — Convert packaging dimensions, weight, area, volume and temperature.
+- [International postal code lookup](https://www.aitool365.com/en-postal-codes) — Look up cities and regions by postal code or find a local postal directory.
+- [US address examples](https://www.aitool365.com/en-us-address) — Format a US delivery address from individual checkout fields.
+- [World clock and time difference](https://www.aitool365.com/en-world-time) — Compare local dates and times across cities, including daylight saving changes.

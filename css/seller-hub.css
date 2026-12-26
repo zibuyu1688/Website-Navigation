@@ -1,0 +1,199 @@
+.hub main {
+  max-width: 940px;
+  padding-top: 32px;
+}
+.hub .overline {
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  margin-bottom: 10px;
+}
+.hub h1 {
+  font-size: clamp(25px, 4vw, 34px);
+  line-height: 1.35;
+  height: auto;
+}
+.hub #desk,
+.hub article {
+  padding: clamp(16px, 3vw, 32px);
+  background: white;
+  border: 1px solid var(--hair);
+  border-radius: 18px;
+  margin: 22px 0;
+  box-shadow: 0 8px 24px #213e7610;
+}
+.hub .demo {
+  border-left: 4px solid var(--primary);
+  padding: 3px 0 3px 20px;
+}
+.hub .demo p {
+  margin: 8px 0 16px;
+}
+.hub ol {
+  padding-left: 26px;
+  line-height: 1.8;
+  color: var(--text);
+}
+.hub li {
+  margin: 10px 0;
+  list-style: decimal;
+}
+.hub li::marker {
+  font-weight: 700;
+  color: var(--primary);
+}
+.hub .fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+.hub label {
+  display: block;
+  color: var(--text);
+  font-weight: 550;
+  font-size: 14px;
+}
+.hub input,
+.hub select {
+  margin-top: 7px;
+  width: 100%;
+  display: block;
+  min-width: 0;
+  border: 1px solid #cbd6e6;
+  height: 46px;
+  color: var(--ink);
+  background: white;
+  border-radius: 9px;
+  font: inherit;
+  font-size: 16px;
+  padding: 0 12px;
+}
+.hub :is(input, select, button, a):focus-visible {
+  outline: 3px solid #98bfff;
+  outline-offset: 2px;
+}
+.hub .chips {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 18px 0;
+}
+.hub button,
+.hub main .action {
+  font-size: 14px;
+  font-weight: 600;
+  color: #184da3;
+  background: #edf4ff;
+  padding: 10px 16px;
+  border-radius: 9px;
+  display: inline-block;
+  border: 0;
+  cursor: pointer;
+}
+.hub button:hover {
+  background: #dceaff;
+}
+.hub button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.hub main .action {
+  background: #225ede;
+  color: #fff;
+}
+.hub output {
+  display: block;
+  background: #ecf4ff;
+  color: #154da7;
+  font-size: clamp(17px, 2.1vw, 22px);
+  font-weight: 650;
+  padding: 18px;
+  line-height: 1.55;
+  border-radius: 12px;
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+  font-variant-numeric: tabular-nums;
+}
+.hub output:empty {
+  display: none;
+}
+.hub [data-tool='country-codes'] output,
+.hub #times {
+  max-height: 415px;
+  overflow: auto;
+  padding: 0;
+  background: white;
+  color: var(--ink);
+  border-radius: 0;
+  font-weight: 400;
+  font-size: 16px;
+}
+.hub .line {
+  display: grid;
+  grid-template-columns: 1fr 2fr auto;
+  gap: 8px;
+  align-items: center;
+  padding: 13px 8px;
+  border-bottom: 1px solid var(--hair);
+  font-variant-numeric: tabular-nums;
+}
+.hub .line strong {
+  color: var(--primary);
+}
+.hub .line small {
+  color: var(--muted);
+}
+.hub #desk p {
+  margin-top: 16px;
+  font-size: 14px;
+}
+.hub .hub-related {
+  margin: 32px 0;
+}
+.hub #desk form {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 0;
+  box-shadow: none;
+  padding: 0;
+}
+@media (max-width: 640px) {
+  .hub .fields {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 13px;
+  }
+  .hub .line {
+    font-size: 13px;
+    padding: 12px 0;
+    grid-template-columns: 1fr 2fr auto;
+  }
+  .hub .line span small {
+    display: block;
+  }
+  .hub header {
+    gap: 12px;
+    font-size: 14px;
+  }
+  .hub input {
+    max-width: 100%;
+  }
+  .hub .hub-links a {
+    overflow-wrap: anywhere;
+  }
+}
+.hub #desk input:focus,
+.hub #desk select:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px var(--soft);
+}
+.hub-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  margin: 12px 0;
+  font-size: 14px;
+  font-weight: 550;
+}
