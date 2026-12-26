@@ -5,6 +5,7 @@
   const en = document.documentElement.lang === 'en';
   const page = document.documentElement.dataset.page || 'home';
   const slugs = {
+    overseas: 'overseas-search',
     seller_ai: 'ecommerce-ai',
     finance: 'seller-fees',
     media: 'tiktok-research',
@@ -284,6 +285,7 @@
     contact: [tr('邮箱与通信', 'Email & phone'), 'chat'],
     hiring: [tr('团队与外包', 'Teams & hiring'), 'social'],
     resources: [tr('电商学习与资讯', 'Seller education'), 'book'],
+    overseas: [tr('海外搜索与获客', 'Global prospecting'), 'search'],
     discovery: [tr('搜索与在线工具', 'Search & utilities'), 'search'],
     browser_plugins: [tr('浏览器插件', 'Browser extensions'), 'globe'],
     video_downloads: [tr('视频与图片下载', 'Media downloads'), 'download'],
@@ -630,6 +632,7 @@
     feedback: tr('消费者反馈', 'Buyer feedback'),
     answers: tr('海外问答', 'Q&A communities'),
     websearch: tr('综合搜索', 'Web search'),
+    business_lookup: tr('企业名录与核验', 'Business directories & registers'),
     regional: tr('地区搜索', 'Regional search'),
     utility: tr('在线工具', 'Utilities'),
     diagnostics: tr('故障与安全', 'Service health'),
@@ -868,7 +871,7 @@
     [tr('AI 工具', 'AI tools'), ['popular_ai','ai_chat','ai_search','ai_writing','ai_image','ai_video','ai_audio','agents','ai_prompts','ai_coding']],
     [tr('电商 AI 与设计', 'Product creation'), ['seller_ai','ecommerce_zone','ai_design','design_tools','assets','translate']],
     [tr('选品与数据', 'Sourcing & data'), ['sourcing','media','insights']],
-    [tr('营销推广', 'Marketing'), ['marketing','partners','publicity','social','video_downloads']],
+    [tr('营销推广', 'Marketing'), ['marketing','overseas','partners','publicity','social','video_downloads']],
     [tr('独立站', 'Online stores'), ['website','traffic','hosting']],
     [tr('订单与客服', 'Store operations'), ['fulfillment','customer','finance']],
     [tr('知识产权与合规', 'Legal & compliance'), ['ip','compliance']],
@@ -901,6 +904,7 @@
       models: ['subscriptions', 'resource_model_community', 'resource_learning_news'],
       hiring: ['local_freelance', 'freelance', 'virtual_assistant'],
       discovery: ['websearch', 'regional', 'utility'],
+      overseas: ['business_lookup'],
     },
   };
   const builders = new Set([
@@ -1325,6 +1329,13 @@
     return cards;
   }
   function collect(c) {
+    if (c === 'overseas') {
+      const ids = ['google_search', 'bing_search', 'yahoo_search', 'google_advanced',
+        'yandex', 'naver', 'yahoo_japan', 'seznam', 'companies_house', 'wlw', 'kompass_fr'];
+      const cards = new Map(data.map(a => [a.item.id, a]));
+      return ids.map(id => cards.get('shop_' + id)).filter(Boolean).map(a =>
+        a.item.id === 'shop_companies_house' ? { ...a, s: 'business_lookup' } : a);
+    }
     if (c === 'all') return unique([...inCat('hot'), ...categories.flatMap(inCat)]);
     if (c === 'latest') return unique(data.filter(a => latestDate && a.item.added === latestDate));
     if (channels[c]) return selectCards(channels[c]);

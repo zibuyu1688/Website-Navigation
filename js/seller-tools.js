@@ -4397,9 +4397,9 @@ const sellerTools = {
     {
       id: 'shop_companies_house',
       subcategory: 'records',
-      title: ['Companies House', 'Companies House'],
-      description: ['查英国公司登记状态和申报文件', 'Find UK company filings and status'],
-      tags: ['法院与企业查询', 'Courts & companies'],
+      title: ["Companies House","Companies House"],
+      description: ["英国 · 核对公司注册状态、地址与申报记录","UK · Check company registration, address and filings"],
+      tags: ['英国 英国公司 UK 企业名录 公司注册', '法院与企业查询', 'Courts & companies'],
       url: 'https://find-and-update.company-information.service.gov.uk/',
       added: '2026-12-14',
     },
@@ -4630,20 +4630,83 @@ const sellerTools = {
     {
       id: 'shop_google_search',
       subcategory: 'websearch',
-      title: ['Google 搜索', 'Google Search'],
-      description: ['搜索网页、商品信息和公开资料', 'Search the web for products and sources'],
-      tags: ['综合搜索', 'Web search', 'Google Search', 'Google 搜索'],
+      title: ["Google 搜索","Google Search"],
+      description: ["全球 · 用产品词搭配 importer 找进口商","Global · Search for a product plus importer"],
+      tags: ['全球 美国 英国 德国 谷歌 海外搜索 外贸获客 Google Search', '综合搜索', 'Web search', 'Google Search', 'Google 搜索'],
       url: 'https://www.google.com/',
       added: '2026-12-14',
     },
     {
       id: 'shop_bing_search',
       subcategory: 'websearch',
-      title: ['Bing 必应搜索', 'Bing Search'],
-      description: ['查看网页和图片搜索结果', 'Search websites and images'],
-      tags: ['综合搜索', 'Web search', 'Bing Search', 'Bing 必应搜索'],
+      title: ["Bing 必应","Bing Search"],
+      description: ["欧美 · 用产品词搭配 distributor 查经销商","US and Europe · Find product distributors"],
+      tags: ['美国 欧洲 英国 微软 外贸获客', '综合搜索', 'Web search', 'Bing Search', 'Bing 必应搜索'],
       url: 'https://www.bing.com/',
       added: '2026-12-14',
+    },
+    {
+      "id": "shop_google_advanced",
+      "subcategory": "websearch",
+      "title": [
+        "Google 高级搜索",
+        "Google Advanced Search"
+      ],
+      "description": [
+        "按地区、语言和网站域名筛选结果",
+        "Filter by region, language and website"
+      ],
+      "tags": [
+        "谷歌 国家 地区 英国 美国 德国",
+        "海外搜索",
+        "外贸获客",
+        "国际贸易",
+        "export leads"
+      ],
+      "url": "https://www.google.com/advanced_search",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "shop_wlw",
+      "subcategory": "business_lookup",
+      "title": [
+        "德国 wlw",
+        "wlw Germany"
+      ],
+      "description": [
+        "德国 · 按产品查制造商、批发商及企业资料",
+        "Germany · Find manufacturers and wholesalers"
+      ],
+      "tags": [
+        "德国 德语 wer liefert was B2B",
+        "海外搜索",
+        "外贸获客",
+        "国际贸易",
+        "export leads"
+      ],
+      "url": "https://www.wlw.de/",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "shop_kompass_fr",
+      "subcategory": "business_lookup",
+      "title": [
+        "法国 Kompass",
+        "Kompass France"
+      ],
+      "description": [
+        "法国 · 按行业和地区查企业名录",
+        "France · Browse companies by sector and region"
+      ],
+      "tags": [
+        "法国 法语 康帕斯 B2B",
+        "海外搜索",
+        "外贸获客",
+        "国际贸易",
+        "export leads"
+      ],
+      "url": "https://fr.kompass.com/s/pages/category/",
+      "added": "2026-12-26"
     },
     {
       id: 'shop_duckduckgo',
@@ -4666,36 +4729,36 @@ const sellerTools = {
     {
       id: 'shop_yahoo_search',
       subcategory: 'websearch',
-      title: ['Yahoo! Search', 'Yahoo! Search'],
-      description: ['查英文网页与新闻', 'Search web pages and news'],
-      tags: ['综合搜索', 'Web search'],
+      title: ["Yahoo 雅虎","Yahoo Search"],
+      description: ["全球 · 查英文公司名、新闻和品牌动态","Global · Check company names and brand news"],
+      tags: ['雅虎 英文 全球 美国', '综合搜索', 'Web search'],
       url: 'https://search.yahoo.com/',
       added: '2026-12-14',
     },
     {
       id: 'shop_yahoo_japan',
       subcategory: 'regional',
-      title: ['Yahoo! JAPAN', 'Yahoo! JAPAN'],
-      description: ['查询日本本地资讯和商品词', 'Explore Japanese news and search terms'],
-      tags: ['地区搜索', 'Regional search'],
+      title: ["Yahoo! JAPAN","Yahoo! JAPAN"],
+      description: ["日本 · 用日文品名搭配「卸売」查批发商","Japan · Pair a product with 卸売 to find wholesalers"],
+      tags: ['日本 雅虎 日语 批发商', '地区搜索', 'Regional search'],
       url: 'https://www.yahoo.co.jp/',
       added: '2026-12-14',
     },
     {
       id: 'shop_yandex',
       subcategory: 'regional',
-      title: ['Yandex', 'Yandex'],
-      description: ['查询俄语网页和图片', 'Search Russian language pages and images'],
-      tags: ['地区搜索', 'Regional search'],
+      title: ["Yandex","Yandex"],
+      description: ["俄罗斯及俄语区 · 用 оптом 查批发渠道","Russian-speaking markets · Search оптом for wholesale"],
+      tags: ['俄罗斯 俄语 俄语区 俄罗斯搜索', '地区搜索', 'Regional search'],
       url: 'https://yandex.com/',
       added: '2026-12-14',
     },
     {
       id: 'shop_naver',
       subcategory: 'regional',
-      title: ['NAVER', 'NAVER'],
-      description: ['查询韩国博客、社区和本地信息', 'Search Korean blogs and communities'],
-      tags: ['地区搜索', 'Regional search'],
+      title: ["NAVER","NAVER"],
+      description: ["韩国 · 用韩文品名搭配 도매 查批发渠道","Korea · Pair a product with 도매 for wholesale"],
+      tags: ['韩国 韩语 韩国搜索', '地区搜索', 'Regional search'],
       url: 'https://www.naver.com/',
       added: '2026-12-14',
     },

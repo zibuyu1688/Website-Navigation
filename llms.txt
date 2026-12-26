@@ -5,6 +5,7 @@
 ## 中文指南
 
 - [电商导航](https://www.aitool365.com/) — 按卖家日常任务查找工具。
+- [海外搜索引擎与外贸获客](https://www.aitool365.com/overseas-search) — 用 Google 找海外进口商，查俄语市场用 Yandex，查韩国用 NAVER，查日本用 Yahoo! JAPAN。找到公司后，再用企业名录核对业务范围。
 - [电商 AI 工具大全](https://www.aitool365.com/ecommerce-ai) — 用 Photoroom 处理实拍图背景，让 ChatGPT 根据规格整理卖点，再用可灵 AI制作商品演示短片。
 - [浏览器插件精选](https://www.aitool365.com/browser-plugins) — 装在 Chrome 或 Edge 里就能直接用。需要批量处理 1688 评价可安装好评插件，做选品关键词挖掘可以用下拉框关键词采集大师，整理 Reddit 买家讨论用 RedBrief，采集 X 平台内容用 x copy，做前端和网页排版时用一根线，刚开始学网页采集可以先读猎人笔记。
 - [电商平台商家后台入口](https://www.aitool365.com/seller-centers) — 按店铺所在的站点登录。管理美国站订单可从 Amazon Seller Central 进入，处理淘宝店铺订单可打开千牛工作台。
@@ -30,6 +31,7 @@
 ## English guides
 
 - [Seller directory](https://www.aitool365.com/en) — Search tools and browse seller workflows.
+- [Overseas search engines and buyer research](https://www.aitool365.com/en-overseas-search) — Start with Google for importers. Try Yandex for Russian searches, NAVER for Korea and Yahoo! JAPAN for Japan. Check company profiles in local directories.
 - [AI tools for product listings](https://www.aitool365.com/en-ecommerce-ai) — Clean up a product photo with Photoroom, draft benefits from verified specifications with ChatGPT and make a demo clip with Kling AI.
 - [Browser extensions for sellers](https://www.aitool365.com/en-browser-plugins) — Install them in Chrome or Edge and they run inside your browser. Use Haoping to handle 1688 reviews in batches, Dropdown Keyword Collector for product research, RedBrief to review Reddit discussions, x copy to collect X posts, Page Ruler for front-end layout, and read Hunter Note if you are new to web scraping.
 - [Marketplace seller logins](https://www.aitool365.com/en-seller-centers) — Choose the market that owns the order. Use Amazon Seller Central for the US store or Qianniu for a Taobao shop.

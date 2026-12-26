@@ -1,6 +1,13 @@
 // Each language includes a heading, a short answer, a follow-up question and a worked example.
 // Bracketed names link to catalog entries through the hosts in the same order.
 export const topics = {
+  overseas: {
+    hosts: ['www.google.com','yandex.com','www.naver.com','www.yahoo.co.jp'],
+    zh: ['海外搜索引擎与外贸获客', '用 [Google] 找海外进口商，查俄语市场用 [Yandex]，查韩国用 [NAVER]，查日本用 [Yahoo! JAPAN]。找到公司后，再用企业名录核对业务范围。',
+      '怎样找到英国的咖啡器具经销商？', '在 Google 搜索设置中把地区设为英国，试搜 coffee equipment distributor site:.co.uk。去掉 site:.co.uk 再搜一次，补查使用 .com 的公司。打开官网核对代理品牌，再用 Companies House 查询公司注册状态。'],
+    en: ['Overseas search engines and buyer research', 'Start with [Google] for importers. Try [Yandex] for Russian searches, [NAVER] for Korea and [Yahoo! JAPAN] for Japan. Check company profiles in local directories.',
+      'How can I find coffee equipment distributors in the UK?', 'Set the Google search region to the UK. Try coffee equipment distributor site:.co.uk, then repeat without the domain filter to include .com sites. Check brands on the distributor’s site and registration status at Companies House.'],
+  },
   seller_ai: {
     hosts: ['www.photoroom.com','chatgpt.com','kling.ai'],
     zh: ['电商 AI 工具大全', '用 [Photoroom] 处理实拍图背景，让 [ChatGPT] 根据规格整理卖点，再用[可灵 AI]制作商品演示短片。',
